@@ -5,3 +5,5 @@ data/cache/
 .ruff_cache/
 .pytest_cache/
 .DS_Store
+data/public/*.md
+data/public/raw/
