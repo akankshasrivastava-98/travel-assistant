@@ -3,6 +3,9 @@
     python scripts/eval_retrieval.py                     # bge-m3, dev split
     python scripts/eval_retrieval.py --model e5-small
     python scripts/eval_retrieval.py --show-misses       # what came back instead
+    python scripts/eval_retrieval.py --retriever bm25
+    python scripts/eval_retrieval.py --retriever hybrid --cap 2
+    python scripts/eval_retrieval.py --mmr 0.7
     python scripts/eval_retrieval.py --split test        # only for final numbers!
 
 Only answerable questions are scored here: an unanswerable question has no
@@ -24,12 +27,15 @@ from pathlib import Path
 from travel_assistant.evals.retrieval_metrics import (
     doc_group, hit_at_k, mean, recall_at_k, reciprocal_rank)
 from travel_assistant.ingest.embedder import MODELS
-from travel_assistant.retrieval.retriever import VectorRetriever
+from travel_assistant.retrieval.retriever import build_retriever
 
 ROOT = Path(__file__).resolve().parent.parent
 
 ap = argparse.ArgumentParser()
+ap.add_argument("--retriever", default="vector", choices=["vector", "bm25", "hybrid"])
 ap.add_argument("--model", default="bge-m3", choices=list(MODELS))
+ap.add_argument("--cap", type=int, help="at most N chunks per document")
+ap.add_argument("--mmr", type=float, metavar="LAMBDA", help="MMR re-ordering, e.g. 0.7")
 ap.add_argument("--split", default="dev", choices=["dev", "test", "all"])
 ap.add_argument("-k", type=int, default=5)
 ap.add_argument("--show-misses", action="store_true")
@@ -42,7 +48,7 @@ questions = [json.loads(line) for line in open(ROOT / "evals/questions.jsonl", e
 questions = [q for q in questions if q["answerable"] and q["source_files"]
              and (args.split == "all" or q["split"] == args.split)]
 
-retriever = VectorRetriever(args.model)
+retriever = build_retriever(args.retriever, args.model, cap=args.cap, mmr=args.mmr)
 K_VALUES = sorted({1, 3, args.k, 10})
 deepest = max(K_VALUES)
 
@@ -118,7 +124,7 @@ if args.show_misses:
             cut = "   ---- top-k cut-off ----\n" if i == args.k + 1 else ""
             print(f"{cut}   {mark}{i:>2}. {d['score']:.3f}  {d['doc_file']} #{d['chunk_index']}")
 
-name = retriever.name.replace(":", "_")
+name = retriever.name.replace(":", "_").replace("+", "_")
 out = ROOT / f"evals/results/retrieval__{name}__{args.split}.json"
 out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text(json.dumps({
