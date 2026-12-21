@@ -1,0 +1,1311 @@
+{
+ "retriever": "vector:bge-m3",
+ "split": "test",
+ "k": 5,
+ "commit": "ca3a002",
+ "run_at": "2026-12-21T22:04:52",
+ "latency_ms": {
+  "p50": 32.3,
+  "p95": 45.4
+ },
+ "summary": {
+  "n": 16,
+  "mrr": 0.8125,
+  "hit@1": 0.75,
+  "recall@1": 0.6458333333333334,
+  "hit@3": 0.875,
+  "recall@3": 0.8020833333333334,
+  "hit@5": 0.875,
+  "recall@5": 0.8020833333333334,
+  "hit@10": 0.9375,
+  "recall@10": 0.8854166666666666,
+  "all_found@5": 0.75,
+  "recall@30": 0.90625
+ },
+ "by_category": {
+  "boundary": {
+   "n": 2,
+   "mrr": 1.0,
+   "hit@1": 1.0,
+   "recall@1": 1.0,
+   "hit@3": 1.0,
+   "recall@3": 1.0,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "hit@10": 1.0,
+   "recall@10": 1.0,
+   "all_found@5": 1.0,
+   "recall@30": 1.0
+  },
+  "calculation": {
+   "n": 1,
+   "mrr": 1.0,
+   "hit@1": 1.0,
+   "recall@1": 1.0,
+   "hit@3": 1.0,
+   "recall@3": 1.0,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "hit@10": 1.0,
+   "recall@10": 1.0,
+   "all_found@5": 1.0,
+   "recall@30": 1.0
+  },
+  "comparison": {
+   "n": 2,
+   "mrr": 1.0,
+   "hit@1": 1.0,
+   "recall@1": 0.41666666666666663,
+   "hit@3": 1.0,
+   "recall@3": 0.6666666666666666,
+   "hit@5": 1.0,
+   "recall@5": 0.6666666666666666,
+   "hit@10": 1.0,
+   "recall@10": 0.8333333333333333,
+   "all_found@5": 0.5,
+   "recall@30": 1.0
+  },
+  "conflict": {
+   "n": 1,
+   "mrr": 1.0,
+   "hit@1": 1.0,
+   "recall@1": 1.0,
+   "hit@3": 1.0,
+   "recall@3": 1.0,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "hit@10": 1.0,
+   "recall@10": 1.0,
+   "all_found@5": 1.0,
+   "recall@30": 1.0
+  },
+  "distractor": {
+   "n": 1,
+   "mrr": 0.0,
+   "hit@1": 0.0,
+   "recall@1": 0.0,
+   "hit@3": 0.0,
+   "recall@3": 0.0,
+   "hit@5": 0.0,
+   "recall@5": 0.0,
+   "hit@10": 1.0,
+   "recall@10": 1.0,
+   "all_found@5": 0.0,
+   "recall@30": 1.0
+  },
+  "lookup": {
+   "n": 8,
+   "mrr": 0.75,
+   "hit@1": 0.625,
+   "recall@1": 0.625,
+   "hit@3": 0.875,
+   "recall@3": 0.875,
+   "hit@5": 0.875,
+   "recall@5": 0.875,
+   "hit@10": 0.875,
+   "recall@10": 0.875,
+   "all_found@5": 0.875,
+   "recall@30": 0.875
+  },
+  "versioning": {
+   "n": 1,
+   "mrr": 1.0,
+   "hit@1": 1.0,
+   "recall@1": 0.5,
+   "hit@3": 1.0,
+   "recall@3": 0.5,
+   "hit@5": 1.0,
+   "recall@5": 0.5,
+   "hit@10": 1.0,
+   "recall@10": 0.5,
+   "all_found@5": 0.0,
+   "recall@30": 0.5
+  }
+ },
+ "by_language": {
+  "en": {
+   "n": 11,
+   "mrr": 0.9090909090909091,
+   "hit@1": 0.9090909090909091,
+   "recall@1": 0.7575757575757577,
+   "hit@3": 0.9090909090909091,
+   "recall@3": 0.8030303030303031,
+   "hit@5": 0.9090909090909091,
+   "recall@5": 0.8030303030303031,
+   "hit@10": 1.0,
+   "recall@10": 0.9242424242424242,
+   "all_found@5": 0.7272727272727273,
+   "recall@30": 0.9545454545454546
+  },
+  "hi": {
+   "n": 2,
+   "mrr": 0.75,
+   "hit@1": 0.5,
+   "recall@1": 0.5,
+   "hit@3": 1.0,
+   "recall@3": 1.0,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "hit@10": 1.0,
+   "recall@10": 1.0,
+   "all_found@5": 1.0,
+   "recall@30": 1.0
+  },
+  "hinglish": {
+   "n": 3,
+   "mrr": 0.5,
+   "hit@1": 0.3333333333333333,
+   "recall@1": 0.3333333333333333,
+   "hit@3": 0.6666666666666666,
+   "recall@3": 0.6666666666666666,
+   "hit@5": 0.6666666666666666,
+   "recall@5": 0.6666666666666666,
+   "hit@10": 0.6666666666666666,
+   "recall@10": 0.6666666666666666,
+   "all_found@5": 0.6666666666666666,
+   "recall@30": 0.6666666666666666
+  }
+ },
+ "questions": [
+  {
+   "id": "q003",
+   "category": "lookup",
+   "language": "en",
+   "question": "What's the free luggage allowance on UTC Uttarakhand buses?",
+   "relevant": [
+    "public/utc_terms.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/utc_terms.md",
+     "chunk_index": 0,
+     "score": 0.7365
+    },
+    {
+     "doc_file": "public/utc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.6703
+    },
+    {
+     "doc_file": "public/utc_terms.md",
+     "chunk_index": 1,
+     "score": 0.6474
+    },
+    {
+     "doc_file": "public/utc_terms.md",
+     "chunk_index": 4,
+     "score": 0.6416
+    },
+    {
+     "doc_file": "public/utc_terms.md",
+     "chunk_index": 2,
+     "score": 0.6313
+    },
+    {
+     "doc_file": "public/utc_terms.md",
+     "chunk_index": 5,
+     "score": 0.6255
+    },
+    {
+     "doc_file": "public/utc_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.6169
+    },
+    {
+     "doc_file": "public/utc_terms.md",
+     "chunk_index": 3,
+     "score": 0.6055
+    },
+    {
+     "doc_file": "policies/indradhanush-motors_v1.md",
+     "chunk_index": 3,
+     "score": 0.5887
+    },
+    {
+     "doc_file": "policies/ashoka-highway-lines_v1.md",
+     "chunk_index": 3,
+     "score": 0.5823
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q007",
+   "category": "lookup",
+   "language": "en",
+   "question": "Can I take my cat with me on an Ashoka Highway Lines bus?",
+   "relevant": [
+    "policies/ashoka-highway-lines_v1.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/ashoka-highway-lines_v1.md",
+     "chunk_index": 5,
+     "score": 0.6717
+    },
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 5,
+     "score": 0.5607
+    },
+    {
+     "doc_file": "policies/chandni-intercity_v1.md",
+     "chunk_index": 5,
+     "score": 0.5565
+    },
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 5,
+     "score": 0.5551
+    },
+    {
+     "doc_file": "policies/banyan-bus-co_v1.md",
+     "chunk_index": 5,
+     "score": 0.5544
+    },
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 5,
+     "score": 0.5535
+    },
+    {
+     "doc_file": "policies/peacock-sleeper-lines_v1.md",
+     "chunk_index": 5,
+     "score": 0.5532
+    },
+    {
+     "doc_file": "policies/sahyadri-night-express_v1.md",
+     "chunk_index": 5,
+     "score": 0.55
+    },
+    {
+     "doc_file": "policies/ashoka-highway-lines_v1.md",
+     "chunk_index": 3,
+     "score": 0.5445
+    },
+    {
+     "doc_file": "policies/kaveri-starliner_v1.md",
+     "chunk_index": 5,
+     "score": 0.5386
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q010",
+   "category": "lookup",
+   "language": "en",
+   "question": "Can I cancel just one seat of my Deccan Dawn Travels booking?",
+   "relevant": [
+    "policies/deccan-dawn-travels_v1.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 1,
+     "score": 0.7529
+    },
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 2,
+     "score": 0.7114
+    },
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.6974
+    },
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 4,
+     "score": 0.6304
+    },
+    {
+     "doc_file": "policies/peacock-sleeper-lines_v1.md",
+     "chunk_index": 1,
+     "score": 0.6293
+    },
+    {
+     "doc_file": "policies/kaveri-starliner_v1.md",
+     "chunk_index": 1,
+     "score": 0.6291
+    },
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 1,
+     "score": 0.6256
+    },
+    {
+     "doc_file": "policies/marigold-journeys_v1.md",
+     "chunk_index": 1,
+     "score": 0.6243
+    },
+    {
+     "doc_file": "policies/monsoon-coachlines_v1.md",
+     "chunk_index": 1,
+     "score": 0.6216
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 13,
+     "score": 0.6181
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q013",
+   "category": "boundary",
+   "language": "en",
+   "question": "Cancelling 71 hours before departure for Vayu Coaches bus. How much back?",
+   "relevant": [
+    "policies/vayu-coaches_v1.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/vayu-coaches_v1.md",
+     "chunk_index": 0,
+     "score": 0.7615
+    },
+    {
+     "doc_file": "policies/vayu-coaches_v1.md",
+     "chunk_index": 4,
+     "score": 0.7168
+    },
+    {
+     "doc_file": "policies/banyan-bus-co_v1.md",
+     "chunk_index": 0,
+     "score": 0.6949
+    },
+    {
+     "doc_file": "policies/monsoon-coachlines_v1.md",
+     "chunk_index": 0,
+     "score": 0.6478
+    },
+    {
+     "doc_file": "policies/indradhanush-motors_v1.md",
+     "chunk_index": 0,
+     "score": 0.6439
+    },
+    {
+     "doc_file": "policies/chandni-intercity_v1.md",
+     "chunk_index": 0,
+     "score": 0.6415
+    },
+    {
+     "doc_file": "policies/banyan-bus-co_v1.md",
+     "chunk_index": 4,
+     "score": 0.6403
+    },
+    {
+     "doc_file": "policies/ganga-gati-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.636
+    },
+    {
+     "doc_file": "policies/ashoka-highway-lines_v1.md",
+     "chunk_index": 0,
+     "score": 0.6358
+    },
+    {
+     "doc_file": "policies/tarang-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.6353
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q016",
+   "category": "boundary",
+   "language": "en",
+   "question": "Tarang travels bus, cancelling exactly 12 hours before departure, what refund?",
+   "relevant": [
+    "policies/tarang-travels_v1.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/tarang-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.783
+    },
+    {
+     "doc_file": "policies/tarang-travels_v1.md",
+     "chunk_index": 4,
+     "score": 0.7578
+    },
+    {
+     "doc_file": "policies/banyan-bus-co_v1.md",
+     "chunk_index": 0,
+     "score": 0.7
+    },
+    {
+     "doc_file": "policies/ganga-gati-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.6826
+    },
+    {
+     "doc_file": "policies/tarang-travels_v1.md",
+     "chunk_index": 1,
+     "score": 0.6732
+    },
+    {
+     "doc_file": "policies/indradhanush-motors_v1.md",
+     "chunk_index": 0,
+     "score": 0.6707
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 28,
+     "score": 0.6691
+    },
+    {
+     "doc_file": "policies/vayu-coaches_v1.md",
+     "chunk_index": 0,
+     "score": 0.667
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 27,
+     "score": 0.6619
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 6,
+     "score": 0.6619
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q020",
+   "category": "lookup",
+   "language": "hi",
+   "question": "HRTC में ऑनलाइन टिकट बस चलने से 2 घंटे पहले रद्द हो सकता है?",
+   "relevant": [
+    "public/hrtc_cancellation.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 2,
+     "score": 0.7872
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.7815
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 4,
+     "score": 0.7706
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 3,
+     "score": 0.7357
+    },
+    {
+     "doc_file": "public/hrtc_faq.md",
+     "chunk_index": 0,
+     "score": 0.7334
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 46,
+     "score": 0.7142
+    },
+    {
+     "doc_file": "public/erail_cancellation_charges_hi.md",
+     "chunk_index": 1,
+     "score": 0.7122
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 16,
+     "score": 0.7067
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.7063
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 2,
+     "score": 0.7029
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q021",
+   "category": "lookup",
+   "language": "hinglish",
+   "question": "Saffron Wheels mein kitna luggage free le ja sakte hain?",
+   "relevant": [
+    "policies/saffron-wheels_v1.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 3,
+     "score": 0.6719
+    },
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 0,
+     "score": 0.5592
+    },
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 2,
+     "score": 0.532
+    },
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 5,
+     "score": 0.5216
+    },
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 1,
+     "score": 0.5069
+    },
+    {
+     "doc_file": "policies/sahyadri-night-express_v1.md",
+     "chunk_index": 3,
+     "score": 0.5019
+    },
+    {
+     "doc_file": "policies/marigold-journeys_v1.md",
+     "chunk_index": 3,
+     "score": 0.5005
+    },
+    {
+     "doc_file": "policies/tarang-travels_v1.md",
+     "chunk_index": 3,
+     "score": 0.4943
+    },
+    {
+     "doc_file": "policies/kaveri-starliner_v1.md",
+     "chunk_index": 3,
+     "score": 0.4886
+    },
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 3,
+     "score": 0.4777
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q026",
+   "category": "lookup",
+   "language": "hinglish",
+   "question": "UTC general ticket 4 din pehle cancel karu to kitna milega?",
+   "relevant": [
+    "public/utc_cancellation.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 27,
+     "score": 0.5313
+    },
+    {
+     "doc_file": "public/utc_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.5263
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 13,
+     "score": 0.5226
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 1,
+     "score": 0.5111
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 2,
+     "score": 0.5028
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 30,
+     "score": 0.5024
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 2,
+     "score": 0.4986
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 29,
+     "score": 0.4983
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 7,
+     "score": 0.4982
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 3,
+     "score": 0.4968
+    }
+   ],
+   "rr": 0.5,
+   "recall@30": 1.0,
+   "hit@1": 0,
+   "recall@1": 0.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q031",
+   "category": "comparison",
+   "language": "en",
+   "question": "How late must the bus be for a full refund: Deccan Dawn Travels vs Peacock Sleeper Lines?",
+   "relevant": [
+    "policies/deccan-dawn-travels_v1.md",
+    "policies/peacock-sleeper-lines_v1.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/peacock-sleeper-lines_v1.md",
+     "chunk_index": 4,
+     "score": 0.7429
+    },
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 4,
+     "score": 0.7147
+    },
+    {
+     "doc_file": "policies/peacock-sleeper-lines_v1.md",
+     "chunk_index": 0,
+     "score": 0.7061
+    },
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.6906
+    },
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 2,
+     "score": 0.6544
+    },
+    {
+     "doc_file": "policies/peacock-sleeper-lines_v1.md",
+     "chunk_index": 2,
+     "score": 0.6438
+    },
+    {
+     "doc_file": "policies/ashoka-highway-lines_v1.md",
+     "chunk_index": 4,
+     "score": 0.6322
+    },
+    {
+     "doc_file": "policies/banyan-bus-co_v1.md",
+     "chunk_index": 4,
+     "score": 0.6318
+    },
+    {
+     "doc_file": "policies/monsoon-coachlines_v1.md",
+     "chunk_index": 4,
+     "score": 0.6282
+    },
+    {
+     "doc_file": "policies/kaveri-starliner_v1.md",
+     "chunk_index": 4,
+     "score": 0.6265
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q032",
+   "category": "comparison",
+   "language": "en",
+   "question": "How long do refunds take to reach me with AbhiBus, APSRTC and UTC?",
+   "relevant": [
+    "public/abhibus_faq.md",
+    "public/apsrtc_online_terms.md",
+    "public/utc_cancellation.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 17,
+     "score": 0.7614
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 35,
+     "score": 0.7407
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 34,
+     "score": 0.7174
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 9,
+     "score": 0.712
+    },
+    {
+     "doc_file": "public/abhibus_assured_terms.md",
+     "chunk_index": 3,
+     "score": 0.7099
+    },
+    {
+     "doc_file": "public/abhibus_assured_terms.md",
+     "chunk_index": 4,
+     "score": 0.7058
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 11,
+     "score": 0.7023
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 27,
+     "score": 0.6978
+    },
+    {
+     "doc_file": "public/abhibus_assured_terms.md",
+     "chunk_index": 1,
+     "score": 0.6925
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 18,
+     "score": 0.6922
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 0.3333333333333333,
+   "hit@3": 1,
+   "recall@3": 0.3333333333333333,
+   "hit@5": 1,
+   "recall@5": 0.3333333333333333,
+   "hit@10": 1,
+   "recall@10": 0.6666666666666666
+  },
+  {
+   "id": "q036",
+   "category": "conflict",
+   "language": "en",
+   "question": "KSRTC: if I cancel exactly 72 hours before departure, is the fee 10% or 25%?",
+   "relevant": [
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 5,
+     "score": 0.7862
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 7,
+     "score": 0.7302
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 4,
+     "score": 0.729
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 6,
+     "score": 0.7053
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 6,
+     "score": 0.7024
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 9,
+     "score": 0.7014
+    },
+    {
+     "doc_file": "public/upsrtc_cancellation_en.md",
+     "chunk_index": 0,
+     "score": 0.6987
+    },
+    {
+     "doc_file": "policies/tarang-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.6942
+    },
+    {
+     "doc_file": "public/apsrtc_cancellation.md",
+     "chunk_index": 2,
+     "score": 0.685
+    },
+    {
+     "doc_file": "policies/sahyadri-night-express_v1.md",
+     "chunk_index": 0,
+     "score": 0.6841
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q039",
+   "category": "versioning",
+   "language": "en",
+   "question": "I cancelled a Neelkamal Roadways booking on 20 Nov 2026, 50 hours before departure. Which refund rule applied?",
+   "relevant": [
+    "policies/neelkamal-roadways_v1.md",
+    "policies/neelkamal-roadways_v2.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 0,
+     "score": 0.8127
+    },
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 2,
+     "score": 0.7232
+    },
+    {
+     "doc_file": "policies/indradhanush-motors_v1.md",
+     "chunk_index": 0,
+     "score": 0.7102
+    },
+    {
+     "doc_file": "policies/sahyadri-night-express_v1.md",
+     "chunk_index": 0,
+     "score": 0.7038
+    },
+    {
+     "doc_file": "policies/ashoka-highway-lines_v1.md",
+     "chunk_index": 0,
+     "score": 0.6994
+    },
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 1,
+     "score": 0.6952
+    },
+    {
+     "doc_file": "policies/ganga-gati-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.6946
+    },
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 4,
+     "score": 0.6904
+    },
+    {
+     "doc_file": "policies/chandni-intercity_v1.md",
+     "chunk_index": 0,
+     "score": 0.6874
+    },
+    {
+     "doc_file": "policies/tarang-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.686
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 0.5,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 0.5,
+   "hit@5": 1,
+   "recall@5": 0.5,
+   "hit@10": 1,
+   "recall@10": 0.5
+  },
+  {
+   "id": "q044",
+   "category": "distractor",
+   "language": "en",
+   "question": "I had a waitlisted APSRTC seat that never got confirmed. Is a clerkage charge deducted when I cancel?",
+   "relevant": [
+    "public/apsrtc_online_terms.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 9,
+     "score": 0.6984
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 13,
+     "score": 0.6766
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 29,
+     "score": 0.6696
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 27,
+     "score": 0.6627
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 17,
+     "score": 0.6511
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 18,
+     "score": 0.6507
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 16,
+     "score": 0.6452
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 3,
+     "score": 0.6399
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 10,
+     "score": 0.6363
+    },
+    {
+     "doc_file": "public/apsrtc_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.6325
+    }
+   ],
+   "rr": 0.0,
+   "recall@30": 1.0,
+   "hit@1": 0,
+   "recall@1": 0.0,
+   "hit@3": 0,
+   "recall@3": 0.0,
+   "hit@5": 0,
+   "recall@5": 0.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q047",
+   "category": "calculation",
+   "language": "en",
+   "question": "I booked 2 seats at Rs 900 each on Deccan Dawn Travels. One friend dropped out; I cancel 30 hours before departure. How much do I get back for that seat?",
+   "relevant": [
+    "policies/deccan-dawn-travels_v1.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 2,
+     "score": 0.7421
+    },
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.7224
+    },
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 4,
+     "score": 0.6896
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 6,
+     "score": 0.6741
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 3,
+     "score": 0.6688
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 5,
+     "score": 0.6662
+    },
+    {
+     "doc_file": "public/manipur_st_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.6646
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 43,
+     "score": 0.6634
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 44,
+     "score": 0.6625
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 9,
+     "score": 0.6619
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q053",
+   "category": "lookup",
+   "language": "hi",
+   "question": "ऑपरेटर ने मेरी बस ही कैंसिल कर दी, अब मुझे क्या मिलेगा?",
+   "relevant": [
+    "policies/general_operator-cancelled-trips.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 2,
+     "score": 0.6589
+    },
+    {
+     "doc_file": "policies/general_operator-cancelled-trips.md",
+     "chunk_index": 0,
+     "score": 0.6502
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 11,
+     "score": 0.6402
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 40,
+     "score": 0.6365
+    },
+    {
+     "doc_file": "public/abhibus_assured_terms.md",
+     "chunk_index": 0,
+     "score": 0.6349
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 24,
+     "score": 0.6295
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 15,
+     "score": 0.629
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 29,
+     "score": 0.627
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 1,
+     "score": 0.6256
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 28,
+     "score": 0.6221
+    }
+   ],
+   "rr": 0.5,
+   "recall@30": 1.0,
+   "hit@1": 0,
+   "recall@1": 0.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q055",
+   "category": "lookup",
+   "language": "hinglish",
+   "question": "main 10 min late pahucha aur bus nikal gayi, kya refund milega?",
+   "relevant": [
+    "policies/general_boarding.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 4,
+     "score": 0.6467
+    },
+    {
+     "doc_file": "policies/ashoka-highway-lines_v1.md",
+     "chunk_index": 4,
+     "score": 0.6439
+    },
+    {
+     "doc_file": "policies/indradhanush-motors_v1.md",
+     "chunk_index": 4,
+     "score": 0.6375
+    },
+    {
+     "doc_file": "policies/sahyadri-night-express_v1.md",
+     "chunk_index": 4,
+     "score": 0.6353
+    },
+    {
+     "doc_file": "public/abhibus_assured_terms.md",
+     "chunk_index": 3,
+     "score": 0.6348
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 17,
+     "score": 0.6342
+    },
+    {
+     "doc_file": "policies/chandni-intercity_v1.md",
+     "chunk_index": 4,
+     "score": 0.634
+    },
+    {
+     "doc_file": "public/utc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.6315
+    },
+    {
+     "doc_file": "policies/banyan-bus-co_v1.md",
+     "chunk_index": 4,
+     "score": 0.6308
+    },
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 0,
+     "score": 0.6306
+    }
+   ],
+   "rr": 0.0,
+   "recall@30": 0.0,
+   "hit@1": 0,
+   "recall@1": 0.0,
+   "hit@3": 0,
+   "recall@3": 0.0,
+   "hit@5": 0,
+   "recall@5": 0.0,
+   "hit@10": 0,
+   "recall@10": 0.0
+  }
+ ]
+}

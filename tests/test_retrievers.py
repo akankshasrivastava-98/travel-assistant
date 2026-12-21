@@ -96,3 +96,9 @@ def test_reranker_scores_only_its_candidates():
     top = RerankRetriever(Fixed(pool), candidates=2, scorer=scorer).retrieve("q", k=4)
     assert seen == ["0", "1"]                          # only the first 2 were scored
     assert [h.chunk_id for h in top] == ["1", "0", "2", "3"]   # reranked head, then the rest
+
+
+def test_default_retriever_is_the_chosen_setup():
+    """Guards against the default silently drifting from what Step 4 measured."""
+    from travel_assistant.retrieval.retriever import DEFAULT_RETRIEVER
+    assert DEFAULT_RETRIEVER == dict(kind="vector", model="bge-m3", rerank=16, fp16=True, cap=2)

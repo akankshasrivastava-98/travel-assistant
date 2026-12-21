@@ -13,6 +13,9 @@ can switch between them without changing anything else.
 
 Build one from a short spec with build_retriever(), e.g.
     build_retriever("hybrid", cap=2)   ->  name "hybrid:bge-m3+cap2"
+
+The assistant uses default_retriever(): the setup chosen in Step 4 on the dev
+split (see evals/results/README.md for the experiments behind it).
 """
 import re
 from dataclasses import dataclass, field
@@ -275,3 +278,15 @@ def build_retriever(kind="vector", model="bge-m3", cap=None, mmr=None, rerank=No
     if mmr:
         r = MMRRetriever(r, vector, lam=mmr)
     return r
+
+
+# ---------------------------------------------------------------- the chosen setup
+
+# Chosen on the dev split in Step 4 (experiment #16 in evals/results/README.md):
+#   bge-m3 vector search -> top 16 -> bge-reranker-v2-m3 (fp16) -> max 2 per document
+# Change it only together with a new eval run and a new row in the experiment log.
+DEFAULT_RETRIEVER = dict(kind="vector", model="bge-m3", rerank=16, fp16=True, cap=2)
+
+
+def default_retriever():
+    return build_retriever(**DEFAULT_RETRIEVER)

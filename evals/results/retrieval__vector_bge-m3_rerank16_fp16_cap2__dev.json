@@ -2,11 +2,11 @@
  "retriever": "vector:bge-m3+rerank16_fp16+cap2",
  "split": "dev",
  "k": 5,
- "commit": "1275390",
- "run_at": "2026-12-21T21:40:52",
+ "commit": "ca3a002",
+ "run_at": "2026-12-21T21:59:02",
  "latency_ms": {
-  "p50": 991.0,
-  "p95": 1216.6
+  "p50": 1006.9,
+  "p95": 1235.7
  },
  "summary": {
   "n": 34,

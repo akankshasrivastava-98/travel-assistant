@@ -8,7 +8,8 @@
     python scripts/eval_retrieval.py --mmr 0.7
     python scripts/eval_retrieval.py --retriever hybrid --rerank 30 --cap 2
     python scripts/eval_retrieval.py --rerank 30 --cap 2 --fp16 --rerank-batch 32
-    python scripts/eval_retrieval.py --split test        # only for final numbers!
+    python scripts/eval_retrieval.py --default           # the chosen setup (Step 4)
+    python scripts/eval_retrieval.py --default --split test   # only for final numbers!
 
 Only answerable questions are scored here: an unanswerable question has no
 right document to find. Whether the assistant then says "I don't know" is
@@ -29,11 +30,14 @@ from pathlib import Path
 from travel_assistant.evals.retrieval_metrics import (
     doc_group, hit_at_k, mean, recall_at_k, reciprocal_rank)
 from travel_assistant.ingest.embedder import MODELS
-from travel_assistant.retrieval.retriever import build_retriever
+from travel_assistant.retrieval.retriever import (
+    DEFAULT_RETRIEVER, build_retriever, default_retriever)
 
 ROOT = Path(__file__).resolve().parent.parent
 
 ap = argparse.ArgumentParser()
+ap.add_argument("--default", action="store_true",
+                help=f"use the chosen setup {DEFAULT_RETRIEVER}; other retriever options are ignored")
 ap.add_argument("--retriever", default="vector", choices=["vector", "bm25", "hybrid"])
 ap.add_argument("--model", default="bge-m3", choices=list(MODELS))
 ap.add_argument("--cap", type=int, help="at most N chunks per document")
@@ -53,7 +57,8 @@ questions = [json.loads(line) for line in open(ROOT / "evals/questions.jsonl", e
 questions = [q for q in questions if q["answerable"] and q["source_files"]
              and (args.split == "all" or q["split"] == args.split)]
 
-retriever = build_retriever(args.retriever, args.model, cap=args.cap, mmr=args.mmr,
+retriever = default_retriever() if args.default else build_retriever(
+                            args.retriever, args.model, cap=args.cap, mmr=args.mmr,
                             rerank=args.rerank, rerank_batch=args.rerank_batch, fp16=args.fp16)
 K_VALUES = sorted({1, 3, args.k, 10})
 POOL = 30        # recall@30 = "is the right document among the candidates at all?"
