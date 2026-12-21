@@ -9,12 +9,14 @@ can switch between them without changing anything else.
     HybridRetriever   both, merged with Reciprocal Rank Fusion
     DocCapRetriever   wraps any retriever: at most N chunks per document
     MMRRetriever      wraps any retriever: penalise chunks similar to ones already picked
+    RerankRetriever   wraps any retriever: re-score its candidates with a cross-encoder
 
 Build one from a short spec with build_retriever(), e.g.
     build_retriever("hybrid", cap=2)   ->  name "hybrid:bge-m3+cap2"
 """
 import re
 from dataclasses import dataclass, field
+from functools import cached_property
 
 import numpy as np
 
@@ -195,10 +197,66 @@ class MMRRetriever:
         return picked
 
 
+# ---------------------------------------------------------------- reranking
+
+RERANKER_MODEL = "BAAI/bge-reranker-v2-m3"     # multilingual, like bge-m3
+
+
+class RerankRetriever:
+    """Two-stage retrieval: the base retriever finds `candidates` chunks
+    (recall), a cross-encoder reads question + chunk TOGETHER and re-scores
+    them (precision). Only the order changes; nothing outside the candidate
+    pool can be found, so the pool must already contain the right chunks.
+
+    `scorer` can be passed in for tests: a function (list of (query, text)
+    pairs) -> list of scores. By default the cross-encoder model is loaded."""
+
+    def __init__(self, base, candidates=CANDIDATES, model_id=RERANKER_MODEL, scorer=None,
+                 batch_size=16, fp16=False):
+        self.base, self.candidates, self.model_id = base, candidates, model_id
+        self._scorer = scorer
+        self.batch_size, self.fp16 = batch_size, fp16
+        # speed settings go into the name, so each variant gets its own results file
+        extra = (f"b{batch_size}" if batch_size != 16 else "") + ("fp16" if fp16 else "")
+        self.name = f"{base.name}+rerank{candidates}{'_' + extra if extra else ''}"
+
+    @cached_property
+    def scorer(self):
+        if self._scorer:
+            return self._scorer
+        import torch
+        from sentence_transformers import CrossEncoder
+
+        device = "mps" if torch.backends.mps.is_available() else "cpu"
+        model = CrossEncoder(self.model_id, max_length=512, device=device)
+        if self.fp16:
+            # half precision: half the memory traffic, usually much faster on a GPU.
+            # Scores shift very slightly; the eval tells us if the ranking changes.
+            model.half()
+        return lambda pairs: model.predict(pairs, batch_size=self.batch_size,
+                                           show_progress_bar=False)
+
+    def retrieve(self, query, k=5, operator=None, current_only=True):
+        # Rerank ONLY the first `candidates` chunks. If the caller asks for more
+        # (the eval asks for 30 to measure recall@30; the cap wrapper asks for 30
+        # to have spare chunks), the rest follow in their original order, unscored.
+        pool = self.base.retrieve(query, k=max(k, self.candidates), operator=operator,
+                                  current_only=current_only)
+        head, tail = pool[:self.candidates], pool[self.candidates:]
+        if not head:
+            return []
+        scores = self.scorer([(query, h.text) for h in head])
+        ranked = sorted(zip(scores, head), key=lambda sh: float(sh[0]), reverse=True)
+        reranked = [Hit(**{**h.__dict__, "score": float(s)}) for s, h in ranked]
+        return (reranked + tail)[:k]
+
+
 # ---------------------------------------------------------------- factory
 
-def build_retriever(kind="vector", model="bge-m3", cap=None, mmr=None):
-    """kind: vector | bm25 | hybrid; then optionally a per-document cap or MMR."""
+def build_retriever(kind="vector", model="bge-m3", cap=None, mmr=None, rerank=None,
+                    rerank_batch=16, fp16=False):
+    """kind: vector | bm25 | hybrid; then optionally a reranker over `rerank`
+    candidates, then a per-document cap or MMR on top."""
     vector = VectorRetriever(model) if kind in ("vector", "hybrid") or mmr else None
     if kind == "vector":
         r = vector
@@ -208,6 +266,8 @@ def build_retriever(kind="vector", model="bge-m3", cap=None, mmr=None):
         r = HybridRetriever(vector, BM25Retriever(model, client=vector.client))
     else:
         raise ValueError(f"unknown retriever {kind!r}")
+    if rerank:
+        r = RerankRetriever(r, candidates=rerank, batch_size=rerank_batch, fp16=fp16)
     if cap and mmr:
         raise ValueError("use either cap or mmr, not both")
     if cap:

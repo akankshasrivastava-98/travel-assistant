@@ -17,7 +17,9 @@ metric = f"recall@{k}"
 
 print(f"A = {a['retriever']}   B = {b['retriever']}   split: {a['split']}\n")
 print(f"{'':<16}{'A':>8}{'B':>8}{'B-A':>8}")
-for m in [f"hit@1", f"hit@{k}", metric, f"all_found@{k}", "mrr"]:
+for m in [f"hit@1", f"hit@{k}", metric, f"all_found@{k}", "mrr", "recall@30"]:
+    if m not in a["summary"] or m not in b["summary"]:
+        continue                     # runs saved before this metric existed
     va, vb = a["summary"][m], b["summary"][m]
     print(f"{m:<16}{va:>8.2f}{vb:>8.2f}{vb - va:>+8.2f}")
 la, lb = a.get("latency_ms", {}).get("p50"), b.get("latency_ms", {}).get("p50")

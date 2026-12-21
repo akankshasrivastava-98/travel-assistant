@@ -6,6 +6,8 @@
     python scripts/eval_retrieval.py --retriever bm25
     python scripts/eval_retrieval.py --retriever hybrid --cap 2
     python scripts/eval_retrieval.py --mmr 0.7
+    python scripts/eval_retrieval.py --retriever hybrid --rerank 30 --cap 2
+    python scripts/eval_retrieval.py --rerank 30 --cap 2 --fp16 --rerank-batch 32
     python scripts/eval_retrieval.py --split test        # only for final numbers!
 
 Only answerable questions are scored here: an unanswerable question has no
@@ -36,6 +38,9 @@ ap.add_argument("--retriever", default="vector", choices=["vector", "bm25", "hyb
 ap.add_argument("--model", default="bge-m3", choices=list(MODELS))
 ap.add_argument("--cap", type=int, help="at most N chunks per document")
 ap.add_argument("--mmr", type=float, metavar="LAMBDA", help="MMR re-ordering, e.g. 0.7")
+ap.add_argument("--rerank", type=int, metavar="N", help="rerank the top N candidates, e.g. 30")
+ap.add_argument("--rerank-batch", type=int, default=16, help="pairs per reranker model pass")
+ap.add_argument("--fp16", action="store_true", help="run the reranker in half precision")
 ap.add_argument("--split", default="dev", choices=["dev", "test", "all"])
 ap.add_argument("-k", type=int, default=5)
 ap.add_argument("--show-misses", action="store_true")
@@ -48,9 +53,11 @@ questions = [json.loads(line) for line in open(ROOT / "evals/questions.jsonl", e
 questions = [q for q in questions if q["answerable"] and q["source_files"]
              and (args.split == "all" or q["split"] == args.split)]
 
-retriever = build_retriever(args.retriever, args.model, cap=args.cap, mmr=args.mmr)
+retriever = build_retriever(args.retriever, args.model, cap=args.cap, mmr=args.mmr,
+                            rerank=args.rerank, rerank_batch=args.rerank_batch, fp16=args.fp16)
 K_VALUES = sorted({1, 3, args.k, 10})
-deepest = max(K_VALUES)
+POOL = 30        # recall@30 = "is the right document among the candidates at all?"
+deepest = POOL
 
 retriever.retrieve("warm-up", k=1)          # load the model before timing anything
 
@@ -64,8 +71,9 @@ for q in questions:
     row = {"id": q["id"], "category": q["category"], "language": q["language"],
            "question": q["question"], "relevant": rel,
            "retrieved": [{"doc_file": h.doc_file, "chunk_index": h.chunk_index,
-                          "score": round(h.score, 4)} for h in hits],
-           "rr": reciprocal_rank(docs[:args.k], rel)}
+                          "score": round(h.score, 4)} for h in hits[:10]],
+           "rr": reciprocal_rank(docs[:args.k], rel),
+           f"recall@{POOL}": recall_at_k(docs, rel, POOL)}
     for k in K_VALUES:
         row[f"hit@{k}"] = hit_at_k(docs, rel, k)
         row[f"recall@{k}"] = recall_at_k(docs, rel, k)
@@ -78,10 +86,12 @@ def summarise(subset):
         out[f"hit@{k}"] = mean([r[f"hit@{k}"] for r in subset])
         out[f"recall@{k}"] = mean([r[f"recall@{k}"] for r in subset])
     out[f"all_found@{args.k}"] = mean([float(r[f"recall@{args.k}"] == 1) for r in subset])
+    out[f"recall@{POOL}"] = mean([r[f"recall@{POOL}"] for r in subset])
     return out
 
 
-COLS = [f"hit@{k}" for k in K_VALUES] + [f"recall@{args.k}", f"all_found@{args.k}", "mrr"]
+COLS = ([f"hit@{k}" for k in K_VALUES]
+        + [f"recall@{args.k}", f"all_found@{args.k}", "mrr", f"recall@{POOL}"])
 
 
 def print_table(title, groups):
