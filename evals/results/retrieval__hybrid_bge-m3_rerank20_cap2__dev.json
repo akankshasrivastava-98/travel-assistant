@@ -1,0 +1,2603 @@
+{
+ "retriever": "hybrid:bge-m3+rerank20+cap2",
+ "split": "dev",
+ "k": 5,
+ "commit": "1275390",
+ "run_at": "2026-12-21T16:54:18",
+ "latency_ms": {
+  "p50": 2185.1,
+  "p95": 2511.7
+ },
+ "summary": {
+  "n": 34,
+  "mrr": 0.9117647058823529,
+  "hit@1": 0.8529411764705882,
+  "recall@1": 0.6544117647058824,
+  "hit@3": 1.0,
+  "recall@3": 0.9264705882352942,
+  "hit@5": 1.0,
+  "recall@5": 0.9705882352941176,
+  "hit@10": 1.0,
+  "recall@10": 0.9779411764705882,
+  "all_found@5": 0.9411764705882353,
+  "recall@30": 0.9779411764705882
+ },
+ "by_category": {
+  "boundary": {
+   "n": 5,
+   "mrr": 1.0,
+   "hit@1": 1.0,
+   "recall@1": 0.8,
+   "hit@3": 1.0,
+   "recall@3": 0.9,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "hit@10": 1.0,
+   "recall@10": 1.0,
+   "all_found@5": 1.0,
+   "recall@30": 1.0
+  },
+  "calculation": {
+   "n": 2,
+   "mrr": 1.0,
+   "hit@1": 1.0,
+   "recall@1": 1.0,
+   "hit@3": 1.0,
+   "recall@3": 1.0,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "hit@10": 1.0,
+   "recall@10": 1.0,
+   "all_found@5": 1.0,
+   "recall@30": 1.0
+  },
+  "comparison": {
+   "n": 4,
+   "mrr": 1.0,
+   "hit@1": 1.0,
+   "recall@1": 0.4375,
+   "hit@3": 1.0,
+   "recall@3": 0.875,
+   "hit@5": 1.0,
+   "recall@5": 0.875,
+   "hit@10": 1.0,
+   "recall@10": 0.9375,
+   "all_found@5": 0.75,
+   "recall@30": 0.9375
+  },
+  "conflict": {
+   "n": 3,
+   "mrr": 1.0,
+   "hit@1": 1.0,
+   "recall@1": 0.5,
+   "hit@3": 1.0,
+   "recall@3": 0.8333333333333334,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "hit@10": 1.0,
+   "recall@10": 1.0,
+   "all_found@5": 1.0,
+   "recall@30": 1.0
+  },
+  "distractor": {
+   "n": 3,
+   "mrr": 0.7777777777777778,
+   "hit@1": 0.6666666666666666,
+   "recall@1": 0.5,
+   "hit@3": 1.0,
+   "recall@3": 1.0,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "hit@10": 1.0,
+   "recall@10": 1.0,
+   "all_found@5": 1.0,
+   "recall@30": 1.0
+  },
+  "lookup": {
+   "n": 15,
+   "mrr": 0.8444444444444444,
+   "hit@1": 0.7333333333333333,
+   "recall@1": 0.6666666666666666,
+   "hit@3": 1.0,
+   "recall@3": 0.9666666666666667,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "hit@10": 1.0,
+   "recall@10": 1.0,
+   "all_found@5": 1.0,
+   "recall@30": 1.0
+  },
+  "versioning": {
+   "n": 2,
+   "mrr": 1.0,
+   "hit@1": 1.0,
+   "recall@1": 0.75,
+   "hit@3": 1.0,
+   "recall@3": 0.75,
+   "hit@5": 1.0,
+   "recall@5": 0.75,
+   "hit@10": 1.0,
+   "recall@10": 0.75,
+   "all_found@5": 0.5,
+   "recall@30": 0.75
+  }
+ },
+ "by_language": {
+  "en": {
+   "n": 26,
+   "mrr": 0.9551282051282051,
+   "hit@1": 0.9230769230769231,
+   "recall@1": 0.7211538461538461,
+   "hit@3": 1.0,
+   "recall@3": 0.9038461538461539,
+   "hit@5": 1.0,
+   "recall@5": 0.9615384615384616,
+   "hit@10": 1.0,
+   "recall@10": 0.9711538461538461,
+   "all_found@5": 0.9230769230769231,
+   "recall@30": 0.9711538461538461
+  },
+  "hi": {
+   "n": 3,
+   "mrr": 0.7777777777777778,
+   "hit@1": 0.6666666666666666,
+   "recall@1": 0.3333333333333333,
+   "hit@3": 1.0,
+   "recall@3": 1.0,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "hit@10": 1.0,
+   "recall@10": 1.0,
+   "all_found@5": 1.0,
+   "recall@30": 1.0
+  },
+  "hinglish": {
+   "n": 5,
+   "mrr": 0.7666666666666667,
+   "hit@1": 0.6,
+   "recall@1": 0.5,
+   "hit@3": 1.0,
+   "recall@3": 1.0,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "hit@10": 1.0,
+   "recall@10": 1.0,
+   "all_found@5": 1.0,
+   "recall@30": 1.0
+  }
+ },
+ "questions": [
+  {
+   "id": "q001",
+   "category": "lookup",
+   "language": "en",
+   "question": "How much does UPSRTC deduct if I cancel my ticket 5 hours before departure?",
+   "relevant": [
+    "public/upsrtc_cancellation_en.md",
+    "public/upsrtc_cancellation_hi.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/upsrtc_cancellation_en.md",
+     "chunk_index": 0,
+     "score": 0.9633
+    },
+    {
+     "doc_file": "public/upsrtc_cancellation_hi.md",
+     "chunk_index": 0,
+     "score": 0.9323
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.8534
+    },
+    {
+     "doc_file": "public/manipur_st_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.7698
+    },
+    {
+     "doc_file": "public/manipur_st_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.7401
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 7,
+     "score": 0.726
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 3,
+     "score": 0.6128
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 4,
+     "score": 0.5635
+    },
+    {
+     "doc_file": "public/apsrtc_cancellation.md",
+     "chunk_index": 2,
+     "score": 0.4975
+    },
+    {
+     "doc_file": "public/utc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.4132
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q002",
+   "category": "lookup",
+   "language": "en",
+   "question": "Can I still cancel my HRTC e-ticket 3 hours before the bus leaves?",
+   "relevant": [
+    "public/hrtc_cancellation.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 2,
+     "score": 0.9954
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 3,
+     "score": 0.9951
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 12,
+     "score": 0.9028
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 16,
+     "score": 0.7517
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 33,
+     "score": 0.6454
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 18,
+     "score": 0.4636
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 2,
+     "score": 0.3
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 8,
+     "score": 0.2766
+    },
+    {
+     "doc_file": "public/hrtc_faq.md",
+     "chunk_index": 0,
+     "score": 0.2573
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 32,
+     "score": 0.179
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q004",
+   "category": "lookup",
+   "language": "en",
+   "question": "How long after my KSRTC journey can I still file a refund claim?",
+   "relevant": [
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 9,
+     "score": 0.9907
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 10,
+     "score": 0.9293
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 10,
+     "score": 0.6437
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 42,
+     "score": 0.1754
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 29,
+     "score": 0.1158
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 28,
+     "score": 0.0963
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 12,
+     "score": 0.0687
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 8,
+     "score": 0.0402
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 11,
+     "score": 0.0351
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 9,
+     "score": 0.017
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q005",
+   "category": "lookup",
+   "language": "en",
+   "question": "Is booking an HRTC ticket online more expensive than at the counter?",
+   "relevant": [
+    "public/hrtc_faq.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/hrtc_faq.md",
+     "chunk_index": 0,
+     "score": 0.9767
+    },
+    {
+     "doc_file": "public/hrtc_faq.md",
+     "chunk_index": 1,
+     "score": 0.9545
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.3295
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 2,
+     "score": 0.0577
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 18,
+     "score": 0.0237
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 8,
+     "score": 0.0179
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 2,
+     "score": 0.0153
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 1,
+     "score": 0.0119
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 2,
+     "score": 0.0095
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 5,
+     "score": 0.0032
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q006",
+   "category": "lookup",
+   "language": "en",
+   "question": "how much do I get back if I cancel 30 hours before departure for Saffron Wheels?",
+   "relevant": [
+    "policies/saffron-wheels_v1.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 0,
+     "score": 0.9805
+    },
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 2,
+     "score": 0.8222
+    },
+    {
+     "doc_file": "policies/marigold-journeys_v1.md",
+     "chunk_index": 0,
+     "score": 0.2451
+    },
+    {
+     "doc_file": "policies/sahyadri-night-express_v1.md",
+     "chunk_index": 0,
+     "score": 0.2282
+    },
+    {
+     "doc_file": "policies/monsoon-coachlines_v1.md",
+     "chunk_index": 0,
+     "score": 0.2167
+    },
+    {
+     "doc_file": "policies/tarang-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.1813
+    },
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 0,
+     "score": 0.1753
+    },
+    {
+     "doc_file": "policies/peacock-sleeper-lines_v1.md",
+     "chunk_index": 0,
+     "score": 0.1742
+    },
+    {
+     "doc_file": "policies/kaveri-starliner_v1.md",
+     "chunk_index": 0,
+     "score": 0.1666
+    },
+    {
+     "doc_file": "policies/indradhanush-motors_v1.md",
+     "chunk_index": 0,
+     "score": 0.1661
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q008",
+   "category": "lookup",
+   "language": "en",
+   "question": "I took AbhiBus Free Cancellation. Until when can I cancel, and what do I get back?",
+   "relevant": [
+    "public/abhibus_faq.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 17,
+     "score": 0.9431
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 21,
+     "score": 0.935
+    },
+    {
+     "doc_file": "public/abhibus_assured_terms.md",
+     "chunk_index": 4,
+     "score": 0.5449
+    },
+    {
+     "doc_file": "public/abhibus_assured_terms.md",
+     "chunk_index": 3,
+     "score": 0.4103
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 0,
+     "score": 0.0
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 24,
+     "score": 0.9301
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 35,
+     "score": 0.9076
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 34,
+     "score": 0.8886
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 22,
+     "score": 0.8676
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 11,
+     "score": 0.7978
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q009",
+   "category": "lookup",
+   "language": "en",
+   "question": "How many days does APSRTC take to refund after I cancel an e-ticket?",
+   "relevant": [
+    "public/apsrtc_online_terms.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 18,
+     "score": 0.9958
+    },
+    {
+     "doc_file": "public/apsrtc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.985
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 17,
+     "score": 0.8267
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 39,
+     "score": 0.5701
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 41,
+     "score": 0.5266
+    },
+    {
+     "doc_file": "public/apsrtc_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.408
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 34,
+     "score": 0.3566
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 33,
+     "score": 0.2034
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 31,
+     "score": 0.1734
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 11,
+     "score": 0.1078
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q011",
+   "category": "boundary",
+   "language": "en",
+   "question": "what refund do I get if I cancel exactly 24 hours before departure in Neelkamal Roadways?",
+   "relevant": [
+    "policies/neelkamal-roadways_v2.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 0,
+     "score": 0.9978
+    },
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 4,
+     "score": 0.9057
+    },
+    {
+     "doc_file": "policies/indradhanush-motors_v1.md",
+     "chunk_index": 0,
+     "score": 0.8423
+    },
+    {
+     "doc_file": "policies/ashoka-highway-lines_v1.md",
+     "chunk_index": 0,
+     "score": 0.8144
+    },
+    {
+     "doc_file": "policies/chandni-intercity_v1.md",
+     "chunk_index": 0,
+     "score": 0.8082
+    },
+    {
+     "doc_file": "policies/tarang-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.8067
+    },
+    {
+     "doc_file": "policies/vayu-coaches_v1.md",
+     "chunk_index": 0,
+     "score": 0.8017
+    },
+    {
+     "doc_file": "policies/sahyadri-night-express_v1.md",
+     "chunk_index": 0,
+     "score": 0.8016
+    },
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 0,
+     "score": 0.8009
+    },
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.7785
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q012",
+   "category": "boundary",
+   "language": "en",
+   "question": "I'm cancelling exactly 6 hours before the Saffron Wheels bus leaves. What about Refund?",
+   "relevant": [
+    "policies/saffron-wheels_v1.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 0,
+     "score": 0.9924
+    },
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 4,
+     "score": 0.8625
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 30,
+     "score": 0.7253
+    },
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.6564
+    },
+    {
+     "doc_file": "policies/vayu-coaches_v1.md",
+     "chunk_index": 0,
+     "score": 0.621
+    },
+    {
+     "doc_file": "policies/ashoka-highway-lines_v1.md",
+     "chunk_index": 0,
+     "score": 0.5807
+    },
+    {
+     "doc_file": "policies/monsoon-coachlines_v1.md",
+     "chunk_index": 0,
+     "score": 0.5768
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 21,
+     "score": 0.5698
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 12,
+     "score": 0.4813
+    },
+    {
+     "doc_file": "policies/banyan-bus-co_v1.md",
+     "chunk_index": 0,
+     "score": 0.2818
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q014",
+   "category": "boundary",
+   "language": "en",
+   "question": "I booked online for HRTC, the bus leaves its origin at 6 pm and I cancel at 1:30 pm. What is deducted?",
+   "relevant": [
+    "public/hrtc_cancellation.md",
+    "public/hrtc_faq.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.9231
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.8665
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 18,
+     "score": 0.4855
+    },
+    {
+     "doc_file": "public/manipur_st_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.3407
+    },
+    {
+     "doc_file": "public/hrtc_faq.md",
+     "chunk_index": 0,
+     "score": 0.297
+    },
+    {
+     "doc_file": "public/apsrtc_cancellation.md",
+     "chunk_index": 2,
+     "score": 0.2342
+    },
+    {
+     "doc_file": "public/upsrtc_cancellation_en.md",
+     "chunk_index": 0,
+     "score": 0.2187
+    },
+    {
+     "doc_file": "public/upsrtc_cancellation_hi.md",
+     "chunk_index": 0,
+     "score": 0.1896
+    },
+    {
+     "doc_file": "public/manipur_st_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.1534
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 3,
+     "score": 0.088
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 0.5,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q015",
+   "category": "boundary",
+   "language": "en",
+   "question": "APSRTC e-ticket, I cancel 90 minutes before departure. Is that allowed and what's charged?",
+   "relevant": [
+    "public/apsrtc_online_terms.md",
+    "public/apsrtc_cancellation.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 34,
+     "score": 0.968
+    },
+    {
+     "doc_file": "public/apsrtc_cancellation.md",
+     "chunk_index": 2,
+     "score": 0.9602
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 33,
+     "score": 0.9564
+    },
+    {
+     "doc_file": "public/apsrtc_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.9246
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 6,
+     "score": 0.9205
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 9,
+     "score": 0.6422
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 8,
+     "score": 0.591
+    },
+    {
+     "doc_file": "public/utc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.3472
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 2,
+     "score": 0.168
+    },
+    {
+     "doc_file": "policies/chandni-intercity_v1.md",
+     "chunk_index": 0,
+     "score": 0.0733
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q017",
+   "category": "lookup",
+   "language": "hinglish",
+   "question": "KSRTC bus kal raat 10 baje hai, aaj raat 11 baje cancel karu to kitna paisa katega?",
+   "relevant": [
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 10,
+     "score": 0.2011
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 9,
+     "score": 0.1579
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 4,
+     "score": 0.0504
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 10,
+     "score": 0.0418
+    },
+    {
+     "doc_file": "public/manipur_st_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.0052
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 13,
+     "score": 0.004
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 29,
+     "score": 0.0012
+    },
+    {
+     "doc_file": "policies/banyan-bus-co_v1.md",
+     "chunk_index": 0,
+     "score": 0.0007
+    },
+    {
+     "doc_file": "public/utc_terms.md",
+     "chunk_index": 3,
+     "score": 0.0005
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 28,
+     "score": 0.0004
+    }
+   ],
+   "rr": 0.3333333333333333,
+   "recall@30": 1.0,
+   "hit@1": 0,
+   "recall@1": 0.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q018",
+   "category": "lookup",
+   "language": "hi",
+   "question": "UPSRTC बस छूटने से 30 मिनट पहले टिकट रद्द करूँ तो कितना पैसा वापस मिलेगा?",
+   "relevant": [
+    "public/upsrtc_cancellation_hi.md",
+    "public/upsrtc_cancellation_en.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 7,
+     "score": 0.9355
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 8,
+     "score": 0.9326
+    },
+    {
+     "doc_file": "public/upsrtc_cancellation_hi.md",
+     "chunk_index": 0,
+     "score": 0.7966
+    },
+    {
+     "doc_file": "public/upsrtc_cancellation_en.md",
+     "chunk_index": 0,
+     "score": 0.7608
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 9,
+     "score": 0.7112
+    },
+    {
+     "doc_file": "public/utc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.4312
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.4032
+    },
+    {
+     "doc_file": "public/erail_cancellation_charges_hi.md",
+     "chunk_index": 0,
+     "score": 0.3019
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.2956
+    },
+    {
+     "doc_file": "public/manipur_st_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.2697
+    }
+   ],
+   "rr": 0.3333333333333333,
+   "recall@30": 1.0,
+   "hit@1": 0,
+   "recall@1": 0.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q019",
+   "category": "lookup",
+   "language": "hinglish",
+   "question": "RSRTC ticket 2 din pehle cancel kiya to kitna refund milega?",
+   "relevant": [
+    "public/rsrtc_faq.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 7,
+     "score": 0.248
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 8,
+     "score": 0.195
+    },
+    {
+     "doc_file": "public/apsrtc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.0342
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 17,
+     "score": 0.0137
+    },
+    {
+     "doc_file": "public/manipur_st_cancellation.md",
+     "chunk_index": 3,
+     "score": 0.0114
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 27,
+     "score": 0.0033
+    },
+    {
+     "doc_file": "public/manipur_st_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.0031
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 30,
+     "score": 0.0022
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 39,
+     "score": 0.002
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 9,
+     "score": 0.0015
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q022",
+   "category": "distractor",
+   "language": "hi",
+   "question": "ट्रेन का कन्फर्म स्लीपर टिकट 4 दिन पहले कैंसिल करने पर कितना कटेगा?",
+   "relevant": [
+    "public/erail_cancellation_charges_hi.md",
+    "public/irctc_refund_rules.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/erail_cancellation_charges_hi.md",
+     "chunk_index": 3,
+     "score": 0.8496
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 4,
+     "score": 0.823
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 6,
+     "score": 0.7108
+    },
+    {
+     "doc_file": "public/erail_cancellation_charges_hi.md",
+     "chunk_index": 0,
+     "score": 0.1757
+    },
+    {
+     "doc_file": "public/manipur_st_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.1016
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 34,
+     "score": 0.0935
+    },
+    {
+     "doc_file": "public/upsrtc_cancellation_hi.md",
+     "chunk_index": 0,
+     "score": 0.0865
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 7,
+     "score": 0.0752
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 36,
+     "score": 0.0445
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 5,
+     "score": 0.0425
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q023",
+   "category": "lookup",
+   "language": "hinglish",
+   "question": "AbhiBus pe Assured liya tha, bus 3 ghante late aayi. Main baith gaya tha, paisa wapas milega?",
+   "relevant": [
+    "public/abhibus_faq.md",
+    "public/abhibus_assured_terms.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 25,
+     "score": 0.1928
+    },
+    {
+     "doc_file": "public/abhibus_assured_terms.md",
+     "chunk_index": 2,
+     "score": 0.0871
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 27,
+     "score": 0.0687
+    },
+    {
+     "doc_file": "public/abhibus_assured_terms.md",
+     "chunk_index": 0,
+     "score": 0.0583
+    },
+    {
+     "doc_file": "policies/banyan-bus-co_v1.md",
+     "chunk_index": 4,
+     "score": 0.002
+    },
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 4,
+     "score": 0.0019
+    },
+    {
+     "doc_file": "policies/kaveri-starliner_v1.md",
+     "chunk_index": 4,
+     "score": 0.0017
+    },
+    {
+     "doc_file": "policies/ashoka-highway-lines_v1.md",
+     "chunk_index": 4,
+     "score": 0.0013
+    },
+    {
+     "doc_file": "policies/indradhanush-motors_v1.md",
+     "chunk_index": 4,
+     "score": 0.0012
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 31,
+     "score": 0.0001
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q024",
+   "category": "lookup",
+   "language": "hinglish",
+   "question": "Neelkamal ki bus 5 ghante late hai, cancel karu to full refund milega?",
+   "relevant": [
+    "policies/neelkamal-roadways_v2.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 4,
+     "score": 0.8004
+    },
+    {
+     "doc_file": "policies/ganga-gati-travels_v1.md",
+     "chunk_index": 4,
+     "score": 0.1687
+    },
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 0,
+     "score": 0.1249
+    },
+    {
+     "doc_file": "policies/vayu-coaches_v1.md",
+     "chunk_index": 4,
+     "score": 0.0918
+    },
+    {
+     "doc_file": "policies/indradhanush-motors_v1.md",
+     "chunk_index": 4,
+     "score": 0.0808
+    },
+    {
+     "doc_file": "policies/marigold-journeys_v1.md",
+     "chunk_index": 4,
+     "score": 0.0676
+    },
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 4,
+     "score": 0.0655
+    },
+    {
+     "doc_file": "policies/banyan-bus-co_v1.md",
+     "chunk_index": 4,
+     "score": 0.0642
+    },
+    {
+     "doc_file": "policies/tarang-travels_v1.md",
+     "chunk_index": 4,
+     "score": 0.0639
+    },
+    {
+     "doc_file": "policies/chandni-intercity_v1.md",
+     "chunk_index": 4,
+     "score": 0.0638
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q025",
+   "category": "lookup",
+   "language": "hi",
+   "question": "TNSTC ई-टिकट बस छूटने से 45 मिनट पहले कैंसिल कर सकते हैं?",
+   "relevant": [
+    "public/tnstc_rules.md",
+    "public/tnstc_terms.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 12,
+     "score": 0.9915
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 16,
+     "score": 0.9902
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 18,
+     "score": 0.937
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 3,
+     "score": 0.8762
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 2,
+     "score": 0.8686
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 41,
+     "score": 0.6878
+    },
+    {
+     "doc_file": "public/erail_cancellation_charges_hi.md",
+     "chunk_index": 4,
+     "score": 0.4376
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 33,
+     "score": 0.2537
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 2,
+     "score": 0.2533
+    },
+    {
+     "doc_file": "public/erail_cancellation_charges_hi.md",
+     "chunk_index": 1,
+     "score": 0.2139
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q027",
+   "category": "comparison",
+   "language": "en",
+   "question": "My bus is 3 hours late and I decide not to travel. Would I get a refund with KSRTC? With TNSTC?",
+   "relevant": [
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/tnstc_terms.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 10,
+     "score": 0.8231
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 11,
+     "score": 0.5706
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 42,
+     "score": 0.5498
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 18,
+     "score": 0.533
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 41,
+     "score": 0.4702
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 12,
+     "score": 0.4469
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 8,
+     "score": 0.1259
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 27,
+     "score": 0.0961
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 17,
+     "score": 0.0818
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 2,
+     "score": 0.0348
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q028",
+   "category": "comparison",
+   "language": "en",
+   "question": "Which lets me cancel an e-ticket latest and still get money back: HRTC, KSRTC, APSRTC or RSRTC?",
+   "relevant": [
+    "public/rsrtc_faq.md",
+    "public/apsrtc_online_terms.md",
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/hrtc_cancellation.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 11,
+     "score": 0.3014
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 2,
+     "score": 0.2891
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 14,
+     "score": 0.2253
+    },
+    {
+     "doc_file": "public/apsrtc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.1932
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 25,
+     "score": 0.1036
+    },
+    {
+     "doc_file": "public/hrtc_faq.md",
+     "chunk_index": 0,
+     "score": 0.0896
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 10,
+     "score": 0.0285
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 9,
+     "score": 0.0267
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 18,
+     "score": 0.0217
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 34,
+     "score": 0.0207
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 0.75,
+   "hit@1": 1,
+   "recall@1": 0.25,
+   "hit@3": 1,
+   "recall@3": 0.5,
+   "hit@5": 1,
+   "recall@5": 0.5,
+   "hit@10": 1,
+   "recall@10": 0.75
+  },
+  {
+   "id": "q029",
+   "category": "comparison",
+   "language": "en",
+   "question": "If I partially cancel a group booking, when is the group discount withdrawn on KSRTC vs TNSTC?",
+   "relevant": [
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/tnstc_terms.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 7,
+     "score": 0.9336
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 29,
+     "score": 0.911
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 28,
+     "score": 0.8369
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 12,
+     "score": 0.1439
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 6,
+     "score": 0.1031
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 10,
+     "score": 0.0427
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 18,
+     "score": 0.027
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 10,
+     "score": 0.0212
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 31,
+     "score": 0.0196
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 22,
+     "score": 0.001
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q030",
+   "category": "comparison",
+   "language": "en",
+   "question": "For cancellation charges, is the time counted from my boarding point or from where the bus starts? Compare HRTC and KSRTC.",
+   "relevant": [
+    "public/hrtc_cancellation.md",
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 6,
+     "score": 0.5311
+    },
+    {
+     "doc_file": "public/apsrtc_cancellation.md",
+     "chunk_index": 2,
+     "score": 0.3728
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 3,
+     "score": 0.3678
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 35,
+     "score": 0.314
+    },
+    {
+     "doc_file": "public/hrtc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.2712
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 10,
+     "score": 0.2489
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 33,
+     "score": 0.2094
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 11,
+     "score": 0.1125
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 18,
+     "score": 0.1123
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 5,
+     "score": 0.0684
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q033",
+   "category": "conflict",
+   "language": "en",
+   "question": "I booked my APSRTC ticket on apsrtconline.in. Can I postpone it to another date?",
+   "relevant": [
+    "public/apsrtc_online_terms.md",
+    "public/apsrtc_postpone.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 22,
+     "score": 0.9941
+    },
+    {
+     "doc_file": "public/apsrtc_postpone.md",
+     "chunk_index": 0,
+     "score": 0.9861
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 31,
+     "score": 0.6935
+    },
+    {
+     "doc_file": "public/apsrtc_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.5328
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 12,
+     "score": 0.2849
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 2,
+     "score": 0.0167
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 34,
+     "score": 0.0018
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 11,
+     "score": 0.0015
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 22,
+     "score": 0.0005
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 18,
+     "score": 0.3889
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q034",
+   "category": "conflict",
+   "language": "en",
+   "question": "Confirmed sleeper train ticket, cancelling 30 hours before departure. How much is deducted?",
+   "relevant": [
+    "public/irctc_refund_rules.md",
+    "public/erail_cancellation_charges_hi.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 3,
+     "score": 0.9555
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 9,
+     "score": 0.9194
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 7,
+     "score": 0.8919
+    },
+    {
+     "doc_file": "public/manipur_st_cancellation.md",
+     "chunk_index": 0,
+     "score": 0.8811
+    },
+    {
+     "doc_file": "public/erail_cancellation_charges_hi.md",
+     "chunk_index": 3,
+     "score": 0.8709
+    },
+    {
+     "doc_file": "public/erail_cancellation_charges_hi.md",
+     "chunk_index": 0,
+     "score": 0.7166
+    },
+    {
+     "doc_file": "policies/peacock-sleeper-lines_v1.md",
+     "chunk_index": 0,
+     "score": 0.6713
+    },
+    {
+     "doc_file": "public/manipur_st_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.6155
+    },
+    {
+     "doc_file": "public/upsrtc_cancellation_hi.md",
+     "chunk_index": 0,
+     "score": 0.5799
+    },
+    {
+     "doc_file": "public/upsrtc_cancellation_en.md",
+     "chunk_index": 0,
+     "score": 0.5509
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 0.5,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q035",
+   "category": "conflict",
+   "language": "en",
+   "question": "I booked a TNSTC ticket at the counter. How much do I get back if I cancel 20 minutes before departure?",
+   "relevant": [
+    "public/tnstc_rules.md",
+    "public/tnstc_terms.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 18,
+     "score": 0.818
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 41,
+     "score": 0.75
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 39,
+     "score": 0.693
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 17,
+     "score": 0.6806
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 34,
+     "score": 0.4549
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 13,
+     "score": 0.0797
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 15,
+     "score": 0.0229
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 35,
+     "score": 0.0152
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 10,
+     "score": 0.0005
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 1,
+     "score": 0.0002
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q037",
+   "category": "versioning",
+   "language": "en",
+   "question": "Neelkamal Roadways: how much refund if I cancel 30 hours before departure?",
+   "relevant": [
+    "policies/neelkamal-roadways_v2.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 0,
+     "score": 0.9902
+    },
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 2,
+     "score": 0.8385
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 7,
+     "score": 0.8264
+    },
+    {
+     "doc_file": "policies/indradhanush-motors_v1.md",
+     "chunk_index": 0,
+     "score": 0.5193
+    },
+    {
+     "doc_file": "policies/ashoka-highway-lines_v1.md",
+     "chunk_index": 0,
+     "score": 0.4923
+    },
+    {
+     "doc_file": "policies/sahyadri-night-express_v1.md",
+     "chunk_index": 0,
+     "score": 0.4409
+    },
+    {
+     "doc_file": "policies/tarang-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.4349
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 5,
+     "score": 0.424
+    },
+    {
+     "doc_file": "policies/ganga-gati-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.4236
+    },
+    {
+     "doc_file": "policies/marigold-journeys_v1.md",
+     "chunk_index": 0,
+     "score": 0.4212
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q038",
+   "category": "versioning",
+   "language": "en",
+   "question": "Did Neelkamal Roadways change its cancellation policy? What changed?",
+   "relevant": [
+    "policies/neelkamal-roadways_v1.md",
+    "policies/neelkamal-roadways_v2.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 0,
+     "score": 0.9004
+    },
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 1,
+     "score": 0.7086
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 3,
+     "score": 0.0157
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 10,
+     "score": 0.0079
+    },
+    {
+     "doc_file": "policies/ashoka-highway-lines_v1.md",
+     "chunk_index": 0,
+     "score": 0.004
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 9,
+     "score": 0.0032
+    },
+    {
+     "doc_file": "policies/indradhanush-motors_v1.md",
+     "chunk_index": 0,
+     "score": 0.0031
+    },
+    {
+     "doc_file": "policies/indradhanush-motors_v1.md",
+     "chunk_index": 1,
+     "score": 0.0029
+    },
+    {
+     "doc_file": "policies/sahyadri-night-express_v1.md",
+     "chunk_index": 0,
+     "score": 0.0029
+    },
+    {
+     "doc_file": "policies/ganga-gati-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.0024
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 0.5,
+   "hit@1": 1,
+   "recall@1": 0.5,
+   "hit@3": 1,
+   "recall@3": 0.5,
+   "hit@5": 1,
+   "recall@5": 0.5,
+   "hit@10": 1,
+   "recall@10": 0.5
+  },
+  {
+   "id": "q042",
+   "category": "distractor",
+   "language": "en",
+   "question": "Do I need to file a TDR to get a refund for my KSRTC bus ticket?",
+   "relevant": [
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 50,
+     "score": 0.7845
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 42,
+     "score": 0.559
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 9,
+     "score": 0.5503
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 8,
+     "score": 0.5317
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 15,
+     "score": 0.4591
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 9,
+     "score": 0.445
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 29,
+     "score": 0.0138
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 26,
+     "score": 0.0135
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 1,
+     "score": 0.0003
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 0,
+     "score": 0.0001
+    }
+   ],
+   "rr": 0.3333333333333333,
+   "recall@30": 1.0,
+   "hit@1": 0,
+   "recall@1": 0.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q043",
+   "category": "distractor",
+   "language": "en",
+   "question": "The AC wasn't working on my KSRTC bus for half the trip. Can I get money back?",
+   "relevant": [
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 12,
+     "score": 0.9708
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 1,
+     "score": 0.2599
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 10,
+     "score": 0.2208
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 11,
+     "score": 0.1604
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 10,
+     "score": 0.1397
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 15,
+     "score": 0.0627
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 10,
+     "score": 0.0397
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 20,
+     "score": 0.0386
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 20,
+     "score": 0.031
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 17,
+     "score": 0.0194
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q045",
+   "category": "calculation",
+   "language": "en",
+   "question": "RSRTC ticket with a base fare of Rs 800, cancelled 30 hours before departure. How much do I get back?",
+   "relevant": [
+    "public/rsrtc_faq.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 7,
+     "score": 0.9886
+    },
+    {
+     "doc_file": "public/rsrtc_faq.md",
+     "chunk_index": 8,
+     "score": 0.951
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 9,
+     "score": 0.6443
+    },
+    {
+     "doc_file": "public/abhibus_assured_terms.md",
+     "chunk_index": 1,
+     "score": 0.4986
+    },
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 34,
+     "score": 0.4566
+    },
+    {
+     "doc_file": "policies/sahyadri-night-express_v1.md",
+     "chunk_index": 0,
+     "score": 0.4459
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 5,
+     "score": 0.4325
+    },
+    {
+     "doc_file": "policies/tarang-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.3846
+    },
+    {
+     "doc_file": "policies/kaveri-starliner_v1.md",
+     "chunk_index": 0,
+     "score": 0.3556
+    },
+    {
+     "doc_file": "policies/monsoon-coachlines_v1.md",
+     "chunk_index": 0,
+     "score": 0.3444
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q046",
+   "category": "calculation",
+   "language": "en",
+   "question": "Saffron Wheels ticket for Rs 1,200; I cancel 10 hours before departure. Refund amount?",
+   "relevant": [
+    "policies/saffron-wheels_v1.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 0,
+     "score": 0.9728
+    },
+    {
+     "doc_file": "public/manipur_st_cancellation.md",
+     "chunk_index": 1,
+     "score": 0.7409
+    },
+    {
+     "doc_file": "policies/saffron-wheels_v1.md",
+     "chunk_index": 2,
+     "score": 0.5992
+    },
+    {
+     "doc_file": "policies/banyan-bus-co_v1.md",
+     "chunk_index": 0,
+     "score": 0.5041
+    },
+    {
+     "doc_file": "policies/sahyadri-night-express_v1.md",
+     "chunk_index": 0,
+     "score": 0.442
+    },
+    {
+     "doc_file": "policies/neelkamal-roadways_v2.md",
+     "chunk_index": 0,
+     "score": 0.4292
+    },
+    {
+     "doc_file": "policies/kaveri-starliner_v1.md",
+     "chunk_index": 0,
+     "score": 0.4059
+    },
+    {
+     "doc_file": "policies/tarang-travels_v1.md",
+     "chunk_index": 0,
+     "score": 0.3989
+    },
+    {
+     "doc_file": "public/irctc_refund_rules.md",
+     "chunk_index": 3,
+     "score": 0.3976
+    },
+    {
+     "doc_file": "policies/marigold-journeys_v1.md",
+     "chunk_index": 0,
+     "score": 0.3959
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q051",
+   "category": "lookup",
+   "language": "hinglish",
+   "question": "upi se payment kiya tha, cancel ke baad refnd kb tk aayega?",
+   "relevant": [
+    "policies/general_refund-processing.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 37,
+     "score": 0.0114
+    },
+    {
+     "doc_file": "policies/general_refund-processing.md",
+     "chunk_index": 0,
+     "score": 0.0053
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 11,
+     "score": 0.0024
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 15,
+     "score": 0.0024
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_terms.md",
+     "chunk_index": 14,
+     "score": 0.0022
+    },
+    {
+     "doc_file": "public/abhibus_assured_terms.md",
+     "chunk_index": 4,
+     "score": 0.0021
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 14,
+     "score": 0.0021
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 15,
+     "score": 0.0021
+    },
+    {
+     "doc_file": "public/abhibus_assured_terms.md",
+     "chunk_index": 3,
+     "score": 0.002
+    },
+    {
+     "doc_file": "public/ksrtc_karnataka_refund_rules.md",
+     "chunk_index": 6,
+     "score": 0.002
+    }
+   ],
+   "rr": 0.5,
+   "recall@30": 1.0,
+   "hit@1": 0,
+   "recall@1": 0.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q052",
+   "category": "boundary",
+   "language": "en",
+   "question": "My Chandni Intercity bus is tomorrow but plans changed. It's 20 hours before departure, can I move it to another day?",
+   "relevant": [
+    "policies/chandni-intercity_v1.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "policies/chandni-intercity_v1.md",
+     "chunk_index": 2,
+     "score": 0.9766
+    },
+    {
+     "doc_file": "policies/chandni-intercity_v1.md",
+     "chunk_index": 0,
+     "score": 0.3842
+    },
+    {
+     "doc_file": "policies/banyan-bus-co_v1.md",
+     "chunk_index": 2,
+     "score": 0.1438
+    },
+    {
+     "doc_file": "policies/indradhanush-motors_v1.md",
+     "chunk_index": 2,
+     "score": 0.1214
+    },
+    {
+     "doc_file": "policies/marigold-journeys_v1.md",
+     "chunk_index": 2,
+     "score": 0.0773
+    },
+    {
+     "doc_file": "public/apsrtc_postpone.md",
+     "chunk_index": 0,
+     "score": 0.0616
+    },
+    {
+     "doc_file": "policies/deccan-dawn-travels_v1.md",
+     "chunk_index": 2,
+     "score": 0.0519
+    },
+    {
+     "doc_file": "policies/general_booking-changes.md",
+     "chunk_index": 0,
+     "score": 0.0459
+    },
+    {
+     "doc_file": "policies/monsoon-coachlines_v1.md",
+     "chunk_index": 2,
+     "score": 0.0385
+    },
+    {
+     "doc_file": "policies/kaveri-starliner_v1.md",
+     "chunk_index": 2,
+     "score": 0.0368
+    }
+   ],
+   "rr": 1.0,
+   "recall@30": 1.0,
+   "hit@1": 1,
+   "recall@1": 1.0,
+   "hit@3": 1,
+   "recall@3": 1.0,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  },
+  {
+   "id": "q054",
+   "category": "lookup",
+   "language": "en",
+   "question": "I just noticed my mother's name is spelled wrong on the ticket! The bus is tonight, will they let her board? Can I fix it?",
+   "relevant": [
+    "policies/general_booking-changes.md",
+    "policies/general_boarding.md"
+   ],
+   "retrieved": [
+    {
+     "doc_file": "public/abhibus_faq.md",
+     "chunk_index": 37,
+     "score": 0.0447
+    },
+    {
+     "doc_file": "policies/general_booking-changes.md",
+     "chunk_index": 0,
+     "score": 0.0376
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 0,
+     "score": 0.0076
+    },
+    {
+     "doc_file": "public/utc_terms.md",
+     "chunk_index": 1,
+     "score": 0.0055
+    },
+    {
+     "doc_file": "policies/general_boarding.md",
+     "chunk_index": 0,
+     "score": 0.0055
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 10,
+     "score": 0.0041
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 10,
+     "score": 0.0038
+    },
+    {
+     "doc_file": "public/tnstc_rules.md",
+     "chunk_index": 3,
+     "score": 0.0035
+    },
+    {
+     "doc_file": "public/tnstc_terms.md",
+     "chunk_index": 5,
+     "score": 0.0031
+    },
+    {
+     "doc_file": "public/apsrtc_online_terms.md",
+     "chunk_index": 3,
+     "score": 0.0029
+    }
+   ],
+   "rr": 0.5,
+   "recall@30": 1.0,
+   "hit@1": 0,
+   "recall@1": 0.0,
+   "hit@3": 1,
+   "recall@3": 0.5,
+   "hit@5": 1,
+   "recall@5": 1.0,
+   "hit@10": 1,
+   "recall@10": 1.0
+  }
+ ]
+}
