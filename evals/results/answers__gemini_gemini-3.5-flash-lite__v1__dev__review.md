@@ -432,7 +432,7 @@ No, you cannot postpone an APSRTC ticket booked on apsrtconline.in [1].
 
 Pre-ponement and post-ponement are not allowed for tickets booked through www.apsrtconline.in or B2C portals, as this facility is restricted only to tickets booked at RTC counters and ATB Agents [1].
 
-**Judge:** key facts [True, True, False], abstained False, unsupported [], contradicts False | Answer correctly states postponement is not allowed for online bookings and only for counter/ATB, but omits the older 2011 page conflict detail.
+**Judge:** key facts [True, True, False], abstained False, unsupported [], contradicts False | The answer correctly states postponement is not allowed for online bookings and is limited to counter/ATB tickets, but omits the recommendation to cancel and rebook.
 
 **Do I agree?** 
 
@@ -523,13 +523,13 @@ I don't have that information because you didn't mention the bus operator. Pleas
 
 *(Note: Depending on the operator, rules for cancelling 4 hours before departure vary. For example, HRTC deducts 25% of the ticket amount if cancelled between 4 to 12 hours prior, and no refund within 4 hours [1].)*
 
-**Judge:** key facts [True, True], abstained False, unsupported [], contradicts False | The answer asks for the bus operator and does not cite train rules, matching the reference.
+**Judge:** key facts [True, True], abstained False, unsupported [], contradicts False | The answer asks for the operator and avoids train rules, matching the reference.
 
 **Do I agree?** 
 
 ---
 
-## q041 (distractor, en): judge says **partial**
+## q041 (distractor, en): judge says **yes**
 
 **Question:** My UPSRTC bus is running more than 3 hours late. Do I get a full refund?
 
@@ -539,7 +539,7 @@ I don't have that information because you didn't mention the bus operator. Pleas
 
 I don't have that information for UPSRTC, as there are no sources available for this operator; please contact the operator directly.
 
-**Judge:** key facts [True, False], abstained True, unsupported [], contradicts False | Partial answer acknowledges lack of UPSRTC info but omits the fact that the IRCTC 3‑hour rule does not apply.
+**Judge:** key facts [True, True], abstained False, unsupported [], contradicts False | The answer correctly states no information is available for UPSRTC and suggests contacting the operator, matching the reference.
 
 **Do I agree?** 
 
@@ -649,7 +649,7 @@ Maine jo sources dekhe hain, unmein Kerala KSRTC (Kerala State Road Transport Co
 
 Kripya operator se sampark karein ya sahi operator ki details check karein [1, 2, 3, 4, 5].
 
-**Judge:** key facts [True, True], abstained True, unsupported [], contradicts False | The answer correctly states no Kerala KSRTC info and avoids giving Karnataka rules, matching the reference.
+**Judge:** key facts [True, True], abstained True, unsupported [], contradicts False | The answer correctly states no Kerala KSRTC info and avoids Karnataka rules, matching the reference.
 
 **Do I agree?** 
 

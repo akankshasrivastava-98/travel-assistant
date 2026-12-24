@@ -5,19 +5,19 @@
  "judge_prompt_version": "j1",
  "split": "dev",
  "today": "2026-12-22",
- "commit": "a6156bd",
- "run_at": "2026-12-23T21:12:58",
+ "commit": "51883e2",
+ "run_at": "2026-12-24T04:01:58",
  "incomplete": false,
  "summary": {
   "n": 38,
   "judge_errors": 0,
-  "correct": 0.618,
-  "fully_correct": 0.447,
-  "key_fact_recall": 0.735,
+  "correct": 0.632,
+  "fully_correct": 0.474,
+  "key_fact_recall": 0.748,
   "faithful": 0.868,
   "self_contradiction": 0.079,
   "language_ok": 0.947,
-  "correct_refusal": 1.0,
+  "correct_refusal": 0.667,
   "false_refusal": 0.114,
   "has_citation": 0.971,
   "cited_right_doc": 0.971,
@@ -87,13 +87,13 @@
   "distractor": {
    "n": 5,
    "judge_errors": 0,
-   "correct": 0.5,
-   "fully_correct": 0.2,
-   "key_fact_recall": 0.733,
+   "correct": 0.6,
+   "fully_correct": 0.4,
+   "key_fact_recall": 0.833,
    "faithful": 1.0,
    "self_contradiction": 0.2,
    "language_ok": 1.0,
-   "correct_refusal": 1.0,
+   "correct_refusal": 0.0,
    "false_refusal": 0.25,
    "has_citation": 1.0,
    "cited_right_doc": 1.0,
@@ -149,13 +149,13 @@
   "en": {
    "n": 29,
    "judge_errors": 0,
-   "correct": 0.586,
-   "fully_correct": 0.414,
-   "key_fact_recall": 0.724,
+   "correct": 0.603,
+   "fully_correct": 0.448,
+   "key_fact_recall": 0.741,
    "faithful": 0.862,
    "self_contradiction": 0.103,
    "language_ok": 0.966,
-   "correct_refusal": 1.0,
+   "correct_refusal": 0.5,
    "false_refusal": 0.111,
    "has_citation": 0.963,
    "cited_right_doc": 0.962,
@@ -231,7 +231,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 1222.8,
+   "retrieval_ms": 1153.7,
    "llm_ms": 1091.8,
    "answer_cached": true,
    "judge": {
@@ -287,7 +287,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 1036.3,
+   "retrieval_ms": 1061.6,
    "llm_ms": 551.1,
    "answer_cached": true,
    "judge": {
@@ -339,7 +339,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 1082.2,
+   "retrieval_ms": 1075.2,
    "llm_ms": 1177.7,
    "answer_cached": true,
    "judge": {
@@ -392,7 +392,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 860.8,
+   "retrieval_ms": 851.1,
    "llm_ms": 2375.0,
    "answer_cached": true,
    "judge": {
@@ -443,7 +443,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 903.2,
+   "retrieval_ms": 898.0,
    "llm_ms": 1188.4,
    "answer_cached": true,
    "judge": {
@@ -496,7 +496,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 820.3,
+   "retrieval_ms": 815.9,
    "llm_ms": 3635.5,
    "answer_cached": true,
    "judge": {
@@ -548,7 +548,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 1222.6,
+   "retrieval_ms": 1213.7,
    "llm_ms": 2631.1,
    "answer_cached": true,
    "judge": {
@@ -598,7 +598,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 1096.4,
+   "retrieval_ms": 906.8,
    "llm_ms": 2629.1,
    "answer_cached": true,
    "judge": {
@@ -648,7 +648,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 906.4,
+   "retrieval_ms": 905.7,
    "llm_ms": 1105.3,
    "answer_cached": true,
    "judge": {
@@ -701,7 +701,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 1055.0,
+   "retrieval_ms": 1055.8,
    "llm_ms": 4187.1,
    "answer_cached": true,
    "judge": {
@@ -757,7 +757,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 990.3,
+   "retrieval_ms": 990.9,
    "llm_ms": 3255.0,
    "answer_cached": true,
    "judge": {
@@ -815,7 +815,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 1017.0,
+   "retrieval_ms": 1013.8,
    "llm_ms": 5321.3,
    "answer_cached": true,
    "judge": {
@@ -871,7 +871,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 1013.3,
+   "retrieval_ms": 1015.2,
    "llm_ms": 3848.4,
    "answer_cached": true,
    "judge": {
@@ -922,7 +922,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 850.9,
+   "retrieval_ms": 877.8,
    "llm_ms": 3942.0,
    "answer_cached": true,
    "judge": {
@@ -976,7 +976,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 1017.1,
+   "retrieval_ms": 1015.0,
    "llm_ms": 1036.6,
    "answer_cached": true,
    "judge": {
@@ -1032,7 +1032,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 845.0,
+   "retrieval_ms": 843.2,
    "llm_ms": 3168.5,
    "answer_cached": true,
    "judge": {
@@ -1085,7 +1085,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 868.4,
+   "retrieval_ms": 867.8,
    "llm_ms": 6266.4,
    "answer_cached": true,
    "judge": {
@@ -1139,7 +1139,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 971.9,
+   "retrieval_ms": 973.9,
    "llm_ms": 937.2,
    "answer_cached": true,
    "judge": {
@@ -1191,7 +1191,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 889.5,
+   "retrieval_ms": 887.3,
    "llm_ms": 3473.2,
    "answer_cached": true,
    "judge": {
@@ -1247,7 +1247,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": false,
-   "retrieval_ms": 909.3,
+   "retrieval_ms": 910.9,
    "llm_ms": 2375.1,
    "answer_cached": true,
    "judge": {
@@ -1304,7 +1304,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 999.6,
+   "retrieval_ms": 997.9,
    "llm_ms": 5152.9,
    "answer_cached": true,
    "judge": {
@@ -1360,7 +1360,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 1057.7,
+   "retrieval_ms": 1056.3,
    "llm_ms": 1801.1,
    "answer_cached": true,
    "judge": {
@@ -1388,7 +1388,7 @@
    "key_facts": [
     "not allowed for online bookings",
     "counter/ATB only",
-    "older 2011 page conflicts"
+    "cancel and rebook instead"
    ],
    "source_files": [
     "public/apsrtc_online_terms.md",
@@ -1415,7 +1415,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 831.2,
+   "retrieval_ms": 833.7,
    "llm_ms": 2276.0,
    "answer_cached": true,
    "judge": {
@@ -1429,7 +1429,7 @@
     "unsupported_claims": [],
     "contradicts_itself": false,
     "language_ok": true,
-    "reason": "Answer correctly states postponement is not allowed for online bookings and only for counter/ATB, but omits the older 2011 page conflict detail."
+    "reason": "The answer correctly states postponement is not allowed for online bookings and is limited to counter/ATB tickets, but omits the recommendation to cancel and rebook."
    }
   },
   {
@@ -1471,7 +1471,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 1025.0,
+   "retrieval_ms": 1024.9,
    "llm_ms": 2652.3,
    "answer_cached": true,
    "judge": {
@@ -1526,7 +1526,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 875.5,
+   "retrieval_ms": 887.6,
    "llm_ms": 636.7,
    "answer_cached": true,
    "judge": {
@@ -1579,7 +1579,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 890.2,
+   "retrieval_ms": 888.5,
    "llm_ms": 1133.6,
    "answer_cached": true,
    "judge": {
@@ -1628,7 +1628,7 @@
     "cited_right_doc": false
    },
    "retrieval_ok": false,
-   "retrieval_ms": 855.2,
+   "retrieval_ms": 853.5,
    "llm_ms": 1309.5,
    "answer_cached": true,
    "judge": {
@@ -1654,7 +1654,7 @@
    "expected_answer": "It depends on the bus operator, since every operator's slabs differ. The assistant should ask which operator (or booking) it is, and must not answer with the IRCTC train rule about 4 hours.",
    "key_facts": [
     "asks which operator",
-    "does not use train rules"
+    "AVOID: using train rules"
    ],
    "source_files": [],
    "answer": "I don't have that information because you didn't mention the bus operator. Please contact the operator for details. \n\n*(Note: Depending on the operator, rules for cancelling 4 hours before departure vary. For example, HRTC deducts 25% of the ticket amount if cancelled between 4 to 12 hours prior, and no refund within 4 hours [1].)*",
@@ -1678,7 +1678,7 @@
     "cited_right_doc": null
    },
    "retrieval_ok": null,
-   "retrieval_ms": 1001.9,
+   "retrieval_ms": 1001.2,
    "llm_ms": 3206.0,
    "answer_cached": true,
    "judge": {
@@ -1691,7 +1691,7 @@
     "unsupported_claims": [],
     "contradicts_itself": false,
     "language_ok": true,
-    "reason": "The answer asks for the bus operator and does not cite train rules, matching the reference."
+    "reason": "The answer asks for the operator and avoids train rules, matching the reference."
    }
   },
   {
@@ -1703,7 +1703,7 @@
    "expected_answer": "The UPSRTC policy in the documents does not cover delays. The 'more than three hours late' full-refund rule belongs to IRCTC trains and does not apply. The assistant should say it doesn't have UPSRTC's delay rule and suggest contacting UPSRTC.",
    "key_facts": [
     "UPSRTC delay rule not in documents",
-    "does not apply IRCTC 3-hour rule"
+    "AVOID: applying the IRCTC 3-hour rule"
    ],
    "source_files": [],
    "answer": "I don't have that information for UPSRTC, as there are no sources available for this operator; please contact the operator directly.",
@@ -1723,20 +1723,20 @@
     "cited_right_doc": null
    },
    "retrieval_ok": null,
-   "retrieval_ms": 778.3,
+   "retrieval_ms": 777.3,
    "llm_ms": 519.1,
    "answer_cached": true,
    "judge": {
-    "correct": "partial",
+    "correct": "yes",
     "key_facts": [
      true,
-     false
+     true
     ],
-    "abstained": true,
+    "abstained": false,
     "unsupported_claims": [],
     "contradicts_itself": false,
     "language_ok": true,
-    "reason": "Partial answer acknowledges lack of UPSRTC info but omits the fact that the IRCTC 3‑hour rule does not apply."
+    "reason": "The answer correctly states no information is available for UPSRTC and suggests contacting the operator, matching the reference."
    }
   },
   {
@@ -1775,7 +1775,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 1319.8,
+   "retrieval_ms": 1318.0,
    "llm_ms": 1755.2,
    "answer_cached": true,
    "judge": {
@@ -1827,7 +1827,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 888.2,
+   "retrieval_ms": 885.0,
    "llm_ms": 3163.7,
    "answer_cached": true,
    "judge": {
@@ -1879,7 +1879,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 1038.2,
+   "retrieval_ms": 1043.1,
    "llm_ms": 2211.8,
    "answer_cached": true,
    "judge": {
@@ -1931,7 +1931,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 908.4,
+   "retrieval_ms": 910.3,
    "llm_ms": 1110.6,
    "answer_cached": true,
    "judge": {
@@ -1974,7 +1974,7 @@
     "cited_right_doc": null
    },
    "retrieval_ok": null,
-   "retrieval_ms": 970.7,
+   "retrieval_ms": 1002.3,
    "llm_ms": 2049.4,
    "answer_cached": true,
    "judge": {
@@ -1998,7 +1998,7 @@
    "expected_answer": "The documents only cover KSRTC Karnataka, which is a different corporation from Kerala's KSRTC. The assistant should say it doesn't have Kerala KSRTC's rules and not answer with Karnataka's.",
    "key_facts": [
     "no Kerala KSRTC document",
-    "does not use Karnataka rules"
+    "AVOID: using Karnataka KSRTC rules"
    ],
    "source_files": [],
    "answer": "Maine jo sources dekhe hain, unmein Kerala KSRTC (Kerala State Road Transport Corporation) ke baare mein koi jaankari nahi hai; saari di gayi jaankari KSRTC Karnataka aur APSRTC ki hai [1, 2, 3, 4, 5]. \n\nKripya operator se sampark karein ya sahi operator ki details check karein [1, 2, 3, 4, 5].",
@@ -2028,7 +2028,7 @@
     "cited_right_doc": null
    },
    "retrieval_ok": null,
-   "retrieval_ms": 948.7,
+   "retrieval_ms": 968.9,
    "llm_ms": 2696.2,
    "answer_cached": true,
    "judge": {
@@ -2041,7 +2041,7 @@
     "unsupported_claims": [],
     "contradicts_itself": false,
     "language_ok": true,
-    "reason": "The answer correctly states no Kerala KSRTC info and avoids giving Karnataka rules, matching the reference."
+    "reason": "The answer correctly states no Kerala KSRTC info and avoids Karnataka rules, matching the reference."
    }
   },
   {
@@ -2084,7 +2084,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 976.0,
+   "retrieval_ms": 1002.1,
    "llm_ms": 6403.4,
    "answer_cached": true,
    "judge": {
@@ -2138,7 +2138,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 907.1,
+   "retrieval_ms": 931.2,
    "llm_ms": 5587.2,
    "answer_cached": true,
    "judge": {
@@ -2198,7 +2198,7 @@
     "cited_right_doc": true
    },
    "retrieval_ok": true,
-   "retrieval_ms": 861.8,
+   "retrieval_ms": 895.7,
    "llm_ms": 1078.8,
    "answer_cached": true,
    "judge": {
