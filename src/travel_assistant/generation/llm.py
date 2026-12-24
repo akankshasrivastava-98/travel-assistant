@@ -11,6 +11,7 @@ Everything else calls complete(). That gives us, in one spot:
 import hashlib
 import json
 import random
+import re
 import time
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -19,6 +20,7 @@ from travel_assistant.config import settings
 
 CACHE_DIR = Path(__file__).resolve().parents[3] / "data" / "cache" / "llm"   # gitignored
 MAX_ATTEMPTS = 5
+MAX_WAIT_S = 120     # a provider asking us to wait longer than this is a daily quota: stop
 
 # Models that rejected `temperature` (some Gemini 3+ models no longer accept it).
 # Filled at run time the first time a model refuses, so we ask once per model.
@@ -37,6 +39,30 @@ class LLMResult:
 
 class LLMError(RuntimeError):
     pass
+
+
+class QuotaExhausted(LLMError):
+    """The provider's DAILY quota is used up. Retrying now cannot help;
+    callers should stop and resume after the reset."""
+
+
+_DURATION = re.compile(r"(?:(\d+)h)?(?:(\d+)m(?!s))?(?:([\d.]+)s)?")
+
+
+def retry_after_seconds(message):
+    """How long the provider asks us to wait, if the error says so.
+
+    Gemini: '"retryDelay": "34735s"' or 'Please retry in 9h38m55.2s'
+    Groq:   'Please try again in 7.66s'
+    """
+    m = re.search(r'"retryDelay":\s*"([\d.]+)s"', message)
+    if m:
+        return float(m.group(1))
+    m = re.search(r"(?:retry|try again) in ((?:\d+h)?(?:\d+m(?!s))?(?:[\d.]+s)?)", message)
+    if m and m.group(1):
+        h, mnt, sec = _DURATION.fullmatch(m.group(1)).groups()
+        return int(h or 0) * 3600 + int(mnt or 0) * 60 + float(sec or 0)
+    return None
 
 
 def _api_key(model):
@@ -90,11 +116,17 @@ def complete(messages, model=None, temperature=0.0, max_tokens=None, use_cache=T
                 continue
             raise
         except retryable as e:
+            asked = retry_after_seconds(str(e))
+            if asked is not None and asked > MAX_WAIT_S:
+                hours = asked / 3600
+                raise QuotaExhausted(f"{model}: daily quota used up; the provider says retry in "
+                                     f"{hours:.1f} h. Stopping instead of retrying.") from e
             if attempt == MAX_ATTEMPTS:
                 raise LLMError(f"{model}: gave up after {attempt} attempts: {e}") from e
-            # exponential backoff with jitter: ~2, 4, 8, 16 s (+ random), so many
-            # clients retrying at once don't all hit the API at the same moment
-            wait = 2 ** attempt + random.uniform(0, 1)
+            # Wait as long as the provider asks, if it says; otherwise exponential
+            # backoff with jitter (~2, 4, 8, 16 s + random), so many clients retrying
+            # at once don't all hit the API at the same moment.
+            wait = max(asked or 0, 2 ** attempt) + random.uniform(0, 1)
             print(f"  LLM busy ({type(e).__name__}), retry {attempt}/{MAX_ATTEMPTS - 1} in {wait:.0f}s")
             time.sleep(wait)
     if response is None:

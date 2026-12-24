@@ -126,3 +126,27 @@ def test_model_without_temperature_is_retried_without_it(isolated, monkeypatch):
     # remembered: the next call for this model goes without temperature straight away
     complete(msgs, model="gemini/new", use_cache=False)
     assert len(calls) == 3 and "temperature" not in calls[2]
+
+
+def test_retry_after_is_read_from_provider_errors():
+    from travel_assistant.generation.llm import retry_after_seconds
+    assert retry_after_seconds('... "retryDelay": "34735s" ...') == 34735
+    assert retry_after_seconds("Please retry in 9h38m55.5s.") == 9 * 3600 + 38 * 60 + 55.5
+    assert retry_after_seconds("Please try again in 7.66s.") == 7.66
+    assert retry_after_seconds("Please try again in 2m10s.") == 130
+    assert retry_after_seconds("no hint here") is None
+
+
+def test_daily_quota_stops_at_once(isolated, monkeypatch):
+    from travel_assistant.generation.llm import QuotaExhausted
+    litellm, calls = isolated
+
+    def daily(**kw):
+        calls.append(1)
+        raise litellm.RateLimitError('per day limit. "retryDelay": "34735s"',
+                                     llm_provider="gemini", model="x")
+
+    monkeypatch.setattr(litellm, "completion", daily)
+    with pytest.raises(QuotaExhausted):
+        complete([{"role": "user", "content": "q"}], model="gemini/x")
+    assert len(calls) == 1                     # no pointless retries
