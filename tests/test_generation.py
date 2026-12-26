@@ -150,3 +150,147 @@ def test_daily_quota_stops_at_once(isolated, monkeypatch):
     with pytest.raises(QuotaExhausted):
         complete([{"role": "user", "content": "q"}], model="gemini/x")
     assert len(calls) == 1                     # no pointless retries
+
+
+# ------------------------------------------------------------- prompt versions
+
+FROZEN = {"v1": "0b2a92657391", "v2": "a910575b9a06", "v3": "bfaed09f1035", "v4": "2fa2de32730c"}   # sha256, first 12 characters
+
+def test_split_working_hides_reasoning_from_the_user():
+    from travel_assistant.generation.answer import split_working
+    w, a = split_working("<working>23 hours -> 24h-2h band</working>\n50% is deducted [1].")
+    assert w == "23 hours -> 24h-2h band" and a == "50% is deducted [1]."
+    assert split_working("Plain v1 answer [2].") == ("", "Plain v1 answer [2].")
+    # forgotten closing tag: nothing leaks to the user
+    assert split_working("<working>thinking about slabs...")[1] == ""
+    # an "Answer:" label after the working is dropped
+    assert split_working("<working>x</working>\nAnswer: Yes [1].")[1] == "Yes [1]."
+
+
+def test_split_working_tolerates_a_wrong_closing_tag():
+    """Real case (q045, prompt v2): the model closed the working with </script>."""
+    from travel_assistant.generation.answer import split_working
+    text = ("<working>\nd) 30 hours is more than 24 hours.\ne) 95% of Rs 800 = Rs 760.\n"
+            "f) No conflicting sources.\n</script>\n\nYou will get a refund of Rs 760 [1].")
+    working, answer = split_working(text)
+    assert answer == "You will get a refund of Rs 760 [1]."
+    assert "Rs 760" in working and "</script>" not in answer
+    # no closing tag at all, but an Answer: line
+    assert split_working("<working>steps\nAnswer: No [2].")[1] == "No [2]."
+
+
+def test_split_working_real_closing_tag_variants():
+    """All seen in real prompt-v2 runs (q002, q008)."""
+    from travel_assistant.generation.answer import split_working
+    for close in ("</>", "</s working>", "</ working>", "</working>"):
+        w, a = split_working(f"<working>\nf) Sources agree.\n{close}\n\nNo, you cannot [1].")
+        assert a == "No, you cannot [1].", close
+        assert "Sources agree" in w
+
+
+def test_split_working_falls_back_to_the_step_structure():
+    """No closing marker at all: the answer starts after step f)'s paragraph."""
+    from travel_assistant.generation.answer import split_working
+    text = ("<working>\na) KSRTC\nb) 23 hours\nf) No conflicts.\n\n"
+            "KSRTC mein 50% basic fare katega [3].\n\n- Reservation fee wapas nahi milegi [3].")
+    w, a = split_working(text)
+    assert a.startswith("KSRTC mein 50%") and "Reservation fee" in a
+    assert "23 hours" in w and "50%" not in w
+
+
+def test_citations_in_the_working_are_not_counted():
+    hits = [hit("a.md"), hit("b.md")]
+    reply = Assistant(FakeRetriever(hits), fake_llm("<working>see [2]</working>Yes [1]."),
+                      today="x", prompt_version="v2").ask("Q?")
+    assert reply.cited == [1] and reply.working == "see [2]"
+
+
+def test_prompt_versions_are_selectable_and_old_ones_are_frozen():
+    import hashlib
+    from travel_assistant.generation.prompt import PROMPTS, build_messages
+    system_v2 = build_messages("Q?", [hit("a.md")], today="2026-12-22", version="v2")[0]
+    assert "<working>" in system_v2["content"]
+    # Evaluated versions must never change: their cached answers and saved results
+    # were made with exactly this text. If this fails, restore the old text and put
+    # the change in a new version.
+    for version, expected in FROZEN.items():
+        digest = hashlib.sha256(PROMPTS[version].encode()).hexdigest()[:12]
+        assert digest == expected, f"prompt {version} changed (now {digest})"
+
+
+def test_stray_answer_tags_are_removed():
+    from travel_assistant.generation.answer import split_working
+    assert split_working("<working>f) ok</working>\n<ans>\nYes [1].\n</ans>")[1] == "Yes [1]."
+
+
+def test_model_invented_structure_is_cleaned_out():
+    """Real prompt-v4 replies (q001, q014, q028, q035)."""
+    from travel_assistant.generation.answer import split_working
+    # stray tag line before / after the answer
+    assert split_working("<working>f) ok</working>\n<working>\nUPSRTC deducts 10% [1].")[1] \
+        == "UPSRTC deducts 10% [1]."
+    assert split_working("<working>f) ok</working>\n</working>\nA 25% deduction [1].")[1] \
+        == "A 25% deduction [1]."
+    assert split_working("<working>f) ok</working>\n</closed>\nAPSRTC: 1 hour [2].")[1] \
+        == "APSRTC: 1 hour [2]."
+    # an <analysis> block instead of <working>, answer wrapped in <output>
+    w, a = split_working("<analysis>\n- Operator: TNSTC\n</analysis>\n<output>\n"
+                         "The sources don't cover counter tickets [1].\n</output>")
+    assert a == "The sources don't cover counter tickets [1]."
+    assert "Operator: TNSTC" in w and "<" not in a
+
+
+def test_cleaning_leaves_normal_answers_alone():
+    from travel_assistant.generation.answer import split_working
+    text = "<working>f) ok</working>\nRefund: 95% [2].\n\n- Fee: Rs 100 [1].\n- Once per booking [1]."
+    assert split_working(text)[1] == "Refund: 95% [2].\n\n- Fee: Rs 100 [1].\n- Once per booking [1]."
+    assert split_working("नहीं, कैंसिल नहीं कर सकते [1]।")[1] == "नहीं, कैंसिल नहीं कर सकते [1]।"
+
+
+# ------------------------------------------------------------- structured output (v5)
+
+def test_structured_reply_is_parsed_and_validated():
+    from travel_assistant.generation.answer import parse_structured
+    ok = '{"working": "a) RSRTC b) 30 h", "answer": "Rs 760 back [1].", "answerable": true}'
+    assert parse_structured(ok) == ("a) RSRTC b) 30 h", "Rs 760 back [1].", True, True)
+    # not valid JSON: falls back to the tag parser, nothing leaks, flagged
+    w, a, answerable, fmt_ok = parse_structured("<working>x</working>\nRs 760 [1].")
+    assert a == "Rs 760 [1]." and answerable is None and fmt_ok is False
+
+
+def test_assistant_requests_structured_output_only_for_structured_versions():
+    from travel_assistant.generation.answer import StructuredReply
+    seen = {}
+
+    def llm(messages, model=None, use_cache=True, **kw):
+        seen.update(kw)
+        return LLMResult(text='{"working": "w", "answer": "No [1].", "answerable": false}',
+                         model="fake", input_tokens=1, output_tokens=1, latency_ms=1)
+
+    reply = Assistant(FakeRetriever([hit("a.md")]), llm, today="x", prompt_version="v5").ask("Q?")
+    assert seen["response_format"] is StructuredReply
+    assert reply.text == "No [1]." and reply.answerable is False and reply.cited == [1]
+    seen.clear()
+    Assistant(FakeRetriever([hit("a.md")]), llm, today="x", prompt_version="v4").ask("Q?")
+    assert "response_format" not in seen
+
+
+def test_cache_key_unchanged_for_calls_without_a_schema():
+    """Adding structured output must not invalidate existing cached answers."""
+    import hashlib
+    import json
+    from travel_assistant.generation.answer import StructuredReply
+    from travel_assistant.generation.llm import _cache_key
+    msgs = [{"role": "user", "content": "q"}]
+    old = hashlib.sha256(json.dumps(["m", msgs, 0.0, None], ensure_ascii=False).encode()).hexdigest()
+    assert _cache_key("m", msgs, 0.0, None) == old
+    assert _cache_key("m", msgs, 0.0, None, StructuredReply.model_json_schema()) != old
+
+
+def test_response_format_is_passed_to_the_provider(isolated, monkeypatch):
+    from travel_assistant.generation.answer import StructuredReply
+    litellm, calls = isolated
+    monkeypatch.setattr(litellm, "completion",
+                        lambda **kw: calls.append(kw) or fake_response('{"a": 1}'))
+    complete([{"role": "user", "content": "q"}], model="gemini/x", response_format=StructuredReply)
+    assert calls[0]["response_format"] is StructuredReply

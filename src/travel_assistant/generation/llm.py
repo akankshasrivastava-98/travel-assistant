@@ -70,12 +70,16 @@ def _api_key(model):
     return {"gemini": settings.llm_api_key, "groq": settings.groq_api_key}.get(provider) or None
 
 
-def _cache_key(model, messages, temperature, max_tokens):
-    payload = json.dumps([model, messages, temperature, max_tokens], ensure_ascii=False)
+def _cache_key(model, messages, temperature, max_tokens, schema=None):
+    parts = [model, messages, temperature, max_tokens]
+    if schema is not None:          # only added when used, so older cache entries stay valid
+        parts.append(schema)
+    payload = json.dumps(parts, ensure_ascii=False)
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
-def complete(messages, model=None, temperature=0.0, max_tokens=None, use_cache=True):
+def complete(messages, model=None, temperature=0.0, max_tokens=None, use_cache=True,
+             response_format=None):
     """Send a chat to the LLM and return its reply.
 
     messages:    [{"role": "system"|"user"|"assistant", "content": "..."}]
@@ -83,6 +87,8 @@ def complete(messages, model=None, temperature=0.0, max_tokens=None, use_cache=T
                  want for a support assistant and for repeatable evaluation.
                  Sent only to models that accept it; the cache keeps evals
                  repeatable either way.
+    response_format: a Pydantic model class for structured output. The provider then
+                 constrains the reply to valid JSON of that shape ("schema-enforced").
     max_tokens:  None = provider default. Careful with small values: Gemini 2.5+
                  "thinking" tokens count against this limit, and a reply can come
                  back empty if the model spends the budget on thinking.
@@ -91,7 +97,8 @@ def complete(messages, model=None, temperature=0.0, max_tokens=None, use_cache=T
     litellm.suppress_debug_info = True          # no "Give Feedback / Get Help" on every error
 
     model = model or settings.llm_model
-    key = _cache_key(model, messages, temperature, max_tokens)
+    schema = response_format.model_json_schema() if response_format is not None else None
+    key = _cache_key(model, messages, temperature, max_tokens, schema)
     cache_file = CACHE_DIR / f"{key}.json"
     if use_cache and cache_file.exists():
         return LLMResult(**{**json.loads(cache_file.read_text(encoding="utf-8")), "cached": True})
@@ -102,6 +109,8 @@ def complete(messages, model=None, temperature=0.0, max_tokens=None, use_cache=T
     for attempt in range(1, MAX_ATTEMPTS + 1):
         t0 = time.perf_counter()
         params = {"max_tokens": max_tokens} if max_tokens else {}
+        if response_format is not None:
+            params["response_format"] = response_format
         if model not in _NO_TEMPERATURE:
             params["temperature"] = temperature
         try:

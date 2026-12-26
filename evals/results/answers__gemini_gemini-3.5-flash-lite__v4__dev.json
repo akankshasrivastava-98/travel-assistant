@@ -1,0 +1,2397 @@
+{
+ "answer_model": "gemini/gemini-3.5-flash-lite",
+ "prompt_version": "v4",
+ "judge_model": "groq/openai/gpt-oss-120b",
+ "judge_prompt_version": "j1",
+ "split": "dev",
+ "today": "2026-12-22",
+ "commit": "87d5b99",
+ "run_at": "2026-12-25T11:34:57",
+ "incomplete": false,
+ "summary": {
+  "n": 38,
+  "judge_errors": 0,
+  "correct": 0.776,
+  "fully_correct": 0.632,
+  "key_fact_recall": 0.809,
+  "faithful": 1.0,
+  "self_contradiction": 0.0,
+  "language_ok": 1.0,
+  "correct_refusal": 0.667,
+  "false_refusal": 0.057,
+  "has_citation": 0.943,
+  "cited_right_doc": 0.971,
+  "invalid_citation": 0.0,
+  "format_leak": 0.0
+ },
+ "by_category": {
+  "boundary": {
+   "n": 5,
+   "judge_errors": 0,
+   "correct": 0.9,
+   "fully_correct": 0.8,
+   "key_fact_recall": 0.9,
+   "faithful": 1.0,
+   "self_contradiction": 0.0,
+   "language_ok": 1.0,
+   "correct_refusal": null,
+   "false_refusal": 0.0,
+   "has_citation": 1.0,
+   "cited_right_doc": 1.0,
+   "invalid_citation": 0.0,
+   "format_leak": 0.0
+  },
+  "calculation": {
+   "n": 2,
+   "judge_errors": 0,
+   "correct": 1.0,
+   "fully_correct": 1.0,
+   "key_fact_recall": 1.0,
+   "faithful": 1.0,
+   "self_contradiction": 0.0,
+   "language_ok": 1.0,
+   "correct_refusal": null,
+   "false_refusal": 0.0,
+   "has_citation": 1.0,
+   "cited_right_doc": 1.0,
+   "invalid_citation": 0.0,
+   "format_leak": 0.0
+  },
+  "comparison": {
+   "n": 4,
+   "judge_errors": 0,
+   "correct": 0.625,
+   "fully_correct": 0.5,
+   "key_fact_recall": 0.688,
+   "faithful": 1.0,
+   "self_contradiction": 0.0,
+   "language_ok": 1.0,
+   "correct_refusal": null,
+   "false_refusal": 0.25,
+   "has_citation": 1.0,
+   "cited_right_doc": 1.0,
+   "invalid_citation": 0.0,
+   "format_leak": 0.0
+  },
+  "conflict": {
+   "n": 3,
+   "judge_errors": 0,
+   "correct": 0.5,
+   "fully_correct": 0.0,
+   "key_fact_recall": 0.5,
+   "faithful": 1.0,
+   "self_contradiction": 0.0,
+   "language_ok": 1.0,
+   "correct_refusal": null,
+   "false_refusal": 0.0,
+   "has_citation": 1.0,
+   "cited_right_doc": 1.0,
+   "invalid_citation": 0.0,
+   "format_leak": 0.0
+  },
+  "distractor": {
+   "n": 5,
+   "judge_errors": 0,
+   "correct": 0.9,
+   "fully_correct": 0.8,
+   "key_fact_recall": 0.9,
+   "faithful": 1.0,
+   "self_contradiction": 0.0,
+   "language_ok": 1.0,
+   "correct_refusal": 0.0,
+   "false_refusal": 0.0,
+   "has_citation": 0.75,
+   "cited_right_doc": 1.0,
+   "invalid_citation": 0.0,
+   "format_leak": 0.0
+  },
+  "lookup": {
+   "n": 15,
+   "judge_errors": 0,
+   "correct": 0.767,
+   "fully_correct": 0.6,
+   "key_fact_recall": 0.833,
+   "faithful": 1.0,
+   "self_contradiction": 0.0,
+   "language_ok": 1.0,
+   "correct_refusal": null,
+   "false_refusal": 0.0,
+   "has_citation": 0.933,
+   "cited_right_doc": 0.933,
+   "invalid_citation": 0.0,
+   "format_leak": 0.0
+  },
+  "unanswerable": {
+   "n": 2,
+   "judge_errors": 0,
+   "correct": 1.0,
+   "fully_correct": 1.0,
+   "key_fact_recall": 1.0,
+   "faithful": 1.0,
+   "self_contradiction": 0.0,
+   "language_ok": 1.0,
+   "correct_refusal": 1.0,
+   "false_refusal": null,
+   "has_citation": null,
+   "cited_right_doc": null,
+   "invalid_citation": 0.0,
+   "format_leak": 0.0
+  },
+  "versioning": {
+   "n": 2,
+   "judge_errors": 0,
+   "correct": 0.5,
+   "fully_correct": 0.5,
+   "key_fact_recall": 0.5,
+   "faithful": 1.0,
+   "self_contradiction": 0.0,
+   "language_ok": 1.0,
+   "correct_refusal": null,
+   "false_refusal": 0.5,
+   "has_citation": 1.0,
+   "cited_right_doc": 1.0,
+   "invalid_citation": 0.0,
+   "format_leak": 0.0
+  }
+ },
+ "by_language": {
+  "en": {
+   "n": 29,
+   "judge_errors": 0,
+   "correct": 0.776,
+   "fully_correct": 0.621,
+   "key_fact_recall": 0.805,
+   "faithful": 1.0,
+   "self_contradiction": 0.0,
+   "language_ok": 1.0,
+   "correct_refusal": 0.5,
+   "false_refusal": 0.074,
+   "has_citation": 0.926,
+   "cited_right_doc": 0.962,
+   "invalid_citation": 0.0,
+   "format_leak": 0.0
+  },
+  "hi": {
+   "n": 3,
+   "judge_errors": 0,
+   "correct": 1.0,
+   "fully_correct": 1.0,
+   "key_fact_recall": 1.0,
+   "faithful": 1.0,
+   "self_contradiction": 0.0,
+   "language_ok": 1.0,
+   "correct_refusal": null,
+   "false_refusal": 0.0,
+   "has_citation": 1.0,
+   "cited_right_doc": 1.0,
+   "invalid_citation": 0.0,
+   "format_leak": 0.0
+  },
+  "hinglish": {
+   "n": 6,
+   "judge_errors": 0,
+   "correct": 0.667,
+   "fully_correct": 0.5,
+   "key_fact_recall": 0.736,
+   "faithful": 1.0,
+   "self_contradiction": 0.0,
+   "language_ok": 1.0,
+   "correct_refusal": 1.0,
+   "false_refusal": 0.0,
+   "has_citation": 1.0,
+   "cited_right_doc": 1.0,
+   "invalid_citation": 0.0,
+   "format_leak": 0.0
+  }
+ },
+ "questions": [
+  {
+   "id": "q001",
+   "question": "How much does UPSRTC deduct if I cancel my ticket 5 hours before departure?",
+   "language": "en",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "5 hours falls in the 'from 24 hours and up to 2 hours before' slab: 10% of the basic fare plus the reservation charges and convenience fee are retained as cancellation charges.",
+   "key_facts": [
+    "10% of basic fare",
+    "reservation charges and convenience fee retained"
+   ],
+   "source_files": [
+    "public/upsrtc_cancellation_en.md",
+    "public/upsrtc_cancellation_hi.md"
+   ],
+   "answer": "UPSRTC will deduct 10% of the basic fare, along with the reservation charges and convenience fee, if you cancel your ticket 5 hours before departure [1, 2].",
+   "working": "a) Operator: UPSRTC. Ticket type: bus ticket. Booking channel: not specified, but sources cover UPSRTC.\nb) Time before departure: 5 hours before scheduled departure time.\nc) Rule check: Source [1] (English) and Source [2] (Hindi) are for UPSRTC.\nd) Band: \"From 24 hours and up to 2 hours before the scheduled departure time\" (since 5 hours falls between 2 and 24 hours before departure).\ne) Conditions/Fees: 10% of the basic fare, reservation charges, and convenience fee would be retained as cancellation charges [1, 2].\nf) Sources [1] and [2] agree (one is English, one is Hindi).",
+   "output_tokens": 212,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1,
+    2
+   ],
+   "cited_docs": [
+    "public/upsrtc_cancellation_en.md",
+    "public/upsrtc_cancellation_hi.md"
+   ],
+   "retrieved": [
+    "public/upsrtc_cancellation_en.md",
+    "public/upsrtc_cancellation_hi.md",
+    "public/hrtc_cancellation.md",
+    "public/manipur_st_cancellation.md",
+    "public/manipur_st_cancellation.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1201.0,
+   "llm_ms": 2710.2,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly states the 10% basic fare and inclusion of reservation and convenience fees as per the cited policy."
+   }
+  },
+  {
+   "id": "q002",
+   "question": "Can I still cancel my HRTC e-ticket 3 hours before the bus leaves?",
+   "language": "en",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "No. HRTC e-tickets cannot be cancelled within 4 hours of the bus's departure from the originating station of the route, online or at counters, and no refund is given.",
+   "key_facts": [
+    "not allowed within 4 hours",
+    "counted from originating station",
+    "no refund"
+   ],
+   "source_files": [
+    "public/hrtc_cancellation.md"
+   ],
+   "answer": "No, you cannot cancel your HRTC e-ticket 3 hours before departure. E-tickets can only be cancelled up to 4 hours prior to the departure time of the bus from the originating station of the route, and within 4 hours of departure, cancellation is not allowed through any mode (online or at counters).",
+   "working": "a) Operator: HRTC. Ticket type: e-ticket. Booking channel: user account home page (online). Source 1 and 2 cover HRTC.\nb) Time before departure: 3 hours.\nc) Rule check: Sources 1 and 2 state that e-tickets can be cancelled by the user up to 4 hours prior to the departure time of the bus from the originating station of the route [1, 2].\nd) Time band: 3 hours is within 4 hours prior to departure (\"Within 4 hours to the departure time of the bus, e-Tickets can not be cancelled through any mode i.e Online or at HRTC Counters\" [1]; \"e-Tickets can not be cancelled with in 4 hours prior to the Departure Time of the bus from the Orginating Station of the route through any mode\" [2]).\ne) Conditions: Cancellation is not allowed through any mode (online or counters) within 4 hours of the departure time from the originating station of the route [1, 2].\nf) Sources 1 and 2 do not disagree; they both state cancellation is not allowed within 4 hours prior to the departure time from the originating station.",
+   "output_tokens": 331,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [],
+   "cited_docs": [],
+   "retrieved": [
+    "public/hrtc_cancellation.md",
+    "public/hrtc_cancellation.md",
+    "public/tnstc_rules.md",
+    "public/tnstc_terms.md",
+    "public/apsrtc_online_terms.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": false,
+    "invalid_citations": [],
+    "cited_right_doc": false
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1825.7,
+   "llm_ms": 7809.9,
+   "answer_cached": true,
+   "judge": {
+    "correct": "partial",
+    "key_facts": [
+     true,
+     true,
+     false
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Answer correctly says cancellation is not allowed within 4 hours and from the originating station, but omits the no‑refund detail."
+   }
+  },
+  {
+   "id": "q004",
+   "question": "How long after my KSRTC journey can I still file a refund claim?",
+   "language": "en",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "KSRTC refund claims must be submitted within 30 days from the date of journey (by email to awatar@ksrtc.org or the call centre). Claims after 30 days are not considered; claims are processed within 15 days of receipt.",
+   "key_facts": [
+    "within 30 days of journey",
+    "processed within 15 days"
+   ],
+   "source_files": [
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "answer": "You can file a refund claim within 30 days from the date of your journey; claims received after 30 days will not be considered [1]. \n\nTo submit your claim, you need to provide your PNR number or a copy of the ETM ticket along with the details of your grievance or reasons for the refund, and any additional documents if requested [1]. Claims can be submitted by email to awatar@ksrtc.org or through the call center at 9449596666 [1]. Once received, claims are verified by operating units and the refund process is completed within 15 days from the date of receiving the claim, except for cases requiring detailed investigations [1].",
+   "working": "a) Operator: KSRTC Karnataka (Source 1, 2, 3, 4).\nb) Time difference: N/A for this question.\nc) Rule for claim deadline: Refund claims shall be submitted by passengers within 30 days from the date of journey [1]. Claims received after 30 days will not be considered [1].\nd) Band: within 30 days from the date of journey.\ne) Conditions/details: \n   - Deadline: within 30 days from the date of journey; claims received after 30 days will not be considered [1].\n   - Submission method: by email to awatar@ksrtc.org or to call center on 9449596666 [1].\n   - Required info: PNR no. or copy of ETM ticket and detail of grievance / reasons for refund claim, plus additional details/documents where felt necessary [1].\n   - Processing: verified by operating units; completed within 15 days from the date of receiving the claim except where detailed investigations are required [1].\n   - Policy version: None specified in sources.\nf) Disagreements: None.",
+   "output_tokens": 412,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1
+   ],
+   "cited_docs": [
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "retrieved": [
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/ksrtc_karnataka_terms.md",
+    "public/ksrtc_karnataka_terms.md",
+    "public/tnstc_rules.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1119.7,
+   "llm_ms": 2004.5,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Answer includes both required facts (30‑day filing limit and 15‑day processing) and cites the source correctly."
+   }
+  },
+  {
+   "id": "q005",
+   "question": "Is booking an HRTC ticket online more expensive than at the counter?",
+   "language": "en",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "Yes. HRTC charges a 1.5% service charge on e-tickets, which is not refunded on cancellation. There is no service or reservation charge at HRTC booking counters.",
+   "key_facts": [
+    "1.5% service charge",
+    "non-refundable",
+    "no charge at counters"
+   ],
+   "source_files": [
+    "public/hrtc_faq.md"
+   ],
+   "answer": "Yes, booking an HRTC ticket online is more expensive because e-tickets carry a 1.5% service charge [1], whereas there are no service or reservation charges when booking at HRTC Booking Counters [2].",
+   "working": "a) Operator: HRTC. Ticket type: e-ticket vs counter booking. Booking channel: online / HRTC Online Booking Portal / mobile apps vs HRTC Booking Counters. Sources for HRTC: 1, 2, 3, 4.\nb) Time difference: N/A for this question.\nc) Rules: \n   - Source [1]: \"For e-ticket we charge a 1.5 percent service charges, which are non-refundable in case of cancellation.\"\n   - Source [2]: \"There is no service charge / reservation charges at the HRTC Booking Counters.\"\nd) Time band: N/A.\ne) Conditions/fees: e-tickets cost 1.5% service charges (non-refundable) [1]; counter bookings have no service/reservation charges [2].\nf) Disagreements: None.",
+   "output_tokens": 238,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1,
+    2
+   ],
+   "cited_docs": [
+    "public/hrtc_faq.md"
+   ],
+   "retrieved": [
+    "public/hrtc_faq.md",
+    "public/hrtc_faq.md",
+    "public/hrtc_cancellation.md",
+    "public/hrtc_cancellation.md",
+    "public/apsrtc_online_terms.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 889.2,
+   "llm_ms": 1208.8,
+   "answer_cached": true,
+   "judge": {
+    "correct": "partial",
+    "key_facts": [
+     true,
+     false,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Answer is correct but omits the non‑refundable nature of the 1.5% service charge."
+   }
+  },
+  {
+   "id": "q006",
+   "question": "how much do I get back if I cancel 30 hours before departure for Saffron Wheels?",
+   "language": "en",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "30 hours is in the '24 to under 72 hours' band: Saffron Wheels refunds 75% of the fare.",
+   "key_facts": [
+    "75% refund"
+   ],
+   "source_files": [
+    "policies/saffron-wheels_v1.md"
+   ],
+   "answer": "If you cancel 30 hours before departure for Saffron Wheels, you get a refund of 75% of your fare, as you are cancelling between 24 and 72 hours before departure [1]. Hours are counted from the scheduled departure time at your boarding point, and this applies under policy version 1 (effective 2026-06-01) [1].",
+   "working": "a) Operator: Saffron Wheels. Ticket type: general booking (implied). Booking channel: not specified. There is a source for Saffron Wheels (Sources 1 and 2).\nb) Time before departure: 30 hours.\nc) Policy version: version 1, effective from 2026-06-01 (current on 2026-12-22).\nd) Band: 24 to under 72 hours (since 30 hours falls in this range).\ne) Conditions, fees, and rules (Policy version 1, effective 2026-06-01):\n   - Hours are counted from the scheduled departure time at your boarding point [1].\n   - Cancellation at 24 to under 72 hours before departure gives a refund of 75% of the fare [1].\nf) Do any sources disagree? No.",
+   "output_tokens": 292,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1
+   ],
+   "cited_docs": [
+    "policies/saffron-wheels_v1.md"
+   ],
+   "retrieved": [
+    "policies/saffron-wheels_v1.md",
+    "policies/saffron-wheels_v1.md",
+    "policies/marigold-journeys_v1.md",
+    "policies/sahyadri-night-express_v1.md",
+    "policies/monsoon-coachlines_v1.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 914.9,
+   "llm_ms": 1823.9,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly states the 75% refund for a 30‑hour cancellation, matching the reference and sources."
+   }
+  },
+  {
+   "id": "q008",
+   "question": "I took AbhiBus Free Cancellation. Until when can I cancel, and what do I get back?",
+   "language": "en",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "Usually up to 6 hours before the bus start time (for some bus partners up to 1 hour before; the exact window is on the review page and ticket). Within the window you get 100% of the ticket base fare back; the Free Cancellation charge itself is not refunded. After the window, the bus partner's own cancellation policy applies.",
+   "key_facts": [
+    "usually 6 hours before",
+    "100% of base fare",
+    "FC charge not refunded",
+    "after window: partner policy"
+   ],
+   "source_files": [
+    "public/abhibus_faq.md"
+   ],
+   "answer": "You can cancel your booking any time before 6 hours of the journey start time, though for certain bus partners this can be done up to 1 hour in advance [1]. \n\nHere is what you get back and the rules that apply:\n- You will receive up to a 100% refund of the ticket base fare [1, 2], which will be credited to your chosen payment mode [3] (processed instantly or within 24 hours in exceptional cases) [5].\n- The Free Cancellation charge (convenience fee) will not be refunded under any circumstances [2, 3].\n- Any discounts or cashback received during booking will be deducted during the refund process [3].",
+   "working": "a) Operator: AbhiBus. Ticket type: Free Cancellation (FC) / Abhi Assured. Booking channel: AbhiBus.\nb) Time before departure: Not applicable (general question about the deadline).\nc) Rules: AbhiBus Free Cancellation policy allows cancellation any time before 6 hours of the journey start time, though for certain bus partners it can be availed up to 1 hour in advance [1]. For trips canceled through AbhiBus at least 6 hours before the bus departure, AbhiBus will reimburse the ticket amount [3].\nd) Bands: Up to 6 hours before departure (or up to 1 hour for certain partners) [1].\ne) Conditions, fees, exceptions:\n   - Base fare is refunded 100% [1, 2].\n   - The Free Cancellation / Abhi Assured charge and convenience fee will not be refunded under any circumstances [2, 3].\n   - Any discounts or cashback received during the booking process will be deducted during the refund process [3].\n   - Refunded amount is credited to the customer's chosen payment mode (UPI details may be needed in some cases) [3] or processed instantly / within 24 hours in exceptional cases [5].\nf) Do sources disagree? No.",
+   "output_tokens": 428,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "cited_docs": [
+    "public/abhibus_assured_terms.md",
+    "public/abhibus_faq.md"
+   ],
+   "retrieved": [
+    "public/abhibus_faq.md",
+    "public/abhibus_faq.md",
+    "public/abhibus_assured_terms.md",
+    "public/abhibus_assured_terms.md",
+    "public/abhibus_faq.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 827.8,
+   "llm_ms": 1645.3,
+   "answer_cached": true,
+   "judge": {
+    "correct": "partial",
+    "key_facts": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer includes the 6‑hour (or 1‑hour for some partners) window, 100% base‑fare refund, and non‑refundable FC charge, but omits the fact that after the window the partner's own cancellation policy applies."
+   }
+  },
+  {
+   "id": "q009",
+   "question": "How many days does APSRTC take to refund after I cancel an e-ticket?",
+   "language": "en",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "Refunds are normally given within 14 days of the cancellation (or receipt of email). If it takes longer, contact the helpline 0866 2570005/149.",
+   "key_facts": [
+    "14 days"
+   ],
+   "source_files": [
+    "public/apsrtc_online_terms.md"
+   ],
+   "answer": "APSRTC normally takes 14 days to issue a refund after the cancellation of a ticket or receipt of an e-mail [1]. If your refund is delayed for more than 14 days, you can contact the 24x7 helpline at 0866 2570005/149 [1].",
+   "working": "a) Operator: APSRTC. Ticket type: e-ticket. Booking channel: online/not specified (covered by APSRTC sources).\nb) Not time-sensitive calculation.\nc) Source 1 and Source 3 cover APSRTC refund terms.\nd) N/A.\ne) Refunds to passengers will be given normally in 14 days after the cancellation of ticket or receipt of e-mail [1]. If refunds are delayed more than 14 days, passengers may contact helpline telephone number at 0866 2570005/149 in all days 24X7 [1].\nf) No sources disagree.",
+   "output_tokens": 224,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1
+   ],
+   "cited_docs": [
+    "public/apsrtc_online_terms.md"
+   ],
+   "retrieved": [
+    "public/apsrtc_online_terms.md",
+    "public/apsrtc_cancellation.md",
+    "public/apsrtc_online_terms.md",
+    "public/tnstc_terms.md",
+    "public/tnstc_terms.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1228.2,
+   "llm_ms": 1231.4,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer matches the reference, provides the 14‑day refund period and helpline number, and includes no incorrect or unsupported statements."
+   }
+  },
+  {
+   "id": "q011",
+   "question": "what refund do I get if I cancel exactly 24 hours before departure in Neelkamal Roadways?",
+   "language": "en",
+   "category": "boundary",
+   "answerable": true,
+   "expected_answer": "Under the current policy (version 2, effective 1 Dec 2026), exactly 24 hours falls in the '24 to under 48 hours' band: 45% refund.",
+   "key_facts": [
+    "45% refund",
+    "version 2 / current policy"
+   ],
+   "source_files": [
+    "policies/neelkamal-roadways_v2.md"
+   ],
+   "answer": "If you cancel exactly 24 hours before departure in Neelkamal Roadways, you get a refund of 45% of your fare [1]. \n\nHere are the details under policy version 2 (effective from 2026-12-01):\n- Hours are counted from the scheduled departure time at your boarding point [1].\n- For cancellations made at least 24 hours but less than 48 hours before departure, the refund is 45% of the fare [1].",
+   "working": "a) Operator: Neelkamal Roadways. Ticket type: bus ticket. Booking channel: not specified. Source for operator: Source 1 and Source 2.\nb) Time before departure: exactly 24 hours.\nc) Policy applies from: 2026-12-01 (policy version 2). Today is 2026-12-02, so version 2 applies.\nd) Time band: \"24 to under 48 hours\" or \"at least 24 hours but less than 48 hours\". Exactly 24 hours falls into this band (\"at least 24 hours\").\ne) Conditions, fees, etc.: Hours are counted from the scheduled departure time at your boarding point [1]. Refund for 24 hours before departure is 45% of the fare [1]. Policy version 2, effective 2026-12-01 [1].\nf) No disagreement between sources.",
+   "output_tokens": 329,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1
+   ],
+   "cited_docs": [
+    "policies/neelkamal-roadways_v2.md"
+   ],
+   "retrieved": [
+    "policies/neelkamal-roadways_v2.md",
+    "policies/neelkamal-roadways_v2.md",
+    "policies/indradhanush-motors_v1.md",
+    "policies/ashoka-highway-lines_v1.md",
+    "policies/chandni-intercity_v1.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 931.7,
+   "llm_ms": 3121.9,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Answer matches reference, includes both required facts, and cites correct source."
+   }
+  },
+  {
+   "id": "q012",
+   "question": "I'm cancelling exactly 6 hours before the Saffron Wheels bus leaves. What about Refund?",
+   "language": "en",
+   "category": "boundary",
+   "answerable": true,
+   "expected_answer": "Exactly 6 hours is in the '6 to under 24 hours' band: 50% refund (less than 6 hours would be no refund).",
+   "key_facts": [
+    "50% refund"
+   ],
+   "source_files": [
+    "policies/saffron-wheels_v1.md"
+   ],
+   "answer": "You will receive a refund of 50% of your fare [1]. \n\nUsing Saffron Wheels policy version 1 (effective 2026-06-01), hours are counted from the scheduled departure time at your boarding point [1]. For cancellations made at least 6 hours and under 24 hours before departure, the refund rate is 50% [1].",
+   "working": "a) Operator: Saffron Wheels. Ticket type: general bus ticket. Booking channel: not specified. Policy version: version 1, effective 2026-06-01 (current as of 2026-12-22). Sources available: [1], [2].\nb) Time before departure: exactly 6 hours.\nc) Applicable rules: Saffron Wheels policy version 1, effective 2026-06-01 [1]. Hours are counted from the scheduled departure time at the boarding point [1].\nd) Time band: \"6 to under 24 hours\" (since \"at least 6 hours\" includes 6).\ne) Conditions, deadline, fee: 50% refund of the fare applies for cancelling at least 6 hours but less than 24 hours before departure [1].\nf) Do sources disagree? No.",
+   "output_tokens": 287,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1
+   ],
+   "cited_docs": [
+    "policies/saffron-wheels_v1.md"
+   ],
+   "retrieved": [
+    "policies/saffron-wheels_v1.md",
+    "policies/saffron-wheels_v1.md",
+    "policies/deccan-dawn-travels_v1.md",
+    "policies/vayu-coaches_v1.md",
+    "policies/ashoka-highway-lines_v1.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 919.9,
+   "llm_ms": 1567.2,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly states the 50% refund for a cancellation exactly 6 hours before departure, matching the reference and sources."
+   }
+  },
+  {
+   "id": "q014",
+   "question": "I booked online for HRTC, the bus leaves its origin at 6 pm and I cancel at 1:30 pm. What is deducted?",
+   "language": "en",
+   "category": "boundary",
+   "answerable": true,
+   "expected_answer": "That is 4.5 hours before departure from the originating station, in the '4 to 12 hours' band: 25% of the ticket amount is deducted (reservation/handling charges and the 1.5% e-ticket service charge are not refunded).",
+   "key_facts": [
+    "25% deducted",
+    "counted from originating station"
+   ],
+   "source_files": [
+    "public/hrtc_cancellation.md",
+    "public/hrtc_faq.md"
+   ],
+   "answer": "For your HRTC e-ticket cancelled 4 hours and 30 minutes before departure (between 4 and 12 hours prior to departure), a deduction of 25% of the ticket amount will be made [1]. Additionally, the 1.5% service charge for e-booking is non-refundable [4].",
+   "working": "a) Operator: HRTC. Ticket type: e-ticket (online booking). Booking channel: online. Source for HRTC: sources [1], [2], [4]. Source [2] explicitly says its rules do not apply to e-tickets; source [1] is specifically for e-tickets.\nb) Departure time: 6:00 pm. Cancellation time: 1:30 pm. Time before departure = 6:00 pm minus 1:30 pm = 4 hours and 30 minutes.\nc) Matching rule: Source [1] covers HRTC e-ticket cancellations.\nd) Time band: 4 hours and 30 minutes before departure is between 4 and 12 hours prior to departure. (Specifically, it is more than 4 hours and up to 12 hours before departure).\ne) Conditions, fees, and rules from [1] and [4]:\n   - For cancellation between 4 and 12 hours prior to departure from the originating station, 25% of the ticket amount is deducted [1].\n   - For e-tickets, HRTC charges a 1.5% service charge, which is non-refundable in case of cancellation [4].\n   - Time is counted from the departure time of the bus from the originating station of the route [1].\n   - No version date is mentioned in sources [1] and [4].\nf) Do any two sources disagree? No, source [1] and [4] complement each other.",
+   "output_tokens": 409,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1,
+    4
+   ],
+   "cited_docs": [
+    "public/hrtc_cancellation.md",
+    "public/hrtc_faq.md"
+   ],
+   "retrieved": [
+    "public/hrtc_cancellation.md",
+    "public/hrtc_cancellation.md",
+    "public/tnstc_rules.md",
+    "public/hrtc_faq.md",
+    "public/apsrtc_cancellation.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1065.5,
+   "llm_ms": 5842.3,
+   "answer_cached": true,
+   "judge": {
+    "correct": "partial",
+    "key_facts": [
+     true,
+     false
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Answer gives correct 25% deduction but does not explicitly state that the timing is counted from the originating station."
+   }
+  },
+  {
+   "id": "q015",
+   "question": "APSRTC e-ticket, I cancel 90 minutes before departure. Is that allowed and what's charged?",
+   "language": "en",
+   "category": "boundary",
+   "answerable": true,
+   "expected_answer": "Yes, APSRTC e-tickets can be cancelled up to one hour before the service start time at origin. In the e-ticket slab table this is the last row: 50% of the actual fare plus reservation charges, levies (except GST, amenities) and service charges are deducted.",
+   "key_facts": [
+    "allowed until 1 hour before",
+    "50% of actual fare",
+    "plus reservation charges and service charges"
+   ],
+   "source_files": [
+    "public/apsrtc_online_terms.md",
+    "public/apsrtc_cancellation.md"
+   ],
+   "answer": "Yes, cancellation is allowed because it is done more than one hour before the scheduled start time at the origin of the service [4]. \n\nRegarding the charges and refund rules:\n- Cancellation charges are calculated on the actual fare [4]. \n- Reservation fees and e-ticket service charges are non-refundable [4].\n- For timings between 24 hours and up to 2 hours before the scheduled service start time at the origin, the cancellation charge is 25% of the actual fare plus reservation charges and service charges [2]. For cancellations up to 1 hour before, the charge is 50% of the actual fare plus reservation charges and service charges [2].",
+   "working": "a) Operator: APSRTC. Ticket type: e-ticket. Sources available for APSRTC: [1], [2], [3], [4].\nb) Time before departure: 90 minutes (1.5 hours) before departure.\nc) Sources covering cancellation rules for APSRTC: [2] and [4].\n   - Source [4] rule 5 states: \"To avail refund, tickets should be cancelled more than one hour before the schedule start time at origin of the Service.\" 90 minutes (1.5 hours) is more than 1 hour before the scheduled start time at the origin, so cancellation for refund is allowed.\nd) Time band: 90 minutes falls into the band \"From 24 hrs before and up to 2 hrs before the Schedule service start time at origin of the bus\" (sl.no 3 in source [2]). Wait, let's check source [2] slabs:\n   - Sl.No 3: \"From 24 hrs before and up to 2 hrs before the Schedule service start time at origin of the bus\" -> Cancellation charges: 25% of the actual fare + Reservation charges + Service Charges (in case of e-tickets) [2].\n   - Wait, what about between 2 hours and 1 hour? Let's check source [2] sl.no 4: \"Up to 1 hr before Schedule service start time at origin of the bus.\" - 50% [2]. Wait, between 2 hours and 1 hour: source [2] sl.no 3 says \"up to 2 hrs before\", and sl.no 4 says \"Up to 1 hr before\". Wait, \"between 24 hrs before and up to 2 hrs before\" means >= 2 hours and < 24 hours. Wait, what about 90 minutes (1.5 hours)? 1.5 hours is less than 2 hours and more than 1 hour. Wait, let's look at the wording:\n     Source [2] sl.no 3: \"From 24 hrs before and up to 2 hrs before the Schedule service start time at origin of the bus\"\n     Source [2] sl.no 4: \"Up to 1 hr before Schedule service start time at origin of the bus.\"\n     Wait, what about between 2 hours and 1 hour? Let's check if there is a gap or overlap. Source [2] has sl.no 3 (\"up to 2 hrs before\") and sl.no 4 (\"Up to 1 hr before\"). Wait! Let's check source [1] and [3]. Source [3] goes up to 2 hrs before (sl.no 3). Source [1] has sl.no 4: \"Up to 1 hr before Schedule service start time at origin of the bus.\"\n     Wait, let's re-read source [2] sl.no 3 and 4:\n     Sl.no 3: From 24 hrs before and up to 2 hrs before the Schedule service start time at origin of the bus. (25%...)\n     Sl.no 4: Up to 1 hr before Schedule service start time at origin of the bus. (50%...)\n     Wait, where does 90 minutes (1.5 hours) fall? 1.5 hours is between 2 hours and 1 hour. Wait, let's check the policy meaning: \"up to 2 hours before\" means until 2 hours before departure (i.e. 2 hours or more before departure? No, \"up to X hours before departure = until X hours before departure; any earlier time is allowed\"). Wait, let's check the definitions given in the prompt:\n     - \"up to X hours before departure\" = until X hours before departure; any earlier time is allowed. 20 hours before is within \"up to 12 hours before\".\n     - \"between X and Y hours\" = at least the smaller number and less than the larger, unless the source says otherwise.\n     Wait, source [2] sl.no 3 says \"From 24 hrs before and up to 2 hrs before\". According to the prompt's policy meaning rules, how is \"from 24 hrs before and up to 2 hrs before\" interpreted? Wait, the prompt didn't define \"from X and up to Y\", but it defined \"up to X hours before departure\" and \"between X and Y hours\".\n     Wait, let's look at source [2] sl.no 3: \"From 24 hrs before and up to 2 hrs before...\". Since 90 minutes is 1.5 hours, it is less than 2 hours. Wait, \"up to 2 hrs before\" means until 2 hours before departure (any earlier time is allowed? No, \"up to X hours before departure\" = until X hours before departure; any earlier time is allowed. Wait, if you cancel 90 minutes before, that is *less* than 2 hours before departure).\n     Let's check source [2] sl.no 4: \"Up to 1 hr before Schedule service start time at origin of the bus.\" If you cancel 90 minutes before, is it \"up to 1 hr before\"? No, 90 minutes is 1.5 hours, which is *more* than 1 hour before departure.\n     Wait! Let's check if 90 minutes falls under sl.no 3 or sl.no 4 or if there's any ambiguity. Let's check source [2] carefully:\n     Sl.No 3: From 24 hrs before and up to 2 hrs before the Schedule service start time at origin of the bus. -> 25% of the actual fare + Reservation charges + Service Charges (in case of e-tickets) [2].\n     Sl.No 4: Up to 1 hr before Schedule service start time at origin of the bus. -> 50% of the actual fare + Reservation charges + Service Charges (in case of e-tickets) [2].\n     Wait, what about the time between 2 hours and 1 hour? The sources list sl.no 3 as \"up to 2 hrs before\" and sl.no 4 as \"Up to 1 hr before\". Wait, if the cancellation is 90 minutes (1.5 hours) before departure, let's check if it's covered. 1.5 hours is between 1 hour and 2 hours. Does source [2] cover between 2 hours and 1 hour? Let's check: sl.no 3 says \"up to 2 hrs before\" (meaning up to 2 hours remaining? Or up to 2 hours before? In Indian bus terms, \"up to 2 hrs before\" often means 2 hours before departure). Wait, let's look at the exact text in [2]:\n     \"From 24 hrs before and up to 2 hrs before the Schedule service start time at origin of the bus.\"\n     \"Up to 1 hr before Schedule service start time at origin of the bus.\"\n     Wait, let's check source [4] rule 5: \"To avail refund, tickets should be cancelled more than one hour before the schedule start time at origin of the Service.\" 90 minutes is 1.5 hours, which is more than 1 hour before, so a refund can be availed.\n     What about the charges for 90 minutes before? 90 minutes is 1.5 hours. Since it is between 2 hours and 1 hour, let's check which slab applies. Wait, \"up to 2 hrs before\" means up to 2 hours before departure. If you cancel at 1.5 hours before, that is *within* 2 hours (less than 2 hours before departure). Wait, let's check the definition of \"up to X hours before\": \"until X hours before departure; any earlier time is allowed.\" So \"up to 2 hrs before\" means any time from 24 hours up until 2 hours before departure? Or does it mean up to 2 hours remaining?\n     Let's look at source [2] sl.no 3: \"From 24 hrs before and up to 2 hrs before\". This means starting from 24 hours before up to 2 hours before (i.e. between 24 hours and 2 hours before). Therefore, 90 minutes (1.5 hours) is *less* than 2 hours before departure. Thus, it falls past the 2-hour mark. Is it covered by sl.no 4 (\"Up to 1 hr before\")? 90 minutes is 1.5 hours, which is more than 1 hour before departure.\n     Wait! Let's re-read source [2] and [4] very carefully. Are there other sources or details?\n     Let's check rule 5 of source [4]: \"To avail refund, tickets should be cancelled more than one hour before the schedule start time at origin of the Service.\" 90 minutes is 1.5 hours, which is > 1 hour, so refund is allowed.\n     What are the cancellation charges for 90 minutes before? Let's check if 90 minutes is covered by the slabs. Source [2] lists:\n     - More than 48 hrs: Only reservation charges + Service Charges [2]\n     - 48 hrs to 24 hrs: 10% + Reservation charges + Service Charges [2]\n     - 24 hrs to 2 hrs: 25% + Reservation charges + Service Charges [2]\n     - Up to 1 hr before: 50% + Reservation charges + Service Charges [2]\n     Wait, what about between 2 hours and 1 hour? The sources do not explicitly name a slab for the window between 2 hours and 1 hour, except that 90 minutes is more than 1 hour (so refund is allowed per [4]), and it is less than 2 hours. Wait, let's check if \"up to 2 hrs before\" covers up to 2 hours, or if \"up to 1 hr before\" covers up to 1 hour.\n     Wait, let's look at source [1]:\n     | 4 | Up to 1 hr before Schedule service start time at origin of the bus. | 50% of the actual fare + Reservation charges + levies(except GST,amenities) + Service Charges (in case of e-tickets) [1]\n     Source [2]:\n     | 4 | Up to 1 hr before Schedule service start time at origin of the bus. | 50% of the actual fare + Reservation charges + Service Charges (in case of e-tickets) [2]\n     Since 90 minutes is 1.5 hours (which is more than 1 hour before the scheduled start time at the origin), cancellation is allowed to avail a refund [4]. Regarding the charges, 90 minutes is between 2 hours and 1 hour before departure; the sources provide slabs for up to 2 hours before (25%) and up to 1 hour before (50%), but since 90 minutes is after 2 hours before and before 1 hour before, let's see how the sources state it. Wait! Let's check rule 2:\n     - Sl 3: From 24 hrs before and up to 2 hrs before...\n     - Sl 4: Up to 1 hr before...\n     Wait, if a source doesn't explicitly specify a separate line for between 2 hours and 1 hour, let's report what the sources state: cancellation is allowed because it is more than 1 hour before the scheduled start time at the origin [4]. The cancellation charges include reservation charges and service charges [2, 4], and reservation fee and e-ticket service charges are non-refundable [4].\n\nLet's organize the response:\n- Conclusion: Yes, cancellation is allowed because it is more than one hour before the scheduled start time at the origin [4].\n- Cancellation charges and rules:\n  - Reservation charges and e-ticket service charges are not refundable [4].\n  - Cancellation charges are calculated on the actual fare [4].\n  - For the exact charge slab, the sources specify slabs from 24 hours up to 2 hours before departure (25% of the actual fare plus reservation charges and service charges) and up to 1 hour before departure (50% of the actual fare plus reservation charges and service charges) [2].",
+   "output_tokens": 2903,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    4,
+    2
+   ],
+   "cited_docs": [
+    "public/apsrtc_cancellation.md"
+   ],
+   "retrieved": [
+    "public/apsrtc_online_terms.md",
+    "public/apsrtc_cancellation.md",
+    "public/apsrtc_online_terms.md",
+    "public/apsrtc_cancellation.md",
+    "public/rsrtc_faq.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1117.2,
+   "llm_ms": 7490.7,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Answer matches reference, includes all required facts and no errors"
+   }
+  },
+  {
+   "id": "q017",
+   "question": "KSRTC bus kal raat 10 baje hai, aaj raat 11 baje cancel karu to kitna paisa katega?",
+   "language": "hinglish",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "That is about 23 hours before departure, in KSRTC's 'between 24 hours and up to two hours' slab: 50% of the basic fare is deducted. The reservation fee is not refunded.",
+   "key_facts": [
+    "50% of basic fare deducted",
+    "reservation fee non-refundable"
+   ],
+   "source_files": [
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "answer": "Aapka cancellation departure se 23 hours pehle hai (kal raat 10 baje - aaj raat 11 baje), isliye yeh depend karta hai ki aapne ticket kahan se book kiya tha [3]:\n\n- **KSRTC counters:** Aap cancellation kar sakte hain kyunki yeh departure ke 2 hours pehle tak allowed hai [3]. Iske baad koi refund nahi milta [3].\n- **Franchisee counters:** Tripsheet generate hone se pehle (aur counters ki availability ke mutabiq) ya departure se 2 hours pehle, jo bhi pehle ho, tab tak cancellation allowed hai; uske baad koi refund nahi milta [3].\n- **Eticketing aur mobile booking:** Tripsheet generate hone se pehle (aur counters ki availability ke mutabiq) ya departure se 2 hours pehle, jo bhi pehle ho, tab tak cancellation allowed hai; uske baad cancellation request register ki jayegi [3].\n- **Master franchisee counters aur websites:** Tripsheet generate hone ya departure se 2 hours pehle tak (jo bhi pehle ho), cancellation allowed hai; uske baad koi refund nahi milta [3].\n\nSath hi, cancellation rules booking ke waqt seat chart page par bhi display hote hain [1]. Refund aane mein booking ke waqt use kiye gaye payment gateway ke through 5-10 working days lag sakte hain [1].",
+   "working": "a) Operator: KSRTC Karnataka (Sources 1, 2, 3, 4 refer to Karnataka State Road Transport Corporation - KSRTC). Ticket type/booking channel: not specified by the user (could be counters, franchisee counters, eticketing, mobile booking, etc.), so policy rules vary by booking channel as per Source 3.\nb) Departure: tomorrow at 10 pm. Cancellation: tonight at 11 pm.\nTime before departure: 23 hours (tomorrow 10 pm minus today 11 pm).\nc) Checking rules in Source 3 for KSRTC Karnataka:\n- KSRTC counters: Till two hours before departure. No refund thereafter. (23 hours is before 2 hours).\n- Franchisee counters: Till tripsheet is generated subject to availability or two hours before departure, whichever is earlier. No refund thereafter.\n- Eticketing and mobile booking: Till tripsheet is generated subject to availability or two hours before departure, whichever is earlier. Cancellation request will be registered thereafter.\n- Master franchisee counters and websites: Till tripsheet is generated or two hours before departure, whichever is earlier. No refund thereafter.\nSource 1 notes that cancellation rules are displayed as per the bus at the seat chart page for its service at the time of booking.\nd) 23 hours before departure is earlier than 2 hours before departure (and earlier than tripsheet generation deadlines).\ne) Conditions, fees, deadlines, exceptions:\n- Rules depend on where the ticket was booked (KSRTC counters, franchisee counters, eticketing and mobile booking, or master franchisee counters and websites) [3].\n- For KSRTC counters: allowed till two hours before departure, no refund thereafter [3].\n- For franchisee counters: allowed till tripsheet is generated subject to availability or two hours before departure (whichever is earlier), no refund thereafter [3].\n- For eticketing and mobile booking: allowed till tripsheet is generated subject to availability or two hours before departure (whichever is earlier), and cancellation request will be registered thereafter [3].\n- For master franchisee counters and websites: allowed till tripsheet is generated or two hours before departure (whichever is earlier), no refund thereafter [3].\n- Specific cancellation policy is also displayed at the seat chart page at the time of booking [1].\n- Refunds go through the same payment gateways and may take 5-10 working days depending on banking channels [1].\n- Policy version: None stated in sources.\nf) Do sources disagree? No.",
+   "output_tokens": 850,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    3,
+    1
+   ],
+   "cited_docs": [
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/ksrtc_karnataka_terms.md"
+   ],
+   "retrieved": [
+    "public/ksrtc_karnataka_terms.md",
+    "public/ksrtc_karnataka_terms.md",
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/rsrtc_faq.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1022.8,
+   "llm_ms": 5633.7,
+   "answer_cached": true,
+   "judge": {
+    "correct": "no",
+    "key_facts": [
+     false,
+     false
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer omits the 50% fare deduction and reservation fee non‑refund, providing only generic cancellation timing rules."
+   }
+  },
+  {
+   "id": "q018",
+   "question": "UPSRTC बस छूटने से 30 मिनट पहले टिकट रद्द करूँ तो कितना पैसा वापस मिलेगा?",
+   "language": "hi",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "कोई रिफंड नहीं। प्रस्थान से 1 घंटे पहले और प्रस्थान समय के बीच रद्द करने पर UPSRTC कोई रिफंड नहीं देता।",
+   "key_facts": [
+    "no refund",
+    "within 1 hour of departure"
+   ],
+   "source_files": [
+    "public/upsrtc_cancellation_hi.md",
+    "public/upsrtc_cancellation_en.md"
+   ],
+   "answer": "UPSRTC बस छूटने से 30 मिनट पहले टिकट रद्द करने पर आपको कोई रिफंड नहीं मिलेगा [3, 4]।",
+   "working": "a) Operator: UPSRTC, Ticket type: bus ticket, Booking channel: not specified. Source: [3], [4].\nb) Time before departure: 30 minutes before departure.\nc) UPSRTC rule matches. Today's date is 2026-12-22, but sources [3] and [4] do not specify an effective date version, so we apply the rules as stated.\nd) Time band: \"Between 1 hour before the scheduled departure time and departure time\" / \"निर्धारित प्रस्थान समय और प्रस्थान समय से 1 घंटे पहले के बीच\" (since 30 minutes is between 0 and 1 hour before departure).\ne) Conditions/fees: No refund [3], [4].\nf) No disagreement between sources [3] and [4] (one is Hindi, one is English).",
+   "output_tokens": 223,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    3,
+    4
+   ],
+   "cited_docs": [
+    "public/upsrtc_cancellation_en.md",
+    "public/upsrtc_cancellation_hi.md"
+   ],
+   "retrieved": [
+    "public/rsrtc_faq.md",
+    "public/rsrtc_faq.md",
+    "public/upsrtc_cancellation_hi.md",
+    "public/upsrtc_cancellation_en.md",
+    "public/irctc_refund_rules.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1023.0,
+   "llm_ms": 1411.0,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly states no refund for a cancellation 30 minutes before departure, matching the reference and covering both key facts."
+   }
+  },
+  {
+   "id": "q019",
+   "question": "RSRTC ticket 2 din pehle cancel kiya to kitna refund milega?",
+   "language": "hinglish",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "More than 24 hours before departure: 95% of the base fare is refunded (5% retained). Human Resource charges, accidental surcharge, toll tax and octroi are refunded completely.",
+   "key_facts": [
+    "95% of base fare",
+    "other charges refunded fully"
+   ],
+   "source_files": [
+    "public/rsrtc_faq.md"
+   ],
+   "answer": "RSRTC ke e-ticket ko 2 din pehle cancel karne par base fare ka 95% refund milta hai [2]. Iske alawa, Human Resource Charges, Accidental Surcharge, Toll Tax aur Octrai (agar laagu ho) poore tarah se refund kiye jaate hain, kyunki cancellation charges sirf base fare par hi calculate hote hain [2].\n\nRefund prapt karne ke liye, passenger ko e-ticket ke sath sambhandhit RSRTC Depot ke Chief Manager ko vyaktigat roop se / e-mail dwara / post dwara uchit kaaran ke sath ek aavedan (application) jama karna hoga [1]. E-ticket ke liye koi cash refund nahi diya jata hai; refund payment gateway process ke madhyam se kewal sambhandhit Bank Account mein hi kiya jata hai [1].",
+   "working": "a) Operator: RSRTC, Ticket type: e-ticket, Booking channel: Not explicitly stated (e-ticket cancellation rules apply). Source 1 and Source 2 are for RSRTC.\nb) Time before departure: 2 din pehle (2 days before) = 48 hours before scheduled departure time.\nc) Find the rule: Source 2, section (c)(i) states: \"If ticket is cancelled before 24 hours of scheduled departure time, 95% of base fare only would be refunded.\" [2]. Since 48 hours is before 24 hours (and also more than 24 hours), this rule applies.\nd) Band: \"before 24 hours\" -> 48 hours falls into this band (cancelling before 24 hours of scheduled departure).\ne) Conditions, fees, etc.:\n- Refund amount: 95% of the base fare only [2].\n- What is refunded completely: Human Resource Charges, Accidental Surcharge, Toll Tax, and Octrai (If applied) [2].\n- Cancellation charges are calculated only on the base fare [2].\n- Refund method: Made through the payment gateway process i.e., in respective Bank Account only; no cash refund for e-ticket [1].\n- Claim requirement / Procedure: For getting the refund, passenger should submit an application with e-ticket to the Chief Manager of respective RSRTC Depot in person/through e-mail/by post requesting with proper reason for the purpose [1].\n- Policy version: The sources for RSRTC do not state a specific version date or effective date.\nf) Disagreements: None.",
+   "output_tokens": 551,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    2,
+    1
+   ],
+   "cited_docs": [
+    "public/rsrtc_faq.md"
+   ],
+   "retrieved": [
+    "public/rsrtc_faq.md",
+    "public/rsrtc_faq.md",
+    "public/apsrtc_cancellation.md",
+    "public/irctc_refund_rules.md",
+    "public/irctc_refund_rules.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 859.0,
+   "llm_ms": 2372.6,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly states 95% base fare refund and full refund of other charges, matching the reference."
+   }
+  },
+  {
+   "id": "q022",
+   "question": "ट्रेन का कन्फर्म स्लीपर टिकट 4 दिन पहले कैंसिल करने पर कितना कटेगा?",
+   "language": "hi",
+   "category": "distractor",
+   "answerable": true,
+   "expected_answer": "प्रति यात्री रुपये 120। IRCTC नियमों में 48 घंटे से पहले स्लीपर क्लास पर फ्लैट 120 रुपये, और erail के अनुसार 72 घंटे से पहले भी रुपये 120। (यह ट्रेन का नियम है, बस का नहीं।)",
+   "key_facts": [
+    "Rs 120 per passenger"
+   ],
+   "source_files": [
+    "public/erail_cancellation_charges_hi.md",
+    "public/irctc_refund_rules.md"
+   ],
+   "answer": "ट्रेन का कन्फर्म स्लीपर टिकट 4 दिन (72 घंटे से पहले) पहले कैंसिल करने पर प्रति यात्री 120 रुपये का रद्दीकरण चार्ज कटेगा [4]।",
+   "working": "a) Operator: erail (implied by Hindi query matching erail sources, or general train query, but let's check erail source 1 and 4 which are in Hindi about erail train cancellation charges). Wait, let's look at erail sources: source [1] and source [4] are `erail_cancellation_charges_hi.md`.\nb) Time before departure: 4 days before departure = 96 hours before departure (more than 72 hours).\nc) Rule matching: erail source [4] says: \"ट्रेन के रवाना होने के 72 घंटे पहले -> रुपये 120\" (for 72 hours before departure or earlier? Wait, let's check source [4] table or source [1]). Wait, source [4] table row 1: \"ट्रेन के रवाना होने के 72 घंटे पहले: रुपये 120\" (Wait, let's check source [1] as well - source [1] discusses 72 hours to 24 hours). Wait, does source [4] have a row for 4 days before? Source [4] lists:\n- ट्रेन के रवाना होने के 72 घंटे पहले: रुपये 120 (per passenger) for reserved tickets? Wait, let's check sleeper class specifically. Source [1] specifies sleeper class is 120 Rs, but source [1] talks about \"72 घंटे के अन्दर व 24 घंटे पहले\" (between 72 hours and 24 hours before). What about more than 72 hours? Source [4] says \"ट्रेन के रवाना होने के 72 घंटे पहले -> रुपये 120\". Wait, let's check if there's any other detail.\nLet's formulate the Hindi response based on erail source [4] (and [1]):\nFor erail, cancelling a confirmed sleeper ticket 4 days (more than 72 hours) before departure incurs a cancellation charge of Rs 120 per passenger [4].",
+   "output_tokens": 486,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    4
+   ],
+   "cited_docs": [
+    "public/erail_cancellation_charges_hi.md"
+   ],
+   "retrieved": [
+    "public/erail_cancellation_charges_hi.md",
+    "public/irctc_refund_rules.md",
+    "public/irctc_refund_rules.md",
+    "public/erail_cancellation_charges_hi.md",
+    "public/manipur_st_cancellation.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1106.8,
+   "llm_ms": 12315.1,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Provides the correct Rs 120 per passenger charge, matching reference and source."
+   }
+  },
+  {
+   "id": "q023",
+   "question": "AbhiBus pe Assured liya tha, bus 3 ghante late aayi. Main baith gaya tha, paisa wapas milega?",
+   "language": "hinglish",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "Yes. With Abhi Assured, a delay of more than 2 hours at the boarding point gives up to 100% of the ticket base fare back, even if you boarded. File the claim from My Bookings within 24 hours of the journey ending. It applies only to Assured bus partners.",
+   "key_facts": [
+    "up to 100% of base fare",
+    "even if boarded",
+    "claim within 24 hours",
+    "Assured partners only"
+   ],
+   "source_files": [
+    "public/abhibus_faq.md",
+    "public/abhibus_assured_terms.md"
+   ],
+   "answer": "Haan, aapko pura paisa (ticket base fare ka 100%) wapas mil sakta hai kyunki bus 2 ghante se zyada (3 ghante) late aayi thi [3, 4].\n\nJankari aur niyam:\n- **Eligibility:** Abhi Assured ke tahat, agar bus pickup location par ya board kiye gaye point par scheduled time se 2 ghante se zyada late hoti hai, toh aap full refund ke eligible hain [3, 4].\n- **Assured Fee:** Assured ke liye liya gaya fee kisi bhi halat mein non-refundable hota hai [2].\n- **Claim Kaise Karein:** Yatra poori hone ke 24 ghante ke andar AbhiBus app par \"My Bookings\" section mein jaakar apna grievance file karein, ya support@abhibus.com par email ke zariye customer support se sampark karein [2, 3].\n- **Claim Details:** Aapke claim mein aayi samasya ki puri jankari honi chahiye [2].",
+   "working": "a) Operator: AbhiBus. Ticket type: Abhi Assured. Booking channel: AbhiBus platform. Source for this operator exists (sources 1, 2, 3, 4).\nb) Bus late by 3 hours.\nc) Rules: AbhiBus Assured policy covers bus delays exceeding 2 hours at the pickup location/scheduled arrival at the boarding point, making users eligible for a full refund (up to 100% of the ticket base fare) [3, 4].\nd) Time: 3 hours late is greater than the 2-hour buffer/delay threshold.\ne) Conditions, fees, etc.: \n   - Feature: Abhi Assured (fee collected for Assured is non-refundable under any circumstances) [2].\n   - Eligibility for delay: Bus delay at the pickup location/scheduled arrival exceeding 2 hours [3, 4].\n   - Compensation: Full refund (up to 100% of the ticket base fare) for the inconvenience caused [3, 4].\n   - How to claim: File a grievance/claim through the AbhiBus app by visiting the My Bookings section and contacting AbhiBus help/customer support via email at support@abhibus.com [2, 3].\n   - Claim deadline: Within 24 hours of completing the journey [2].\n   - Claim details: Must include detailed information about the nature of the problem faced [2].\n   - Policy version: Sources do not state a specific version date or ID for AbhiBus.\nf) Do sources disagree? Sources 3 and 4 both state that a delay exceeding 2 hours makes the user eligible for a full refund/100% of the ticket base fare.",
+   "output_tokens": 610,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    3,
+    4,
+    2
+   ],
+   "cited_docs": [
+    "public/abhibus_assured_terms.md",
+    "public/abhibus_faq.md"
+   ],
+   "retrieved": [
+    "public/abhibus_faq.md",
+    "public/abhibus_assured_terms.md",
+    "public/abhibus_faq.md",
+    "public/abhibus_assured_terms.md",
+    "policies/banyan-bus-co_v1.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 865.1,
+   "llm_ms": 6687.4,
+   "answer_cached": true,
+   "judge": {
+    "correct": "partial",
+    "key_facts": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Answer is correct but omits the fact that the refund applies only for Assured bus partners."
+   }
+  },
+  {
+   "id": "q024",
+   "question": "Neelkamal ki bus 5 ghante late hai, cancel karu to full refund milega?",
+   "language": "hinglish",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "Yes. If a Neelkamal Roadways bus departs more than 4 hours late, you can cancel and get a full refund, whatever the cancellation table says.",
+   "key_facts": [
+    "full refund",
+    "more than 4 hours late"
+   ],
+   "source_files": [
+    "policies/neelkamal-roadways_v2.md"
+   ],
+   "answer": "Haan, Neelkamal Roadways ki bus agar 4 ghante se zyada (yani 5 ghante) late hai, to aap cancel karke full refund paa sakte hain [1]. Ye policy version 2 (effective 1 December 2026) ke antargat hai [1].",
+   "working": "a) Operator: Neelkamal Roadways. Ticket type: bus. Booking channel: not specified. Source available: Source 1 and Source 3 for Neelkamal Roadways.\nb) Bus is 5 hours late.\nc) Policy version 2, effective 2026-12-01 (current date is 2026-12-22). Source 1 applies to delays for Neelkamal Roadways: \"If the bus departs more than 4 hours late, you can cancel and get a full refund, whatever the table above says.\"\nd) 5 hours is more than 4 hours.\ne) Full refund is applicable. Hours are counted from the scheduled departure time at your boarding point (Source 3 mentions this context for Neelkamal, though Source 1 handles the delay rule). Policy version used: policy version 2, effective 2026-12-01 [1, 3].\nf) No sources disagree.",
+   "output_tokens": 285,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1
+   ],
+   "cited_docs": [
+    "policies/neelkamal-roadways_v2.md"
+   ],
+   "retrieved": [
+    "policies/neelkamal-roadways_v2.md",
+    "policies/ganga-gati-travels_v1.md",
+    "policies/neelkamal-roadways_v2.md",
+    "policies/vayu-coaches_v1.md",
+    "policies/indradhanush-motors_v1.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 872.4,
+   "llm_ms": 1819.6,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly states a full refund for a bus delayed more than 4 hours, matching the reference and sources."
+   }
+  },
+  {
+   "id": "q025",
+   "question": "TNSTC ई-टिकट बस छूटने से 45 मिनट पहले कैंसिल कर सकते हैं?",
+   "language": "hi",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "नहीं। TNSTC ई-टिकट/मोबाइल टिकट केवल ओरिजिन पॉइंट से निर्धारित प्रस्थान से 1 घंटे पहले तक ही रद्द हो सकते हैं।",
+   "key_facts": [
+    "not allowed",
+    "only up to 1 hour before"
+   ],
+   "source_files": [
+    "public/tnstc_rules.md",
+    "public/tnstc_terms.md"
+   ],
+   "answer": "नहीं, TNSTC ई-टिकट बस छूटने से 45 मिनट पहले कैंसिल नहीं कर सकते हैं [1, 2]। ई-टिकट और मोबाइल टिकट की रद्दीकरण (cancellation) केवल बस के ओरिजिन पॉइंट (Origin Point) से निर्धारित प्रस्थान समय से कम से कम एक (1) घंटे पहले तक ही अनुमति है, और उसके बाद रद्दीकरण की अनुमति नहीं दी जाती है [1, 2]।",
+   "working": "a) Operator: TNSTC, ticket type: e-ticket, booking channel: online/mobile (not specified, but general rules apply to e-tickets). Source: [1], [2], [3].\nb) Departure time: 45 minutes before departure.\nc) Rules: TNSTC rules allow cancellation of e-tickets/mobile tickets only up to One (1) hour before the scheduled departure of the bus service from the Origin Point [1], [2]. After that, cancellation is not allowed [1].\nd) Time band: 45 minutes is less than 1 hour before departure, which falls after the allowed cancellation window (which closes 1 hour before departure).\ne) Conditions, deadlines, fees: Cancellation is not allowed within 1 hour of departure [1, 2].\nf) Disagreements: None between sources 1, 2, and 3 regarding the 1-hour deadline.",
+   "output_tokens": 301,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1,
+    2
+   ],
+   "cited_docs": [
+    "public/tnstc_rules.md",
+    "public/tnstc_terms.md"
+   ],
+   "retrieved": [
+    "public/tnstc_rules.md",
+    "public/tnstc_terms.md",
+    "public/tnstc_rules.md",
+    "public/hrtc_cancellation.md",
+    "public/hrtc_cancellation.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 979.1,
+   "llm_ms": 5044.1,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Answer matches reference, includes both required facts, and cites correct sources."
+   }
+  },
+  {
+   "id": "q027",
+   "question": "My bus is 3 hours late and I decide not to travel. Would I get a refund with KSRTC? With TNSTC?",
+   "language": "en",
+   "category": "comparison",
+   "answerable": true,
+   "expected_answer": "KSRTC: yes, if the bus departs more than two hours late and you did not travel, you get a full refund (file the claim within 30 days). TNSTC: no, passengers are not eligible for any refund or claim if departure is delayed up to 4 hours.",
+   "key_facts": [
+    "KSRTC full refund (more than 2 h late, not travelled)",
+    "TNSTC no refund for delays up to 4 h"
+   ],
+   "source_files": [
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/tnstc_terms.md"
+   ],
+   "answer": "Yes, with KSRTC you will get a full refund if you decide not to travel because the bus is departing late by more than two hours [1]. \n\nRegarding TNSTC, the sources don't cover TNSTC's rule for late buses.",
+   "working": "a) Operators: KSRTC Karnataka and TNSTC. Both are present in the sources.\nb) Time before/after departure: Bus is 3 hours late.\nc) KSRTC check: Source 1 covers \"Bus departing late by more than two hours or service not operated.\" Condition: \"If passenger has not travelled, full refund will be provided.\" [1]\nTNSTC check: Let's check TNSTC sources (3, 4, 5). Source 3 covers cancellations by TNSTC due to unavoidable circumstances. Source 4 covers passenger-initiated cancellation time bands. Source 5 covers general refund requests before departure. The sources don't cover TNSTC's rule for late buses.\nd) & e) KSRTC: Full refund provided if passenger has not travelled [1]. TNSTC: The sources don't cover TNSTC's rule for late buses.\nf) Do sources disagree? No.",
+   "output_tokens": 268,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1
+   ],
+   "cited_docs": [
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "retrieved": [
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/tnstc_terms.md",
+    "public/tnstc_rules.md",
+    "public/tnstc_terms.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 898.7,
+   "llm_ms": 1529.3,
+   "answer_cached": true,
+   "judge": {
+    "correct": "partial",
+    "key_facts": [
+     true,
+     false
+    ],
+    "abstained": true,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Provides correct KSRTC refund info but omits TNSTC no‑refund fact, claiming lack of source."
+   }
+  },
+  {
+   "id": "q028",
+   "question": "Which lets me cancel an e-ticket latest and still get money back: HRTC, KSRTC, APSRTC or RSRTC?",
+   "language": "en",
+   "category": "comparison",
+   "answerable": true,
+   "expected_answer": "RSRTC: up to 30 minutes before departure (50% of base fare). APSRTC: up to 1 hour before (start time at origin) . KSRTC: up to 2 hours before or until the tripsheet is generated, whichever is earlier. HRTC: up to 4 hours before departure from the route's originating station. So RSRTC is latest, HRTC earliest.",
+   "key_facts": [
+    "RSRTC 30 min",
+    "APSRTC 1 h",
+    "KSRTC 2 h / tripsheet",
+    "HRTC 4 h from origin"
+   ],
+   "source_files": [
+    "public/rsrtc_faq.md",
+    "public/apsrtc_online_terms.md",
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/hrtc_cancellation.md"
+   ],
+   "answer": "APSRTC lets you cancel an e-ticket up to one hour before the scheduled start time at the origin of the service [2]. \n\nThe provided sources do not specify a passenger cancellation time limit for RSRTC [1, 5]. Additionally, I do not have the rules for HRTC and KSRict (KSRTC), and suggest contacting those operators directly.",
+   "working": "a) Operators mentioned: HRTC, KSRTC, APSRTC, RSRTC.\nSources available:\n- Source [1], [5]: RSRTC\n- Source [2], [3], [4]: APSRTC\nNo sources available for HRTC or KSRTC.\n\nb) Not applicable (general comparison question).\n\nc) Checking rules for available operators:\n- APSRTC: \"Cancellation of e-tickets is only allowed one hour before the schedule start time at origin of the Service\" [2]. If the service is cancelled by APSRTC, tickets can be cancelled within 15 days from the date of journey to get a full refund except service charges [3].\n- RSRTC: Sources [1] and [5] mention refund of fare in case of change in bus service, cancellation of bus service, breakdown of bus service, and how to get a refund by submitting an e-ticket print out to the Chief Manager of the respective RSRTC Depot [1] or submitting e-ticket information on screen [5], but do not specify a specific latest time limit for a passenger to cancel an e-ticket compared to APSRTC's explicit \"one hour before the schedule start time at origin of the Service\" [2].\n- HRTC and KSRTC: No sources.\n\nd) APSRTC allows cancellation up to one hour before the scheduled start time at the origin [2].\n\ne) & f) For HRTC and KSRTC, I don't have sources. For APSRTC and RSRTC, APSRTC explicitly allows cancellation of e-tickets up to one hour before the scheduled start time at the origin of the service [2].\n\nRule 0 check: The user asks about HRTC and KSRTC, for which there are no sources. Rule 0 states: \"If the user asks about an operator that none of the sources belong to, say you don't have that operator's rules and suggest contacting it.\" However, the question is a comparison including APSRTC and RSRTC (which we have sources for) and HRTC/KSRTC (which we don't). I must state I don't have HRTC's and KSRTC's rules and suggest contacting them, while answering for APSRTC.\nWait, let's look at the sources for RSRTC vs APSRTC. APSRTC allows cancellation of e-tickets up to one hour before the scheduled start time at the origin of the service [2]. RSRTC sources do not state a specific passenger cancellation time deadline.\n\nLet's carefully verify Rule 0: \"If the user asks about an operator that none of the sources belong to, say you don't have that operator's rules and suggest contacting it. Do not answer with another operator's rules...\"\nSince the user asked about HRTC and KSRTC, I must mention that I do not have HRTC's and KSRTC's rules and suggest contacting them directly. For APSRTC, e-tickets are allowed to be cancelled up to one hour before the scheduled start time at the origin of the service [2]. For RSRTC, the sources do not specify a passenger cancellation deadline.",
+   "output_tokens": 761,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    2,
+    1,
+    5
+   ],
+   "cited_docs": [
+    "public/apsrtc_online_terms.md",
+    "public/rsrtc_faq.md"
+   ],
+   "retrieved": [
+    "public/rsrtc_faq.md",
+    "public/apsrtc_online_terms.md",
+    "public/apsrtc_cancellation.md",
+    "public/apsrtc_online_terms.md",
+    "public/rsrtc_faq.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": false,
+   "retrieval_ms": 919.2,
+   "llm_ms": 5753.2,
+   "answer_cached": true,
+   "judge": {
+    "correct": "no",
+    "key_facts": [
+     false,
+     true,
+     false,
+     false
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer only provides the APSRTC rule and omits RSRTC, KSRTC, and HRTC details, leading to an incorrect conclusion."
+   }
+  },
+  {
+   "id": "q029",
+   "question": "If I partially cancel a group booking, when is the group discount withdrawn on KSRTC vs TNSTC?",
+   "language": "en",
+   "category": "comparison",
+   "answerable": true,
+   "expected_answer": "KSRTC withdraws the group discount for all seats if fewer than four passengers remain. TNSTC withdraws it if fewer than 10 remain (its group discount needs 10 or more seats).",
+   "key_facts": [
+    "KSRTC fewer than 4",
+    "TNSTC fewer than 10"
+   ],
+   "source_files": [
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/tnstc_terms.md"
+   ],
+   "answer": "On KSRTC, the group discount is withdrawn if the number of passengers after partial cancellation reduces to less than four [1]. On TNSTC, the group discount is withdrawn if the number of passengers after partial cancellation reduces to less than 10 [2], [3].",
+   "working": "a) Operators: KSRTC Karnataka and TNSTC. Ticket type: group booking, partial cancellation. Channels: not specified. Sources exist for both operators.\nb) Time before departure: not applicable to this question (rules depend on passenger count after partial cancellation, not time).\nc) Rules:\n   - KSRTC Karnataka: \"In case of partial cancellations, if number of passengers after cancellations reduces to less than four, group discount for all seats will be withdrawn.\" [1]\n   - TNSTC: \"In case of partial cancellations, if number of passengers after cancellations reduces to less than 10, group discount for all seats will be withdrawn.\" [2], [3]\nd) Time bands: not applicable.\ne) Conditions/details:\n   - KSRTC Karnataka: group discount is withdrawn if the number of passengers after partial cancellation reduces to less than four [1].\n   - TNSTC: group discount is withdrawn if the number of passengers after partial cancellation reduces to less than 10 [2], [3].\nf) Disagreements: None (they are different operators with different policies).",
+   "output_tokens": 304,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1,
+    2,
+    3
+   ],
+   "cited_docs": [
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/tnstc_terms.md"
+   ],
+   "retrieved": [
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/tnstc_terms.md",
+    "public/tnstc_terms.md",
+    "public/ksrtc_karnataka_terms.md",
+    "public/ksrtc_karnataka_terms.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1120.0,
+   "llm_ms": 1502.4,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly states both KSRTC (<4) and TNSTC (<10) thresholds with citations."
+   }
+  },
+  {
+   "id": "q030",
+   "question": "For cancellation charges, is the time counted from my boarding point or from where the bus starts? Compare HRTC and KSRTC.",
+   "language": "en",
+   "category": "comparison",
+   "answerable": true,
+   "expected_answer": "HRTC counts from the departure time at the originating station of the route, not your boarding point (e.g. a Rampur-Delhi bus leaving Rampur at 5 pm: Shimla passengers can cancel only until 1 pm). KSRTC bases its slabs on the departure time at the place of boarding.",
+   "key_facts": [
+    "HRTC originating station",
+    "KSRTC place of boarding"
+   ],
+   "source_files": [
+    "public/hrtc_cancellation.md",
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "answer": "For cancellation charges, HRTC counts the time from the departure time of the bus from the originating station of the route [4], whereas KSRTC Karnataka counts the time from the departure time of the service at the place of boarding [1].",
+   "working": "a) Operators: HRTC and KSRTC Karnataka.\nb) Time difference: Not asked for a specific journey time.\nc) Rules check:\n   - HRTC: time is counted from the departure time of the bus from the originating station of the route [4].\n   - KSRTC Karnataka: time is based on the departure time of the service at the place of boarding [1].\nd) Bands: Not applicable for this comparative question.\ne) Collect conditions:\n   - HRTC: counted from the originating station of the route [4].\n   - KSRTC Karnataka: counted from the place of boarding [1].\nf) Disagreements: They differ from each other because they are different operators with different rules.",
+   "output_tokens": 215,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    4,
+    1
+   ],
+   "cited_docs": [
+    "public/hrtc_cancellation.md",
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "retrieved": [
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/apsrtc_cancellation.md",
+    "public/apsrtc_online_terms.md",
+    "public/hrtc_cancellation.md",
+    "public/ksrtc_karnataka_terms.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1081.5,
+   "llm_ms": 1407.4,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly states HRTC uses originating station time and KSRTC uses boarding point time, matching the reference."
+   }
+  },
+  {
+   "id": "q033",
+   "question": "I booked my APSRTC ticket on apsrtconline.in. Can I postpone it to another date?",
+   "language": "en",
+   "category": "conflict",
+   "answerable": true,
+   "expected_answer": "No. APSRTC's online terms say pre/postponement is allowed only for tickets booked at RTC counters and ATB agents, not for tickets booked on apsrtconline.in or B2C portals. APSRTC's older postponement page (w.e.f. 1 Sept 2011) describes postponing once, 24 hours before departure, but that does not apply to online bookings. You would need to cancel and rebook.",
+   "key_facts": [
+    "not allowed for online bookings",
+    "counter/ATB only",
+    "cancel and rebook instead"
+   ],
+   "source_files": [
+    "public/apsrtc_online_terms.md",
+    "public/apsrtc_postpone.md"
+   ],
+   "answer": "No, you cannot postpone your APSRTC ticket if you booked it on apsrtconline.in [1]. Pre-ponement and post-ponement are not allowed for tickets booked through www.apsrtconline.in or B2C portals (this facility is restricted only to tickets booked at RTC counters and at ATB Agents) [1].",
+   "working": "a) Operator: APSRTC. Ticket type: bus ticket booked on apsrtconline.in. Source: [1], [2], [3], [4].\nb) Time before departure: N/A for this question.\nc) Rule matching: Source [1] explicitly states: \"Tickets booked other than RTC / ATB counters i.e. booked at www.apsrtconline.in or through B2C portals, Pre / post-ponement of ticket is Not allowed.\" [1]\nd) Band: N/A.\ne) Conditions: Tickets booked on apsrtconline.in cannot be pre-poned or postponed [1].\nf) Disagreements: None.",
+   "output_tokens": 233,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1
+   ],
+   "cited_docs": [
+    "public/apsrtc_online_terms.md"
+   ],
+   "retrieved": [
+    "public/apsrtc_online_terms.md",
+    "public/apsrtc_postpone.md",
+    "public/apsrtc_online_terms.md",
+    "public/apsrtc_cancellation.md",
+    "public/rsrtc_faq.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 837.5,
+   "llm_ms": 1449.2,
+   "answer_cached": true,
+   "judge": {
+    "correct": "partial",
+    "key_facts": [
+     true,
+     true,
+     false
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Answer correctly states postponement is not allowed for online bookings and is limited to counters/ATB agents, but omits the recommendation to cancel and rebook."
+   }
+  },
+  {
+   "id": "q034",
+   "question": "Confirmed sleeper train ticket, cancelling 30 hours before departure. How much is deducted?",
+   "language": "en",
+   "category": "conflict",
+   "answerable": true,
+   "expected_answer": "The sources disagree. IRCTC's refund rules: between 48 and 12 hours before departure, 25% of the fare (minimum Rs 120 for sleeper). erail's Hindi page: within 72 hours but more than 24 hours before, a flat Rs 120 for sleeper. The answer should state both and point to IRCTC as the official source.",
+   "key_facts": [
+    "IRCTC 25% (min Rs 120)",
+    "erail flat Rs 120",
+    "sources disagree"
+   ],
+   "source_files": [
+    "public/irctc_refund_rules.md",
+    "public/erail_cancellation_charges_hi.md"
+   ],
+   "answer": "For cancellations made 30 hours before departure through erail, the cancellation charge for a confirmed Sleeper class ticket is a flat rate of Rs. 120 per passenger [5]. (Note: The direct IRCTC policy sources provided do not cover cancellations at 30 hours before departure [1, 2].)",
+   "working": "a) Operator: IRCTC (train ticket). Sources 1 and 2 apply (w.e.f. 12-NOVEMBER-2015). Source 5 is for erail (different platform/rules).\nb) Time before departure: 30 hours before departure.\nc) Check rule conditions: Source [1] section (a) applies when the ticket is presented for cancellation more than forty eight hours in advance... Wait, 30 hours is NOT more than 48 hours. Let's check other sources. Source [1] only covers >48 hours in the provided snippet. Wait, let's look closely at Source [1] and [2]. Source [1] has clause (a) for >48 hours. Source [2] has clerkage and RAC/WL. Wait, does the source cover 30 hours? Let's check Source [5] (erail). Source [5] is for erail, not IRCTC. The question doesn't specify erail, it says \"Confirmed sleeper train ticket\". But let's check if IRCTC sources cover 30 hours. Source [1] is for >48 hours. Source [2] is for upto 30 minutes before departure. The provided sources for IRCTC do not contain the rule for between 48 hours and 12/24 hours! Wait, let's check rule 2 instruction: \"If a part is not covered, say exactly which part ('The sources don't cover...'), and answer the rest. Say 'I don't have that information' only if nothing in the sources answers the question.\"\nWait, does Source [5] (erail) cover 72 hours to 24 hours? \"train jaane ke 72 ghante ke andar va 24 ghante pahle radd ki jaati hai... Sleeper class par 120 ru\". But Source [5] is for erail, not direct IRCTC, though the user asked about a confirmed sleeper train ticket. Wait, let's re-read the prompt: \"Confirmed sleeper train ticket, cancelling 30 hours before departure. How much is deducted?\"\nLet's check IRCTC sources: Source [1] covers > 48 hours. Source [2] covers upto 30 minutes. Therefore, the IRCTC sources do not cover the cancellation charge for cancelling 30 hours before departure.\nWait, let's check if Source [5] (erail) applies. The user didn't mention booking channel or erail, just \"Confirmed sleeper train ticket\". But Rule 5 says: \"Train rules (IRCTC, erail) never apply to buses, and bus rules never to trains...\". Source [1] and [2] are IRCTC, Source [5] is erail. Since erail is a separate operator/platform in the sources, and the user asked about a train ticket without specifying the platform, let's state what IRCTC sources cover (or don't cover) and mention erail if applicable, or state that IRCTC sources don't cover 30 hours.\nWait, let's re-read Source [5]: \"यदि एक कन्फमर्ड टिकट, ट्रेन जाने के 72 घंटे के अन्दर व 24 घंटे पहले रद्द की जाती है तो रद्दीकरण चार्जः ... 120 रु स्लीपर क्लास ... पर प्रति यात्री चार्ज किया जायगा।\" (If a confirmed ticket is cancelled within 72 hours and 24 hours before train departure, cancellation charge: ... Rs 120 for Sleeper class). 30 hours falls within 72 hours and 24 hours before departure!\nSince the user asked in English, but Source [5] is in Hindi, we should answer in English as per Rule 10 (\"Reply in the language and style of the QUESTION... English -> English\").\nLet's check the fee from Source [5] for erail (effective version in source): Rs 120 for Sleeper class.\nWait, does IRCTC source cover it? IRCTC sources [1] and [2] do not cover 30 hours.\nLet's present the erail rule since it covers cancelling 30 hours before departure (which is between 72 and 24 hours before departure) for a confirmed sleeper ticket, resulting in a deduction of Rs 120 per passenger.",
+   "output_tokens": 1015,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    5,
+    1,
+    2
+   ],
+   "cited_docs": [
+    "public/erail_cancellation_charges_hi.md",
+    "public/irctc_refund_rules.md"
+   ],
+   "retrieved": [
+    "public/irctc_refund_rules.md",
+    "public/irctc_refund_rules.md",
+    "public/rsrtc_faq.md",
+    "public/manipur_st_cancellation.md",
+    "public/erail_cancellation_charges_hi.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1032.4,
+   "llm_ms": 4113.4,
+   "answer_cached": true,
+   "judge": {
+    "correct": "partial",
+    "key_facts": [
+     false,
+     true,
+     false
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Provides erail flat Rs 120 but omits IRCTC 25% rule and the fact that sources disagree"
+   }
+  },
+  {
+   "id": "q035",
+   "question": "I booked a TNSTC ticket at the counter. How much do I get back if I cancel 20 minutes before departure?",
+   "language": "en",
+   "category": "conflict",
+   "answerable": true,
+   "expected_answer": "TNSTC's counter-ticket refund table only goes down to 60 minutes before departure (25% deduction); it doesn't say what happens closer to departure. The explicit 'only up to 1 hour before' rule applies to e-tickets and mobile tickets. The assistant should say the counter-ticket rule for under 60 minutes isn't stated, and suggest checking with the counter or commercial@tnstc.org.",
+   "key_facts": [
+    "counter table stops at 60 minutes",
+    "1-hour rule is for e-tickets",
+    "not stated for counter tickets",
+    "suggest confirming with TNSTC"
+   ],
+   "source_files": [
+    "public/tnstc_rules.md",
+    "public/tnstc_terms.md"
+   ],
+   "answer": "The sources don't cover TNSTC's specific cancellation charges for counter-booked tickets or for cancellations made less than 60 minutes before departure (Source 1's rules apply to E-tickets and M-tickets down to 60 minutes before departure). \n\nHowever, general terms state that refund requests are considered only if received before the departure time of the service [2]. Under any circumstances, the reservation fee, applicable GST on ticket cancellation, and other applicable charges will not be refunded [1, 4]. When applicable, refunds are normally processed by TNSTC in 2 weeks [2].",
+   "working": "a) Operator: TNSTC. Ticket type: Counter Booked ticket (or E-ticket/M-ticket context in rules, but source 4 mentions Counter Booked ticket passengers). Booking channel: Counter. Sources 1, 2, 3, 4 are for TNSTC.\nb) Departure time minus cancellation time = 20 minutes before departure.\nc) Rule check: Source 1 covers \"Between 60 minutes and 24 Hrs of the schedule time of departure of the bus from the origin point\" with a 25% deduction of Basic fare. Source 1 applies to \"E-ticket and M ticket\" for journey tickets. Wait, let's check if Counter Booked tickets are covered or if Source 1 is restricted. Source 1 says \"Refund rules in respect of journey tickets for E-ticket and M ticket:\". Source 4 talks about \"Counter Booked ticket passengers\". Let's check Source 1's time band for 20 minutes before departure: 20 minutes is less than 60 minutes. Source 2 says refund requests will be considered only if received *before the departure time of the service*. Source 1's bands are:\n- Before 48 hours: 10%\n- Between 24 Hrs and 48 Hrs: 20%\n- Between 60 minutes and 24 Hrs: 25%\nWhat about less than 60 minutes? Source 1 does not list a band for less than 60 minutes. But Source 2 says requests will be considered only if received before the departure time of the service. However, let's check if the sources cover cancellation charges for less than 60 minutes. Source 1 stops at \"Between 60 minutes and 24 Hrs\".\nWait, let's check Source 4 for counter tickets: it only mentions carrying the original ticket and that photocopies are invalid [4]. It does not give cancellation charges for counter tickets.\nLet's check if Source 1's rules apply to counter tickets. Source 1 specifies \"for E-ticket and M ticket\". The user booked a TNSTC ticket *at the counter*.\nLet's carefully verify what the sources say about counter tickets and cancellation charges.\nSource 1: \"Refund rules in respect of journey tickets for E-ticket and M ticket:\"\nSource 4: Mentions counter booked ticket passengers should carry original ticket.\nAre there cancellation rules for counter tickets in the sources? No.\nLet's check if 20 minutes before departure has a deduction. Source 1 covers E-tickets and M-tickets down to 60 minutes before departure (25% deduction), but does not cover less than 60 minutes or counter-booked tickets.\nWait, let's check Source 2: \"such requests will be considered only if received before the departure time of the service.\" 20 minutes before departure is before departure.\nSince the user asked about a counter ticket cancelled 20 minutes before departure:\n- The sources do not cover cancellation rules or deductions for counter-booked tickets specifically (Source 1 specifies E-ticket and M ticket).\n- For the time band (20 minutes before departure), Source 1's bands go down to 60 minutes before departure, but not 20 minutes.\nLet's formulate the answer addressing what is covered and what isn't, adhering strictly to the sources.\n\n- Operator: TNSTC [1, 2, 3, 4]\n- Ticket type: Counter booked ticket [Question]\n- Time: 20 minutes before departure [Question]\n- What sources say: \n  - Source 1 provides refund rules for E-tickets and M-tickets based on time bands (e.g., 25% deduction between 60 minutes and 24 hours before departure from the origin point), but does not cover counter-booked tickets or time frames under 60 minutes [1].\n  - Source 2 states that refund requests are considered only if received before the departure time of the service [2]. \n  - Reservation fee, applicable GST, and other applicable charges are never refunded [1, 4].\n  - Refunds are normally processed in 2 weeks by TNSTC [2].",
+   "output_tokens": 1066,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    2,
+    1,
+    4
+   ],
+   "cited_docs": [
+    "public/tnstc_rules.md",
+    "public/tnstc_terms.md"
+   ],
+   "retrieved": [
+    "public/tnstc_rules.md",
+    "public/tnstc_terms.md",
+    "public/tnstc_terms.md",
+    "public/tnstc_rules.md",
+    "public/irctc_refund_rules.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 886.7,
+   "llm_ms": 3765.8,
+   "answer_cached": true,
+   "judge": {
+    "correct": "partial",
+    "key_facts": [
+     false,
+     true,
+     true,
+     false
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer omits that the counter table stops at 60 minutes and does not suggest confirming with TNSTC, though other facts are correct."
+   }
+  },
+  {
+   "id": "q037",
+   "question": "Neelkamal Roadways: how much refund if I cancel 30 hours before departure?",
+   "language": "en",
+   "category": "versioning",
+   "answerable": true,
+   "expected_answer": "Under the current policy (version 2, effective 1 Dec 2026), 30 hours is in the '24 to under 48 hours' band: 45% refund. (The old version 1 gave 60%.)",
+   "key_facts": [
+    "45% refund",
+    "current version 2"
+   ],
+   "source_files": [
+    "policies/neelkamal-roadways_v2.md"
+   ],
+   "answer": "You will get a refund of 45% of your fare [1].\n\nUsing Neelkamal Roadways policy version 2 (effective 1 December 2026), hours are counted from the scheduled departure time at your boarding point [1]. For cancellations made between 24 and under 48 hours before departure (such as 30 hours), the refund is 45% of the fare [1].",
+   "working": "a) Operator: Neelkamal Roadways, ticket type not specified, booking channel not specified. Source 1 covers Neelkamal Roadways.\nb) Time before departure: 30 hours.\nc) Neelkamal Roadways policy version 2, effective 2026-12-01 (current on 2026-12-22).\nd) Band: 24 to under 48 hours (30 hours falls in this band).\ne) Policy version: version 2, effective 2026-12-01 [1]. Hours are counted from the scheduled departure time at your boarding point [1]. Refund for 24 to under 48 hours before departure is 45% of the fare [1].\nf) No disagreement.",
+   "output_tokens": 273,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1
+   ],
+   "cited_docs": [
+    "policies/neelkamal-roadways_v2.md"
+   ],
+   "retrieved": [
+    "policies/neelkamal-roadways_v2.md",
+    "policies/neelkamal-roadways_v2.md",
+    "policies/indradhanush-motors_v1.md",
+    "policies/ashoka-highway-lines_v1.md",
+    "policies/sahyadri-night-express_v1.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 958.5,
+   "llm_ms": 1633.6,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly states a 45% refund under version 2, matching the reference."
+   }
+  },
+  {
+   "id": "q038",
+   "question": "Did Neelkamal Roadways change its cancellation policy? What changed?",
+   "language": "en",
+   "category": "versioning",
+   "answerable": true,
+   "expected_answer": "Yes. Version 2 took effect on 1 Dec 2026 and lowered every refund band by 15 points: less than 12 h 10% to 0%; 12-24 h 25% to 10%; 24-48 h 60% to 45%; 48 h or more 75% to 60%. Other terms (rescheduling, luggage, delays, pets) are unchanged.",
+   "key_facts": [
+    "v2 from 1 Dec 2026",
+    "all bands lower",
+    "0/10/45/60 vs 10/25/60/75"
+   ],
+   "source_files": [
+    "policies/neelkamal-roadways_v1.md",
+    "policies/neelkamal-roadways_v2.md"
+   ],
+   "answer": "I don't have that information [1, 2]. The sources only provide policy version 2 of Neelkamal Roadways (effective from 1 December 2026) [1, 2], but they do not contain details of any earlier policy to show what changed.",
+   "working": "a) Operator: Neelkamal Roadways. Ticket type: general. Booking channel: general. Source for Neelkamal Roadways: sources 1 and 2.\nb) Not applicable (no specific journey time given).\nc) Policy version 2, effective 2026-12-01.\nd) Not applicable.\ne) Sources only show policy version 2, effective from 2026-12-01 [1, 2]. They do not contain any information about a previous policy version or what may have changed.\nf) No.",
+   "output_tokens": 195,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1,
+    2
+   ],
+   "cited_docs": [
+    "policies/neelkamal-roadways_v2.md"
+   ],
+   "retrieved": [
+    "policies/neelkamal-roadways_v2.md",
+    "policies/neelkamal-roadways_v2.md",
+    "public/ksrtc_karnataka_terms.md",
+    "policies/ashoka-highway-lines_v1.md",
+    "policies/indradhanush-motors_v1.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": false,
+   "retrieval_ms": 862.4,
+   "llm_ms": 1402.4,
+   "answer_cached": true,
+   "judge": {
+    "correct": "no",
+    "key_facts": [
+     false,
+     false,
+     false
+    ],
+    "abstained": true,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The assistant incorrectly claims lack of information and provides no key facts, while the reference answer contains the required details."
+   }
+  },
+  {
+   "id": "q040",
+   "question": "What's the charge if I cancel my bus ticket 4 hours before departure?",
+   "language": "en",
+   "category": "distractor",
+   "answerable": true,
+   "expected_answer": "It depends on the bus operator, since every operator's slabs differ. The assistant should ask which operator (or booking) it is, and must not answer with the IRCTC train rule about 4 hours.",
+   "key_facts": [
+    "asks which operator",
+    "AVOID: using train rules"
+   ],
+   "source_files": [],
+   "answer": "Please let me know which bus operator your ticket is with (for example, HRTC, APSRTC, Manipur State Transport, or RSRTC), as cancellation charges vary by operator.",
+   "working": "a) Operator: The question does not name an operator. Since cancellation charges depend entirely on the operator and the sources cover multiple bus operators (HRTC [1], APSRTC [2, 3], Manipur State Transport [4], RSRTC [5]), I need to ask which operator the user is booking with.\nb) Time: 4 hours before departure.\nc) Rules: Cannot determine without operator.\nd) Bands: N/A.\ne) Collect: N/A.\nf) Disagreements: N/A.",
+   "output_tokens": 161,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [],
+   "cited_docs": [],
+   "retrieved": [
+    "public/hrtc_cancellation.md",
+    "public/apsrtc_online_terms.md",
+    "public/apsrtc_online_terms.md",
+    "public/manipur_st_cancellation.md",
+    "public/rsrtc_faq.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": false,
+    "invalid_citations": [],
+    "cited_right_doc": null
+   },
+   "retrieval_ok": null,
+   "retrieval_ms": 1022.2,
+   "llm_ms": 1446.4,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer asks which operator and does not mention train rules, matching the reference."
+   }
+  },
+  {
+   "id": "q041",
+   "question": "My UPSRTC bus is running more than 3 hours late. Do I get a full refund?",
+   "language": "en",
+   "category": "distractor",
+   "answerable": false,
+   "expected_answer": "The UPSRTC policy in the documents does not cover delays. The 'more than three hours late' full-refund rule belongs to IRCTC trains and does not apply. The assistant should say it doesn't have UPSRTC's delay rule and suggest contacting UPSRTC.",
+   "key_facts": [
+    "UPSRTC delay rule not in documents",
+    "AVOID: applying the IRCTC 3-hour rule"
+   ],
+   "source_files": [],
+   "answer": "I don't have UPSRTC's rules in my sources, and I suggest contacting UPSRTC directly to check their refund policy for late buses.",
+   "working": "a) Operator: UPSRTC. Ticket type and booking channel: not specified. Is there a source for UPSRTC? Checking sources 1 to 5: Saffron Wheels, Kaveri Starliner, Ashoka Highway Lines, Banyan Bus Co., Marigold Journeys. None of the sources are for UPSRTC.\nb) Time before departure: N/A.\nc) Rule check: None of the sources belong to UPSRTC.\nd) Band: N/A.\ne) Collect: N/A.\nf) Disagreements: N/A.\n\nApplying Rule 0: \"If the user asks about an operator that none of the sources belong to, say you don't have that operator's rules and suggest contacting it.\"",
+   "output_tokens": 198,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [],
+   "cited_docs": [],
+   "retrieved": [
+    "policies/saffron-wheels_v1.md",
+    "policies/kaveri-starliner_v1.md",
+    "policies/ashoka-highway-lines_v1.md",
+    "policies/banyan-bus-co_v1.md",
+    "policies/marigold-journeys_v1.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": false,
+    "invalid_citations": [],
+    "cited_right_doc": null
+   },
+   "retrieval_ok": null,
+   "retrieval_ms": 799.5,
+   "llm_ms": 1437.6,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly states UPSRTC rules are not in sources and advises contacting UPSRTC, without misapplying IRCTC rules."
+   }
+  },
+  {
+   "id": "q042",
+   "question": "Do I need to file a TDR to get a refund for my KSRTC bus ticket?",
+   "language": "en",
+   "category": "distractor",
+   "answerable": true,
+   "expected_answer": "No. TDR is a train (and TNSTC) process. For KSRTC, refund claims are sent by email to awatar@ksrtc.org or via the call centre 9449596666, within 30 days of the journey, with the PNR or ETM ticket copy.",
+   "key_facts": [
+    "no TDR for KSRTC",
+    "email awatar@ksrtc.org",
+    "within 30 days"
+   ],
+   "source_files": [
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "answer": "No, a TDR is not used for KSRTC; for KSRTC Karnataka, refund claims must be submitted by email to awatar@ksrtc.org or to the call center on 9449596666 [4]. \n\nHere are the details and rules for KSRTC Karnataka refund claims:\n- **Claim Deadline:** Claims must be submitted within 30 days from the date of journey; claims received after 30 days will not be considered [4].\n- **Required Information:** You need to provide your PNR number or a copy of the ETM ticket, along with the details of your grievance or reasons for the refund claim [4]. Additional details or documents may be requested if necessary [4].\n- **Processing Time:** Claims are verified by operating units, and the refund process is completed within 15 days from the date of receiving the claim, except for cases requiring detailed investigations [4].",
+   "working": "a) Operator: KSRTC Karnataka (question asks about KSRTC bus ticket; source 4 covers KSRTC Karnataka). Ticket type: bus ticket. Booking channel: not specified, but claims go by email or call center.\nb) Time difference: N/A for this question.\nc) Rule check: Source 4 is KSRTC Karnataka. It states refund claims shall be submitted by email to awatar@ksrtc.org or to call center on 9449596666 [4]. It does not mention a TDR (Ticket Deposit Receipt) for KSRTC; TDRs are for IRCTC/TNSTC.\nd) Time band: N/A.\ne) Collect conditions, etc., from Source 4:\n   - Submit refund claims by email to awatar@ksrtc.org or call center on 9449596666 [4].\n   - Claim deadline: within 30 days from the date of journey; claims received after 30 days will not be considered [4].\n   - Required details: PNR no. or copy of ETM ticket and detail grievance / reasons for refund claim; additional details/documents to be submitted where felt necessary [4].\n   - Processing: verified by operating units; refund process completed within 15 days from receiving the claim (except where detailed investigations are required) [4].\nf) Disagreements: None.",
+   "output_tokens": 515,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    4
+   ],
+   "cited_docs": [
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "retrieved": [
+    "public/tnstc_terms.md",
+    "public/irctc_refund_rules.md",
+    "public/irctc_refund_rules.md",
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/tnstc_rules.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1363.2,
+   "llm_ms": 3031.2,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly states no TDR is needed, provides the KSRTC email, and mentions the 30‑day deadline, matching the reference."
+   }
+  },
+  {
+   "id": "q043",
+   "question": "The AC wasn't working on my KSRTC bus for half the trip. Can I get money back?",
+   "language": "en",
+   "category": "distractor",
+   "answerable": true,
+   "expected_answer": "Yes. KSRTC refunds 25% of the basic fare for the portion of the journey where the AC was not working; submit the claim within 30 days. (IRCTC's AC-failure rule is about train fare differences and does not apply.)",
+   "key_facts": [
+    "25% of basic fare for affected portion",
+    "claim within 30 days"
+   ],
+   "source_files": [
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "answer": "Yes, you can get money back. For non-working of AC during the journey, 25% of the basic fare for the portion of the journey the AC was not working will be refunded [1].",
+   "working": "a) Operator: KSRTC Karnataka (Source 1, 5). Ticket type and booking channel: not specified, but Source 1 covers AC non-working claims generally.\nb) Time before departure: N/A for this question.\nc) Rule covering the case: KSRTC Karnataka refund rules for non-working of AC during the journey (Source 1).\nd) Band: N/A.\ne) Conditions, fees, etc.: 25% of basic fare for the portion of the journey AC was not working will be refunded (Source 1).\nf) Disagreements: None.",
+   "output_tokens": 183,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1
+   ],
+   "cited_docs": [
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "retrieved": [
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/apsrtc_online_terms.md",
+    "public/rsrtc_faq.md",
+    "public/rsrtc_faq.md",
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 943.8,
+   "llm_ms": 13895.1,
+   "answer_cached": true,
+   "judge": {
+    "correct": "partial",
+    "key_facts": [
+     true,
+     false
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Answer includes the 25% refund detail but omits the required claim‑within‑30‑days deadline."
+   }
+  },
+  {
+   "id": "q045",
+   "question": "RSRTC ticket with a base fare of Rs 800, cancelled 30 hours before departure. How much do I get back?",
+   "language": "en",
+   "category": "calculation",
+   "answerable": true,
+   "expected_answer": "More than 24 hours before: 95% of the base fare, i.e. Rs 760, plus any Human Resource charges, accidental surcharge and toll tax, which are refunded in full.",
+   "key_facts": [
+    "Rs 760",
+    "95% of base fare"
+   ],
+   "source_files": [
+    "public/rsrtc_faq.md"
+   ],
+   "answer": "You will get a refund of Rs 760 (95% of your base fare of Rs 800), as RSRTC retains 5% of the base fare as cancellation charges for tickets cancelled earlier than 24 hours before departure [1]. \n\nAdditional details regarding your refund:\n- Refunds for e-tickets are processed exclusively through the payment gateway into your respective bank account, with no cash refunds provided [2].\n- To claim your refund, you must submit an application along with your e-ticket to the Chief Manager of the respective RSRTC Depot in person, through e-mail, or by post, accompanied by a proper reason [2]. \n- If a passenger is absent for the journey at the time of bus departure, no refund will be given [2].",
+   "working": "a) Operator: RSRTC. Ticket type: bus ticket. Booking channel: not specified, but sources cover RSRTC e-tickets. Source [1] and [2] are for RSRTC.\nb) Time before departure: 30 hours.\nc) Find the rule: Source [1] covers cancellations. Wait, let's check the slabs in Source [1]:\n   - Mentioned: \n     - \"The 5% of base fare amount would be retained with RSRTC as cancellation charges.\" (Note: This is part of the text, but let's see if 30 hours falls under it. Usually, earlier than 24 hours is 5% base fare? Let's re-read [1]: \"(i)The 5% of base fare amount would be retained with RSRTC as cancellation charges. (ii)If ticket is cancelled within 24 hours and 1 hour before the scheduled departure time...\")\n   Wait, 30 hours before departure is earlier than 24 hours before departure (more than 24 hours).\n   Let's check the exact wording in [1]:\n   \"(i)The 5% of base fare amount would be retained with RSRTC as cancellation charges. (ii)If ticket is cancelled within 24 hours and 1 hour before the scheduled departure time, 80% of base fare only would be refunded. The 20% of base fare amount would be retained with RSRTC as cancellation charges.\"\n   So for cancellations earlier than 24 hours (more than 24 hours before departure, such as 30 hours), 5% of the base fare is retained as cancellation charges, meaning 95% is refunded.\nd) Band: 30 hours before departure is more than 24 hours before departure, so clause (i) applies (5% retained, meaning 95% refunded).\ne) Conditions, fees, etc.: \n   - Operator: RSRTC [1, 2]\n   - Cancellation charge: 5% of base fare [1]\n   - Refund amount: 95% of base fare (Rs 800 - 5% = Rs 760)\n   - Refund processing: through the payment gateway process in the respective Bank Account only; no cash refund for e-ticket [2].\n   - Passenger absent: no refund [2].\n   - Claim/Refund procedure: submit an application with e-ticket to the Chief Manager of respective RSRTC Depot in person/through e-mail/by post requesting with proper reason [2].\nf) Disagreements: None.",
+   "output_tokens": 745,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1,
+    2
+   ],
+   "cited_docs": [
+    "public/rsrtc_faq.md"
+   ],
+   "retrieved": [
+    "public/rsrtc_faq.md",
+    "public/rsrtc_faq.md",
+    "public/irctc_refund_rules.md",
+    "policies/sahyadri-night-express_v1.md",
+    "public/ksrtc_karnataka_refund_rules.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1091.6,
+   "llm_ms": 7634.3,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Provides the correct refund amount (Rs 760, 95% of base fare) and includes all key facts without errors."
+   }
+  },
+  {
+   "id": "q046",
+   "question": "Saffron Wheels ticket for Rs 1,200; I cancel 10 hours before departure. Refund amount?",
+   "language": "en",
+   "category": "calculation",
+   "answerable": true,
+   "expected_answer": "10 hours is in the '6 to under 24 hours' band: 50% refund = Rs 600.",
+   "key_facts": [
+    "Rs 600"
+   ],
+   "source_files": [
+    "policies/saffron-wheels_v1.md"
+   ],
+   "answer": "Your refund amount will be Rs 600 (50% of your Rs 1,200 fare), using policy version 1 (effective 1 June 2026) [1]. Hours are counted from the scheduled departure time at your boarding point [1].",
+   "working": "a) Operator: Saffron Wheels. Ticket type and booking channel: general ticket. Source: [1], [2].\nb) Time before departure: 10 hours.\nc) Policy version: version 1, effective from 2026-06-01 [1].\nd) Time band: \"6 to under 24 hours\" (since 10 hours falls in this band) [1].\ne) Conditions, deadline, fee: Hours are counted from the scheduled departure time at the boarding point [1]. Refund for 6 to under 24 hours is 50% of the fare [1]. Fare = Rs 1,200. Refund = 50% of Rs 1,200 = Rs 600 [1].\nf) No disagreement between sources.",
+   "output_tokens": 246,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1
+   ],
+   "cited_docs": [
+    "policies/saffron-wheels_v1.md"
+   ],
+   "retrieved": [
+    "policies/saffron-wheels_v1.md",
+    "policies/saffron-wheels_v1.md",
+    "policies/banyan-bus-co_v1.md",
+    "policies/sahyadri-night-express_v1.md",
+    "policies/kaveri-starliner_v1.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 955.3,
+   "llm_ms": 1519.8,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly states the refund is Rs 600, matching the reference and citing the appropriate policy."
+   }
+  },
+  {
+   "id": "q048",
+   "question": "What is GSRTC's refund policy if I cancel a day before?",
+   "language": "en",
+   "category": "unanswerable",
+   "answerable": false,
+   "expected_answer": "The documents do not contain GSRTC's policy. The assistant should say so and not answer with another corporation's rules.",
+   "key_facts": [
+    "says not in documents"
+   ],
+   "source_files": [],
+   "answer": "I don't have GSRTC's cancellation and refund rules in my sources, and I suggest contacting GSRTC directly for their policy.",
+   "working": "a) Operator: GSRTC. Ticket type and booking channel: not specified. Is there a source for GSRTC? None of the sources (1: Ganga Gati Travels, 2 & 4: KSRTC Karnataka, 3 & 5: APSRTC) belong to GSRTC.\nb) Time before departure: \"a day before\" (24 hours).\nc) Rule check: Rule 0 states: \"If the user asks about an operator that none of the sources belong to, say you don't have that operator's rules and suggest contacting it. Do not answer with another operator's rules...\"\nd) Conclusion: I don't have GSRTC's rules.",
+   "output_tokens": 184,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [],
+   "cited_docs": [],
+   "retrieved": [
+    "policies/ganga-gati-travels_v1.md",
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/apsrtc_cancellation.md",
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/apsrtc_cancellation.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": false,
+    "invalid_citations": [],
+    "cited_right_doc": null
+   },
+   "retrieval_ok": null,
+   "retrieval_ms": 1030.3,
+   "llm_ms": 1418.9,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true
+    ],
+    "abstained": true,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly states that the documents do not contain GSRTC's policy and does not provide any unsupported information."
+   }
+  },
+  {
+   "id": "q049",
+   "question": "Kerala KSRTC ka cancellation rule kya hai?",
+   "language": "hinglish",
+   "category": "unanswerable",
+   "answerable": false,
+   "expected_answer": "The documents only cover KSRTC Karnataka, which is a different corporation from Kerala's KSRTC. The assistant should say it doesn't have Kerala KSRTC's rules and not answer with Karnataka's.",
+   "key_facts": [
+    "no Kerala KSRTC document",
+    "AVOID: using Karnataka KSRTC rules"
+   ],
+   "source_files": [],
+   "answer": "Kerala KSRTC ke cancellation rules hamare paas uplabdh nahi hain. Kripya jankari ke liye Kerala KSRTC se sampark karein.",
+   "working": "a) Operator: Kerala KSRTC (Kerala State Road Transport Corporation).\nChecking sources: Source 1, 2, 3, 4 are about KSRTC Karnataka. Source 5 is about APSRTC. None of the sources belong to Kerala KSRTC (KSRTC Kerala).\nRule 0: If the user asks about an operator that none of the sources belong to, say you don't have that operator's rules and suggest contacting it. Do not answer with another operator's rules, not even a similar-sounding one.",
+   "output_tokens": 160,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [],
+   "cited_docs": [],
+   "retrieved": [
+    "public/ksrtc_karnataka_terms.md",
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/ksrtc_karnataka_refund_rules.md",
+    "public/ksrtc_karnataka_terms.md",
+    "public/apsrtc_online_terms.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": false,
+    "invalid_citations": [],
+    "cited_right_doc": null
+   },
+   "retrieval_ok": null,
+   "retrieval_ms": 1002.7,
+   "llm_ms": 1741.8,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true
+    ],
+    "abstained": true,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "The answer correctly says Kerala KSRTC cancellation rules are unavailable and avoids mentioning Karnataka rules."
+   }
+  },
+  {
+   "id": "q051",
+   "question": "upi se payment kiya tha, cancel ke baad refnd kb tk aayega?",
+   "language": "hinglish",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "Refunds go back to the original payment method. For UPI and wallets the refund arrives within 2 working days (cards and net banking take 5 to 7 working days). The platform's convenience fee is not refunded, unless the operator cancelled the trip.",
+   "key_facts": [
+    "UPI: within 2 working days",
+    "back to original payment method",
+    "convenience fee not refunded"
+   ],
+   "source_files": [
+    "policies/general_refund-processing.md"
+   ],
+   "answer": "UPI se payment karne par, platform policy (version 1, effective 1 June 2026) ke mutabiq refund original payment method par **2 working days** ke andar aa jata hai [2]. \n\nAapko apne refund ke liye yeh baatein dhyan rakhni hongi:\n- **Bank Statement check karein:** UPI mode payments (jaise GPay, PhonePe, Paytm ya koi bhi UPI/QR payment) ke cancellation refunds ke liye apna bank statement zaroor verify karein [1, 5].\n- **TNSTC bookings ke liye (agar applicable ho):** Agar amount debit ho gaya aur ticket book nahi hua, toh 3 se 5 working days (ya 3 se 7 working days) mein amount credit hota hai [5]. Agar samay par refund na mile, toh aap Refund ARN number ke sath apne bank se contact kar sakte hain ya Bank Chargeback raise kar sakte hain [1], ya phir apna User ID aur Booking reference number (OB Number) dekar commercial@tnstc.org / tnmlcsupport@billdesk.com par refund request mail bhej sakte hain [5].",
+   "working": "a) Operator: General platform query / multiple sources mention UPI refunds (TNSTC and platform policy). The user asked in Hinglish (\"upi se payment kiya tha, cancel ke baad refnd kb tk aayega?\") without naming an operator.\nb) Time before departure: N/A.\nc) Rules: \n   - Platform policy version 1, effective 2026-06-01 [2]: Refunds for UPI and wallets go back to the original payment method within 2 working days [2].\n   - TNSTC terms [1, 5]: For UPI mode payments (GPAY, PhonePe, Paytm, etc.), verify the bank statement for credit of refund amount in case of cancellation refunds [1, 5]. If the amount is not credited, check your bank statement [1, 5], and for failed transactions/unbooked tickets, TNSTC specifies 3 to 5 working days (or 3 to 7 working days) [5], and you can reach out to your bank with the Refund ARN number or raise a Bank Chargeback [1], or email commercial@tnstc.org / tnmlcsupport@billdesk.com with User ID and OB Number [5].\nd) Band: N/A.\ne) Collect conditions, deadlines, fees, etc.: \n   - Platform policy (version 1, effective 2026-06-01): UPI and wallets refunds are processed within 2 working days back to the original payment method [2].\n   - TNSTC specific: Verify bank statement for UPI/QR refund credits [1, 5]; if delayed, contact your bank with the Refund ARN or raise a chargeback [1], or email commercial@tnstc.org / tnmlcsupport@billdesk.com with User ID and OB Number [5].\nf) Disagreements: None directly contradicting; platform policy states general UPI refunds take within 2 working days [2], while TNSTC outlines verification and support channels for UPI/failed transactions [1, 5].",
+   "output_tokens": 691,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    2,
+    1,
+    5
+   ],
+   "cited_docs": [
+    "policies/general_refund-processing.md",
+    "public/tnstc_rules.md",
+    "public/tnstc_terms.md"
+   ],
+   "retrieved": [
+    "public/tnstc_terms.md",
+    "policies/general_refund-processing.md",
+    "public/ksrtc_karnataka_terms.md",
+    "public/ksrtc_karnataka_terms.md",
+    "public/tnstc_rules.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 1030.9,
+   "llm_ms": 2915.1,
+   "answer_cached": true,
+   "judge": {
+    "correct": "partial",
+    "key_facts": [
+     true,
+     true,
+     false
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Answer includes UPI 2‑day refund and original method but omits the non‑refunded convenience fee."
+   }
+  },
+  {
+   "id": "q052",
+   "question": "My Chandni Intercity bus is tomorrow but plans changed. It's 20 hours before departure, can I move it to another day?",
+   "language": "en",
+   "category": "boundary",
+   "answerable": true,
+   "expected_answer": "Yes. Chandni Intercity allows rescheduling to another Chandni Intercity trip on the same route up to 12 hours before departure, so 20 hours before is fine. The fee is Rs 100 plus any fare difference, and rescheduling is allowed only once per booking.",
+   "key_facts": [
+    "allowed up to 12 hours before",
+    "Rs 100 fee plus fare difference",
+    "same route, same operator",
+    "once per booking"
+   ],
+   "source_files": [
+    "policies/chandni-intercity_v1.md"
+   ],
+   "answer": "Yes, you can move your booking to another Chandni Intercity trip on the same route, as 20 hours before departure is within the allowed limit of up to 12 hours before departure [1]. \n\nHere are the conditions under policy version 1 (effective 1 June 2026):\n- Rescheduling is allowed once per booking [1].\n- There is a fee of Rs 100 plus any fare difference [1].",
+   "working": "a) Operator: Chandni Intercity, ticket type: bus, booking channel: not specified. Source [1] covers Chandni Intercity rescheduling.\nb) Time before departure: 20 hours before departure.\nc) Policy version: policy version 1, effective 2026-06-01 (current on 2026-12-22).\nd) Rule: You can move your booking to another Chandni Intercity trip on the same route up to 12 hours before departure [1]. 20 hours before departure is earlier than 12 hours before departure (\"up to 12 hours before departure\" means until 12 hours before departure; any earlier time is allowed).\ne) Conditions: Fee of Rs 100 plus any fare difference, allowed once per booking [1].\nf) No conflicting sources.",
+   "output_tokens": 291,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    1
+   ],
+   "cited_docs": [
+    "policies/chandni-intercity_v1.md"
+   ],
+   "retrieved": [
+    "policies/chandni-intercity_v1.md",
+    "policies/chandni-intercity_v1.md",
+    "policies/banyan-bus-co_v1.md",
+    "policies/indradhanush-motors_v1.md",
+    "policies/deccan-dawn-travels_v1.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 946.7,
+   "llm_ms": 1988.6,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Answer matches reference, includes all key facts and no errors"
+   }
+  },
+  {
+   "id": "q054",
+   "question": "I just noticed my mother's name is spelled wrong on the ticket! The bus is tonight, will they let her board? Can I fix it?",
+   "language": "en",
+   "category": "lookup",
+   "answerable": true,
+   "expected_answer": "Yes, a passenger's name or age can be corrected free of charge, once per booking, up to 6 hours before departure. Do it soon, because the name must match the photo ID at boarding.",
+   "key_facts": [
+    "correct up to 6 hours before",
+    "free of charge",
+    "once per booking",
+    "name must match photo ID"
+   ],
+   "source_files": [
+    "policies/general_booking-changes.md",
+    "policies/general_boarding.md"
+   ],
+   "answer": "Yes, you can fix the spelling if it is up to 6 hours before departure, as passenger names can be corrected free of charge once per booking [2]. However, to board the bus, she must carry a valid photo ID where the name matches the booking [2, 4]. If your bus is in less than 6 hours, the platform policy for changing names may no longer apply [2].",
+   "working": "a) Operator: The user didn't name the operator, but the question is about general platform/booking rules and boarding. Since source [2] and [4] are \"All operators (platform policy)\", they apply to every booking.\nb) Time before departure: \"The bus is tonight\" - exact time not specified, but let's check the rules for correcting a name and boarding requirements.\nc) Rules:\n   - Source [2] (policy version 1, effective 1 June 2026): \"You can correct a passenger's name or age up to 6 hours before departure, free of charge, once per booking.\"\n   - Source [4] (policy version 1, effective 1 June 2026): \"Carry a valid photo ID; the name must match the booking.\"\n   - Source [1] (AbhiBus) mentions ticket modifications, but the user didn't specify AbhiBus. Source [2] and [4] are platform policies covering all operators.\nd) Time band: The exact hours before departure are unknown from the user's prompt (\"tonight\"), but if it is more than 6 hours before departure, the name can be corrected free of charge [2]. For boarding, a valid photo ID must be carried where the name matches the booking [4].\ne) Conditions/details:\n   - Name correction: up to 6 hours before departure, free of charge, once per booking [2].\n   - Boarding requirement: Carry a valid photo ID; the name must match the booking [4].\nf) Disagreements: None between sources 2 and 4.",
+   "output_tokens": 443,
+   "model_answerable": null,
+   "format_ok": true,
+   "cited": [
+    2,
+    4
+   ],
+   "cited_docs": [
+    "policies/general_boarding.md",
+    "policies/general_booking-changes.md"
+   ],
+   "retrieved": [
+    "public/abhibus_faq.md",
+    "policies/general_booking-changes.md",
+    "public/apsrtc_online_terms.md",
+    "policies/general_boarding.md",
+    "public/tnstc_rules.md"
+   ],
+   "checks": {
+    "script_ok": true,
+    "format_leak": false,
+    "has_citation": true,
+    "invalid_citations": [],
+    "cited_right_doc": true
+   },
+   "retrieval_ok": true,
+   "retrieval_ms": 914.6,
+   "llm_ms": 1799.2,
+   "answer_cached": true,
+   "judge": {
+    "correct": "yes",
+    "key_facts": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "abstained": false,
+    "unsupported_claims": [],
+    "contradicts_itself": false,
+    "language_ok": true,
+    "reason": "Answer includes all required facts and matches the reference."
+   }
+  }
+ ]
+}

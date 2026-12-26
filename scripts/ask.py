@@ -14,12 +14,17 @@ ap.add_argument("question")
 ap.add_argument("--sources", action="store_true", help="print the retrieved sources")
 ap.add_argument("--model", help="LiteLLM model string; default: LLM_MODEL from .env")
 ap.add_argument("--no-cache", action="store_true")
+ap.add_argument("--prompt", help="prompt version, e.g. v2 (default: DEFAULT_PROMPT_VERSION)")
+ap.add_argument("--working", action="store_true", help="also print the model's hidden working")
 args = ap.parse_args()
 
-assistant = Assistant(model=args.model)
+from travel_assistant.generation.prompt import DEFAULT_PROMPT_VERSION
+assistant = Assistant(model=args.model, prompt_version=args.prompt or DEFAULT_PROMPT_VERSION)
 assistant.retriever.retrieve("warm-up", k=1)       # load models before timing
 reply = assistant.ask(args.question, use_cache=not args.no_cache)
 
+if args.working and reply.working:
+    print("--- working (hidden from the user) ---\n" + reply.working + "\n--- answer ---")
 print(reply.text)
 print("\n---")
 for n, h in enumerate(reply.hits, 1):

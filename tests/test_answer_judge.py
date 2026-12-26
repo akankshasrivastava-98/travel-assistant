@@ -57,3 +57,15 @@ def test_summarise_separates_refusal_rates():
     assert s["false_refusal"] == round(1 / 3, 3)
     assert s["correct_refusal"] == 0.5
     assert s["faithful"] == 0.8
+
+
+def test_format_leak_catches_what_users_should_never_see():
+    from travel_assistant.evals.answer_judge import format_leak
+    # real leaks from prompt v3 runs
+    assert format_leak("Answer language: English.\nFirst sentence must give the conclusion.")
+    assert format_leak("<ans>\nYes, you can move it [1].")
+    assert format_leak("a) Operator: KSRTC\nYes [1].")
+    # normal answers, including Hindi and bullet lists, are fine
+    assert not format_leak("Yes, you can reschedule up to 12 hours before departure [1].")
+    assert not format_leak("- Refund: 95% of base fare [2].\n- Fee: Rs 100 [1].")
+    assert not format_leak("नहीं, 45 मिनट पहले कैंसिल नहीं कर सकते [1, 2]।")

@@ -109,11 +109,25 @@ def script_ok(text, language):
     return share >= 0.5 if language == "hi" else share < 0.2
 
 
+# Signs that the model's working or its notes about the instructions reached the
+# user: leftover tags, or talk about rules/steps (seen: "Answer language: English.
+# First sentence must give the conclusion ...").
+_LEAK = re.compile(
+    r"</?\s*[a-z_]{1,12}\s*>"                                   # any leftover tag
+    r"|\b(?:first sentence must|answer language\s*:|rule \d+\b|step [a-f]\))"
+    r"|^\s*[a-f]\)\s", re.I | re.M)
+
+
+def format_leak(text):
+    return bool(_LEAK.search(text))
+
+
 def exact_checks(q, answer):
     relevant = {doc_group(d) for d in q["source_files"]}
     cited = {doc_group(d) for d in answer.cited_docs}
     return {
         "script_ok": script_ok(answer.text, q["language"]),
+        "format_leak": format_leak(answer.text),
         "has_citation": bool(answer.cited),
         "invalid_citations": answer.invalid_citations,
         "cited_right_doc": bool(cited & relevant) if relevant else None,
@@ -150,4 +164,5 @@ def summarise(rows):
         "has_citation": rate([r["checks"]["has_citation"] for r in ans]),
         "cited_right_doc": rate([r["checks"]["cited_right_doc"] for r in ans]),
         "invalid_citation": rate([bool(r["checks"]["invalid_citations"]) for r in graded]),
+        "format_leak": rate([r["checks"].get("format_leak", False) for r in graded]),
     }

@@ -29,13 +29,15 @@ from travel_assistant.evals.answer_judge import (
     JUDGE_PROMPT_VERSION, exact_checks, judge_messages, parse_judge_json, summarise)
 from travel_assistant.generation.answer import Assistant
 from travel_assistant.generation.llm import LLMError, QuotaExhausted, complete
-from travel_assistant.generation.prompt import PROMPT_VERSION
+from travel_assistant.generation.prompt import DEFAULT_PROMPT_VERSION, PROMPTS
 
 ROOT = Path(__file__).resolve().parent.parent
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--split", default="dev", choices=["dev", "test", "all"])
 ap.add_argument("--model", help="answer model (default: LLM_MODEL)")
+ap.add_argument("--prompt", default=DEFAULT_PROMPT_VERSION, choices=list(PROMPTS),
+                help="assistant prompt version")
 ap.add_argument("--judge-model", help="judge model (default: JUDGE_MODEL, else LLM_MODEL)")
 ap.add_argument("--limit", type=int, help="only the first N questions")
 ap.add_argument("--review", action="store_true", help="write a Markdown file to check the judge")
@@ -54,7 +56,8 @@ questions = [json.loads(line) for line in open(ROOT / "evals/questions.jsonl", e
 questions = [q for q in questions if args.split == "all" or q["split"] == args.split]
 questions = questions[:args.limit] if args.limit else questions
 
-assistant = Assistant(model=answer_model, today=args.today)
+PROMPT_VERSION = args.prompt
+assistant = Assistant(model=answer_model, today=args.today, prompt_version=PROMPT_VERSION)
 assistant.retriever.retrieve("warm-up", k=1)
 
 rows = []
@@ -75,7 +78,9 @@ for i, q in enumerate(questions, 1):
         continue
     got = {doc_group(h.doc_file) for h in a.hits}
     need = {doc_group(d) for d in q["source_files"]}
-    row.update(answer=a.text, cited=a.cited, cited_docs=a.cited_docs,
+    row.update(answer=a.text, working=a.working, output_tokens=a.output_tokens,
+               model_answerable=a.answerable, format_ok=a.format_ok,
+               cited=a.cited, cited_docs=a.cited_docs,
                retrieved=[h.doc_file for h in a.hits], checks=exact_checks(q, a),
                # did the LLM even get every document it needed? If not, a wrong
                # answer is a retrieval problem, not a prompt problem
@@ -140,6 +145,26 @@ print(f"\nanswers: {answer_model} (prompt {PROMPT_VERSION})   judge: {judge_mode
       f"   commit: {commit}")
 if llm_times:
     print(f"answer latency (uncached calls): p50 {statistics.median(llm_times):.0f} ms")
+empty = [r["id"] for r in rows if "answer" in r and not r["answer"].strip()]
+if empty:
+    print(f"FORMAT: {len(empty)} answers are empty after removing the working "
+          f"(model broke the <working> format): {', '.join(empty)}")
+bad_json = [r["id"] for r in rows if r.get("format_ok") is False]
+if bad_json:
+    print(f"FORMAT: {len(bad_json)} structured replies were not valid JSON (fell back to the "
+          f"tag parser): {', '.join(bad_json)}")
+declared = [r for r in rows if r.get("model_answerable") is not None]
+if declared:
+    agree = sum(r["model_answerable"] == r["answerable"] for r in declared)
+    print(f"the model's own 'answerable' matches the label on {agree}/{len(declared)} questions")
+leaks = [r["id"] for r in rows if r.get("checks", {}).get("format_leak")]
+if leaks:
+    print(f"FORMAT: {len(leaks)} answers contain leftover tags or notes about the instructions "
+          f"(the user would see them): {', '.join(leaks)}")
+out_tokens = [r["output_tokens"] for r in rows if r.get("output_tokens")]
+if out_tokens:
+    print(f"answer length: median {statistics.median(out_tokens):.0f} output tokens "
+          "(includes the hidden working for prompt v2+)")
 print_table("overall", {"all": rows})
 print_table("category", grouped("category"))
 print_table("language", grouped("language"))
@@ -177,6 +202,8 @@ if args.review:
         lines += [f"## {r['id']} ({r['category']}, {r['language']}): judge says **{j.get('correct')}**\n",
                   f"**Question:** {r['question']}\n", f"**Reference:** {r['expected_answer']}\n",
                   f"**Answer:**\n\n{r.get('answer', r.get('error'))}\n",
+                  *([f"<details><summary>Model's working (hidden from the user)</summary>\n\n"
+                     f"{r['working']}\n\n</details>\n"] if r.get("working") else []),
                   f"**Judge:** key facts {j.get('key_facts')}, abstained {j.get('abstained')}, "
                   f"unsupported {j.get('unsupported_claims')}, contradicts {j.get('contradicts_itself')}"
                   f" | {j.get('reason')}\n",
