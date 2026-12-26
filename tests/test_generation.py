@@ -46,15 +46,15 @@ class FakeRetriever:
 
 
 def fake_llm(text):
-    def llm(messages, model=None, use_cache=True):
+    def llm(messages, model=None, use_cache=True, **kw):
         return LLMResult(text=text, model="fake", input_tokens=10, output_tokens=5, latency_ms=1)
     return llm
 
 
 def test_assistant_maps_citations_to_documents():
     hits = [hit("a.md"), hit("b.md"), hit("c.md")]
-    reply = Assistant(FakeRetriever(hits), fake_llm("Yes [3], and [1]. Also [7]."), today="x") \
-        .ask("Q?")
+    reply = Assistant(FakeRetriever(hits), fake_llm("Yes [3], and [1]. Also [7]."), today="x",
+                      prompt_version="v1").ask("Q?")        # plain-text reply, no JSON
     assert reply.cited == [3, 1, 7]
     assert reply.cited_docs == ["a.md", "c.md"]
     assert reply.invalid_citations == [7]          # the model cited a source that doesn't exist
@@ -154,7 +154,8 @@ def test_daily_quota_stops_at_once(isolated, monkeypatch):
 
 # ------------------------------------------------------------- prompt versions
 
-FROZEN = {"v1": "0b2a92657391", "v2": "a910575b9a06", "v3": "bfaed09f1035", "v4": "2fa2de32730c"}   # sha256, first 12 characters
+FROZEN = {"v1": "0b2a92657391", "v2": "a910575b9a06", "v3": "bfaed09f1035", "v4": "2fa2de32730c",
+          "v5": "0abf7e9fe3a0"}   # sha256, first 12 characters
 
 def test_split_working_hides_reasoning_from_the_user():
     from travel_assistant.generation.answer import split_working

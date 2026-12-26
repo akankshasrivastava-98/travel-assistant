@@ -340,7 +340,7 @@ STRUCTURED = {"v5"}
 
 # The version the assistant uses by default. Change it only after an eval run
 # shows the new version is better (like DEFAULT_RETRIEVER in Step 4).
-DEFAULT_PROMPT_VERSION = "v1"
+DEFAULT_PROMPT_VERSION = "v5"
 
 USER_TEMPLATE = """\
 Sources:
